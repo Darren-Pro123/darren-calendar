@@ -1,114 +1,165 @@
-BEGIN:VCALENDAR
-VERSION:2.0
-PRODID:-//DarrenStudy//EN
-CALSCALE:GREGORIAN
-METHOD:PUBLISH
-BEGIN:VEVENT
-UID:study-study_dictation-0-20261030
-DTSTAMP:20261207T000000Z
-DTSTART;VALUE=DATE:20261030
-DTEND;VALUE=DATE:20261030
-SUMMARY:DICTATION: IH-CES - Good work: Dictation 1
-DESCRIPTION:Review the Dictation 1 material on Google Classroom to prepare for the upcoming dictation exercise. | Review the new dictation material posted on Google Classroom and complete Dictation 1 to reinforce your learning.
-X-SRC:0
-END:VEVENT
-BEGIN:VEVENT
-UID:study-study_dictation-1-20261027
-DTSTAMP:20261207T000000Z
-DTSTART;VALUE=DATE:20261027
-DTEND;VALUE=DATE:20261027
-SUMMARY:DICTATION: Submit Dictation (signed with corrections)
-DESCRIPTION:Submit your signed Dictation with corrections by tomorrow — it's the final chance to hand it in for grading. | Submit your signed dictation with corrections by tomorrow — this is the final chance to hand it in before grades are finalized.
-X-SRC:0
-END:VEVENT
-BEGIN:VEVENT
-UID:study-study_dictation-2-20261007
-DTSTAMP:20261207T000000Z
-DTSTART;VALUE=DATE:20261007
-DTEND;VALUE=DATE:20261007
-SUMMARY:DICTATION: 背誦《出塞》王昌齡
-DESCRIPTION:Memorize the poem 出塞 by Wang Changling — recitation will be checked in the next Chinese lesson.
-X-SRC:0
-END:VEVENT
-BEGIN:VEVENT
-UID:study-study_dictation-3-20261007
-DTSTAMP:20261207T000000Z
-DTSTART;VALUE=DATE:20261007
-DTEND;VALUE=DATE:20261007
-SUMMARY:DICTATION: 《五柳先生傳》+ 成語P1\,2
-DESCRIPTION:Prepare for tomorrow's dictation on 'The Biography of Five Willows' and Idioms pages 1-2 — bring your manuscript paper to class. | Prepare the dictation of 《五柳先生傳》 and idioms pages 1‑2 tonight — bring the original manuscript paper for class tomorrow.
-X-SRC:0
-END:VEVENT
-BEGIN:VEVENT
-UID:study-study_dictation-4-20261016
-DTSTAMP:20261207T000000Z
-DTSTART;VALUE=DATE:20261016
-DTEND;VALUE=DATE:20261016
-SUMMARY:DICTATION: IH-CES Vocabulary Dictation
-DESCRIPTION:Prepare for the IH-CES vocabulary dictation on Friday\, 16 October — review the vocabulary list provided by Ms. Chan to ensure you're ready for this assessment.
-X-SRC:0
-END:VEVENT
-BEGIN:VEVENT
-UID:study-study_dictation-5-20261026
-DTSTAMP:20261207T000000Z
-DTSTART;VALUE=DATE:20261026
-DTEND;VALUE=DATE:20261026
-SUMMARY:DICTATION: IH-CES Vocabulary List Dictation
-DESCRIPTION:Review the vocabulary list tonight — the dictation covers key terms from the list and counts toward your IH-CES grade.
-X-SRC:0
-END:VEVENT
-BEGIN:VEVENT
-UID:study-study_dictation-6-20261008
-DTSTAMP:20261207T000000Z
-DTSTART;VALUE=DATE:20261008
-DTEND;VALUE=DATE:20261008
-SUMMARY:DICTATION: Form 3 English Seen Dictation 1
-DESCRIPTION:Prepare for the first seen dictation on October 8 during Period 1 — review the syllabus material to perform well in this Form 3 English assessment.
-X-SRC:0
-END:VEVENT
-BEGIN:VEVENT
-UID:study-study_dictation-7-20261005
-DTSTAMP:20261207T000000Z
-DTSTART;VALUE=DATE:20261005
-DTEND;VALUE=DATE:20261005
-SUMMARY:DICTATION: Chinese - 《阿Q正傳》 Dictation
-DESCRIPTION:Prepare for the dictation on 'The True Story of Ah Q' moved to next week — review the text and practice writing key passages.
-X-SRC:0
-END:VEVENT
-BEGIN:VEVENT
-UID:study-study_dictation-8-20260928
-DTSTAMP:20261207T000000Z
-DTSTART;VALUE=DATE:20260928
-DTEND;VALUE=DATE:20260928
-SUMMARY:DICTATION: 中三 中文 第8組 26-27 - 《阿Q正傳》默書
-DESCRIPTION:原定本星期的默書已延至下星期，請於下星期前完成默書練習。
-X-SRC:0
-END:VEVENT
-BEGIN:VEVENT
-UID:study-study_dictation-9-20260924
-DTSTAMP:20261207T000000Z
-DTSTART;VALUE=DATE:20260924
-DTEND;VALUE=DATE:20260924
-SUMMARY:DICTATION: 字帖 第1\,2頁 默書
-DESCRIPTION:Prepare pages 1‑2 of the character copybook for a dictation next week — the teacher will test your handwriting and character recall.
-X-SRC:0
-END:VEVENT
-BEGIN:VEVENT
-UID:study-study_dictation-10-20261027
-DTSTAMP:20261207T000000Z
-DTSTART;VALUE=DATE:20261027
-DTEND;VALUE=DATE:20261027
-SUMMARY:DICTATION: 3E English - Dictation Corrections
-DESCRIPTION:Submit your signed dictation corrections by tomorrow — this is the final chance to hand them in for credit.
-X-SRC:0
-END:VEVENT
-BEGIN:VEVENT
-UID:study-study_dictation-11-20261207
-DTSTAMP:20261207T000000Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261207
-SUMMARY:DICTATION: 背誦《兵車行》
-DESCRIPTION:Practice reciting 《兵車行》 for your Chinese dictation — this Tang dynasty poem tests your memory and pronunciation skills. | Practice reciting 《兵車行》 for the upcoming dictation — this classic poem is a key part of the Form 3 Chinese curriculum. | Memorize the classical poem 'Bing Che Xing' for your Chinese class — this Tang dynasty poem by Du Fu depicts the suffering of conscripted soldiers and is a key text for the curriculum.
-X-SRC:5771
-END:VEVENT
-END:VCALENDAR
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//DarrenStudy//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:study-dictation-ih-ces-good-work-dictation-1-2026-10-30
+DTSTAMP:20261208T004313
+DTSTART;VALUE=DATE:20261030
+CATEGORIES:Dictation
+COLOR:#F6BF26
+X-APPLE-CALENDAR-COLOR:#F6BF26
+SUMMARY:📘 DICTATION: IH-CES - Good work: Dictation 1
+DESCRIPTION:Dictation scheduled. Practice the passage so you're ready. Re
+ view the Dictation 1 material on Google Classroom to prepare for the upc
+ oming dictation exercise. | Review the new dictation material posted on 
+ Google Classroom and complete Dictation 1 to reinforce your learning.  (
+ from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-dictation-submit-dictation-signed-with-c-2026-10-27
+DTSTAMP:20261208T004313
+DTSTART;VALUE=DATE:20261027
+CATEGORIES:Dictation
+COLOR:#F6BF26
+X-APPLE-CALENDAR-COLOR:#F6BF26
+SUMMARY:📘 DICTATION: Submit Dictation (signed with corrections)
+DESCRIPTION:Dictation scheduled. Practice the passage so you're ready. Su
+ bmit your signed Dictation with corrections by tomorrow — it's the final
+  chance to hand it in for grading. | Submit your signed dictation with c
+ orrections by tomorrow — this is the final chance to hand it in before g
+ rades are finalized.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-dictation-2026-10-07
+DTSTAMP:20261208T004313
+DTSTART;VALUE=DATE:20261007
+CATEGORIES:Dictation
+COLOR:#F6BF26
+X-APPLE-CALENDAR-COLOR:#F6BF26
+SUMMARY:📘 DICTATION: 背誦《出塞》王昌齡
+DESCRIPTION:Dictation scheduled. Practice the passage so you're ready. Me
+ morize the poem 出塞 by Wang Changling — recitation will be checked in the
+  next Chinese lesson.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-dictation-p1-2-2026-10-07
+DTSTAMP:20261208T004313
+DTSTART;VALUE=DATE:20261007
+CATEGORIES:Dictation
+COLOR:#F6BF26
+X-APPLE-CALENDAR-COLOR:#F6BF26
+SUMMARY:📘 DICTATION: 《五柳先生傳》+ 成語P1\,2
+DESCRIPTION:Dictation scheduled. Practice the passage so you're ready. Pr
+ epare for tomorrow's dictation on 'The Biography of Five Willows' and Id
+ ioms pages 1-2 — bring your manuscript paper to class. | Prepare the dic
+ tation of 《五柳先生傳》 and idioms pages 1‑2 tonight — bring the original manu
+ script paper for class tomorrow.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-dictation-ih-ces-vocabulary-dictation-2026-10-16
+DTSTAMP:20261208T004313
+DTSTART;VALUE=DATE:20261016
+CATEGORIES:Dictation
+COLOR:#F6BF26
+X-APPLE-CALENDAR-COLOR:#F6BF26
+SUMMARY:📘 DICTATION: IH-CES Vocabulary Dictation
+DESCRIPTION:Dictation scheduled. Practice the passage so you're ready. Pr
+ epare for the IH-CES vocabulary dictation on Friday\, 16 October — revie
+ w the vocabulary list provided by Ms. Chan to ensure you're ready for th
+ is assessment.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-dictation-ih-ces-vocabulary-list-dictati-2026-10-26
+DTSTAMP:20261208T004313
+DTSTART;VALUE=DATE:20261026
+CATEGORIES:Dictation
+COLOR:#F6BF26
+X-APPLE-CALENDAR-COLOR:#F6BF26
+SUMMARY:📘 DICTATION: IH-CES Vocabulary List Dictation
+DESCRIPTION:Dictation scheduled. Practice the passage so you're ready. Re
+ view the vocabulary list tonight — the dictation covers key terms from t
+ he list and counts toward your IH-CES grade.  (from Darren's Study Pipel
+ ine)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-dictation-form-3-english-seen-dictation--2026-10-08
+DTSTAMP:20261208T004313
+DTSTART:20261008T010000
+CATEGORIES:Dictation
+COLOR:#F6BF26
+X-APPLE-CALENDAR-COLOR:#F6BF26
+SUMMARY:📘 DICTATION: Form 3 English Seen Dictation 1
+DESCRIPTION:Dictation scheduled. Practice the passage so you're ready. ⏰ 
+ Period 1 Prepare for the first seen dictation on October 8 during Period
+  1 — review the syllabus material to perform well in this Form 3 English
+  assessment.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-dictation-chinese-q-dictation-2026-10-05
+DTSTAMP:20261208T004313
+DTSTART;VALUE=DATE:20261005
+CATEGORIES:Dictation
+COLOR:#F6BF26
+X-APPLE-CALENDAR-COLOR:#F6BF26
+SUMMARY:📘 DICTATION: Chinese - 《阿Q正傳》 Dictation
+DESCRIPTION:Dictation scheduled. Practice the passage so you're ready. Pr
+ epare for the dictation on 'The True Story of Ah Q' moved to next week —
+  review the text and practice writing key passages.  (from Darren's Stud
+ y Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-dictation-8-26-27-q-2026-09-28
+DTSTAMP:20261208T004313
+DTSTART;VALUE=DATE:20260928
+CATEGORIES:Dictation
+COLOR:#F6BF26
+X-APPLE-CALENDAR-COLOR:#F6BF26
+SUMMARY:📘 DICTATION: 中三 中文 第8組 26-27 - 《阿Q正傳》默書
+DESCRIPTION:Dictation scheduled. Practice the passage so you're ready. 原定
+ 本星期的默書已延至下星期，請於下星期前完成默書練習。  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-dictation-1-2-2026-09-24
+DTSTAMP:20261208T004313
+DTSTART;VALUE=DATE:20260924
+CATEGORIES:Dictation
+COLOR:#F6BF26
+X-APPLE-CALENDAR-COLOR:#F6BF26
+SUMMARY:📘 DICTATION: 字帖 第1\,2頁 默書
+DESCRIPTION:Dictation scheduled. Practice the passage so you're ready. Pr
+ epare pages 1‑2 of the character copybook for a dictation next week — th
+ e teacher will test your handwriting and character recall.  (from Darren
+ 's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-dictation-3e-english-dictation-correctio-2026-10-27
+DTSTAMP:20261208T004313
+DTSTART;VALUE=DATE:20261027
+CATEGORIES:Dictation
+COLOR:#F6BF26
+X-APPLE-CALENDAR-COLOR:#F6BF26
+SUMMARY:📘 DICTATION: 3E English - Dictation Corrections
+DESCRIPTION:Dictation scheduled. Practice the passage so you're ready. Su
+ bmit your signed dictation corrections by tomorrow — this is the final c
+ hance to hand them in for credit.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-dictation-2026-12-07
+DTSTAMP:20261208T004313
+DTSTART;VALUE=DATE:20261207
+CATEGORIES:Dictation
+COLOR:#F6BF26
+X-APPLE-CALENDAR-COLOR:#F6BF26
+SUMMARY:📘 DICTATION: 背誦《兵車行》
+DESCRIPTION:Dictation scheduled. Practice the passage so you're ready. Pr
+ actice reciting 《兵車行》 for your Chinese dictation — this Tang dynasty poe
+ m tests your memory and pronunciation skills. | Practice reciting 《兵車行》 
+ for the upcoming dictation — this classic poem is a key part of the Form
+  3 Chinese curriculum. | Memorize the classical poem 'Bing Che Xing' for
+  your Chinese class — this Tang dynasty poem by Du Fu depicts the suffer
+ ing of conscripted soldiers and is a key text for the curriculum.  (from
+  Darren's Study Pipeline)
+END:VEVENT
+END:VCALENDAR
