@@ -1,1237 +1,843 @@
-BEGIN:VCALENDAR
-VERSION:2.0
-PRODID:-//DarrenStudy//EN
-CALSCALE:GREGORIAN
-METHOD:PUBLISH
-BEGIN:VEVENT
-UID:study-test-2026-11-02
-DTSTAMP:20261207T223031
-DTSTART;VALUE=DATE:20261102
-CATEGORIES:Test
-COLOR:#EA4335
-X-APPLE-CALENDAR-COLOR:#EA4335
-SUMMARY:📝 TEST: 課外閱讀簡短評估 劉紹銘《吃馬鈴薯的日子》
-DESCRIPTION:Time to prep — here's what you've got. Bring your iPad tomorr
- ow for the short assessment on 'Days of Eating Potatoes' — the reading i
- s available on Hong Kong Reading City. | Bring your iPad for the short e
- xtracurricular reading assessment on 'The Days of Eating Potatoes' — the
-  assessment covers the e-reading material and is part of your coursework
- . | From sheet_csv: Announcement: 1. 明天用星凱文言文練習  2. 帶iPad    課外閱讀 簡短評估 劉
- 紹銘《吃馬鈴薯的日子》 香港教育城「e 悅讀學校計劃」 https://www.hkreadingcity.net/book/details/5
- faa445f6a0b62e32c8b4749 | From sheet_csv: From: "Tze On CHU (Classroom)"
-  <no-reply@classroom.google.com> Subject: New assignment: "劉紹銘《吃馬鈴薯的日子》閱
- 後評估"   Notification settings   <https://accoun  (from Darren's Study Pip
- eline)
-END:VEVENT
-BEGIN:VEVENT
-UID:study-test-math-chapter-3-test-2026-11-05
-DTSTAMP:20261207T223031
-DTSTART;VALUE=DATE:20261105
-CATEGORIES:Test
-COLOR:#EA4335
-X-APPLE-CALENDAR-COLOR:#EA4335
-SUMMARY:📝 TEST: Math Chapter 3 Test
-DESCRIPTION:Time to prep — here's what you've got. Review Chapter 3 facto
- rization techniques tonight — the test on Thursday covers multi-part pro
- blems\, pattern recognition\, and calculator verification (Formula 01). 
- | Prepare for the Chapter 3 test on Thursday covering all Junior Algebra
-  topics — review the full solution guides on Google Classroom to master 
- the material before the exam. | Prepare for the Chapter 3 factorization 
- test on Thursday — it covers multi-part questions and calculator verific
- ation\, and counts toward your mid-year exam. | Prepare for the Chapter 
- 3 test on November 5 — it covers factorization techniques from Chapter 3
-  and counts toward your mid-year exam. Review multi-part questions and p
- ractice using previous results.  (from Darren's Study Pipeline)
-END:VEVENT
-BEGIN:VEVENT
-UID:study-test-chinese-extracurricular-reading-ass-2026-11-02
-DTSTAMP:20261207T223031
-DTSTART;VALUE=DATE:20261102
-CATEGORIES:Test
-COLOR:#EA4335
-X-APPLE-CALENDAR-COLOR:#EA4335
-SUMMARY:📝 TEST: Chinese - Extracurricular Reading Assessment
-DESCRIPTION:Time to prep — here's what you've got. Prepare for the extrac
- urricular reading assessment moved to Monday — review your reading mater
- ials over the weekend as it counts toward your term grade.  (from Darren
- 's Study Pipeline)
-END:VEVENT
-BEGIN:VEVENT
-UID:study-test-8-26-27-2026-11-02
-DTSTAMP:20261207T223031
-DTSTART;VALUE=DATE:20261102
-CATEGORIES:Test
-COLOR:#EA4335
-X-APPLE-CALENDAR-COLOR:#EA4335
-SUMMARY:📝 TEST: 中三 中文 第8組 26-27 - 課外閱讀評估
-DESCRIPTION:Time to prep — here's what you've got. Prepare for the extrac
- urricular reading assessment on Monday — it has been postponed from the 
- original date.  (from Darren's Study Pipeline)
-END:VEVENT
-BEGIN:VEVENT
-UID:study-test-2026-10-29
-DTSTAMP:20261207T223031
-DTSTART;VALUE=DATE:20261029
-CATEGORIES:Test
-COLOR:#EA4335
-X-APPLE-CALENDAR-COLOR:#EA4335
-SUMMARY:📝 TEST: 中文堂上作文
-DESCRIPTION:Time to prep — here's what you've got. 今晚準備好草稿 — 明天堂上作文涵蓋指定題目
- ，佔學期成績一部分。  (from Darren's Study Pipeline)
-END:VEVENT
-BEGIN:VEVENT
-UID:study-test-2026-10-30
-DTSTAMP:20261207T223031
-DTSTART;VALUE=DATE:20261030
-CATEGORIES:Test
-COLOR:#EA4335
-X-APPLE-CALENDAR-COLOR:#EA4335
-SUMMARY:📝 TEST: 課外閱讀簡短評估
-DESCRIPTION:Time to prep — here's what you've got. 星期五前閱讀劉紹銘《吃馬鈴薯的日子》 — 這
- 是e悅讀計劃的評估，會考核你的閱讀理解。  (from Darren's Study Pipeline)
-END:VEVENT
-BEGIN:VEVENT
-UID:study-test-chinese-extracurricular-reading-qui-2026-10-30
-DTSTAMP:20261207T223031
-DTSTART;VALUE=DATE:20261030
-CATEGORIES:Test
-COLOR:#EA4335
-X-APPLE-CALENDAR-COLOR:#EA4335
-SUMMARY:📝 TEST: Chinese - Extracurricular Reading Quiz (吃馬鈴薯的日子)
-DESCRIPTION:Time to prep — here's what you've got. Review the story 《吃馬鈴薯
- 的日子》 on the HK Reading City platform before Friday — the short quiz will
-  test your comprehension and counts for your reading grade.  (from Darre
- n's Study Pipeline)
-END:VEVENT
-BEGIN:VEVENT
-UID:study-test-english-listening-paper-2026-10-27
-DTSTAMP:20261207T223031
-DTSTART;VALUE=DATE:20261027
-CATEGORIES:Test
-COLOR:#EA4335
-X-APPLE-CALENDAR-COLOR:#EA4335
-SUMMARY:📝 TEST: English Listening Paper
-DESCRIPTION:Time to prep — here's what you've got. Bring your Data File t
- o class tomorrow to complete the Listening Paper — it covers the remaini
- ng sections and counts toward your term grade. | Bring your Data File to
-  class tomorrow for the Listening Paper — the paper will be completed an
- d counts toward your grade.  (from Darren's Study Pipeline)
-END:VEVENT
-BEGIN:VEVENT
-UID:study-test-first-term-uniform-test-2026-11-05
-DTSTAMP:20261207T223031
-DTSTART;VALUE=DATE:20261105
-CATEGORIES:Test
-COLOR:#EA4335
-X-APPLE-CALENDAR-COLOR:#EA4335
-SUMMARY:📝 TEST: First Term Uniform Test
-DESCRIPTION:Time to prep — here's what you've got. Read the uploaded syll
- abus on Google Classroom thoroughly and begin revision for the First Ter
- m Uniform Test on 5 November — this test covers the first term curriculu
- m and is a major assessment.  (from Darren's Study Pipeline)
-END:VEVENT
-BEGIN:VEVENT
-UID:study-test-2026-10-20
-DTSTAMP:20261207T223031
-DTSTART;VALUE=DATE:20261020
-CATEGORIES:Test
-COLOR:#EA4335
-X-APPLE-CALENDAR-COLOR:#EA4335
-SUMMARY:📝 TEST: 小測《爸爸的花兒落了》
-DESCRIPTION:Time to prep — here's what you've got. Prepare for the Chines
- e quiz on 'Father's Flowers Have Fallen' tomorrow — review the text toni
- ght so you're ready for the in-class assessment. | Prepare for tomorrow'
- s Chinese quiz on 'Father's Flowers Have Fallen' — review the text and k
- ey passages tonight as it counts toward your term grade. | Prepare for t
- he quiz on 'Father's Flowers Fell' next Tuesday — review the text and no
- tes to score well in this Chinese assessment. | Prepare for the quiz on 
- 《爸爸的花兒落了》 next Tuesday — review the text\, key phrases\, and comprehensi
- on questions. | Prepare for the quiz on 《爸爸的花兒落了》 next Tuesday — review 
- the poem and class notes so you’re ready for the test. | Review the text
-  '爸爸的花兒落了' tonight — the quiz covers this reading and counts toward your
-  Chinese grade. | From sheet_csv: Announcement: 記得明天  小測《爸爸的花兒落了》 | From
-  sheet_csv: Announcement: 1. 下星期二小測《爸爸的花兒落了》  2. 課外閱讀：劉紹銘《吃馬鈴薯的日子》 香港教育城
- 「e 悅讀學校計劃」 https://www.hkreadingcity.net/book/details/5faa445f6a0b62e32c
- 8b4749  3. 字帖P5-6   (from Darren's Study Pipeline)
-END:VEVENT
-BEGIN:VEVENT
-UID:study-test-8-26-27-2026-10-27
-DTSTAMP:20261207T223031
-DTSTART;VALUE=DATE:20261027
-CATEGORIES:Test
-COLOR:#EA4335
-X-APPLE-CALENDAR-COLOR:#EA4335
-SUMMARY:📝 TEST: 中三 中文 第8組 26-27 - 爸爸的花兒落了 小測
-DESCRIPTION:Time to prep — here's what you've got. Prepare for the quiz o
- n 《爸爸的花兒落了》 by reviewing the text and notes — the test covers key passag
- es and counts toward your term grade. | Review the text 《爸爸的花兒落了》 for th
- e Chinese quiz on 2026-10-27 — focus on key passages and vocabulary to p
- erform well in class.  (from Darren's Study Pipeline)
-END:VEVENT
-BEGIN:VEVENT
-UID:study-test-final-writing-bring-writing-booklet-2026-10-16
-DTSTAMP:20261207T223031
-DTSTART;VALUE=DATE:20261016
-CATEGORIES:Test
-COLOR:#EA4335
-X-APPLE-CALENDAR-COLOR:#EA4335
-SUMMARY:📝 TEST: Final Writing – bring Writing Booklet
-DESCRIPTION:Time to prep — here's what you've got. Pack your Writing Book
- let tonight so you’re ready for the final writing session tomorrow.  (fr
- om Darren's Study Pipeline)
-END:VEVENT
-BEGIN:VEVENT
-UID:study-test-chinese-reading-assessment-on-2026-10-19
-DTSTAMP:20261207T223031
-DTSTART;VALUE=DATE:20261019
-CATEGORIES:Test
-COLOR:#EA4335
-X-APPLE-CALENDAR-COLOR:#EA4335
-SUMMARY:📝 TEST: Chinese - Reading Assessment on '吃馬鈴薯的日子'
-DESCRIPTION:Time to prep — here's what you've got. Complete reading '吃馬鈴薯
- 的日子' on Hong Kong Education City platform — a simple post-reading assess
- ment will be held next week to check understanding.  (from Darren's Stud
- y Pipeline)
-END:VEVENT
-BEGIN:VEVENT
-UID:study-test-8-2026-10-19
-DTSTAMP:20261207T223031
-DTSTART;VALUE=DATE:20261019
-CATEGORIES:Test
-COLOR:#EA4335
-X-APPLE-CALENDAR-COLOR:#EA4335
-SUMMARY:📝 TEST: 中三中文第8組 - 課外閱讀《吃馬鈴薯的日子》閱後評估
-DESCRIPTION:Time to prep — here's what you've got. Complete reading 《吃馬鈴薯
- 的日子》 on the e-Reading platform this week — the post-reading assessment n
- ext week will cover the story content and counts towards your Chinese gr
- ade.  (from Darren's Study Pipeline)
-END:VEVENT
-BEGIN:VEVENT
-UID:study-test-singing-exam-hymn-selection-s5-beca-2026-10-26
-DTSTAMP:20261207T223031
-DTSTART;VALUE=DATE:20261026
-CATEGORIES:Test
-COLOR:#EA4335
-X-APPLE-CALENDAR-COLOR:#EA4335
-SUMMARY:📝 TEST: Singing Exam - Hymn Selection (S5 Because He Lives\, S6 I
-  asked the Lord\, S24 Pass It On)
-DESCRIPTION:Time to prep — here's what you've got. Prepare your chosen hy
- mn (S5 Because He Lives verses 1-2\, S6 I asked the Lord verses 2-5\, or
-  S24 Pass It On verses 1-2) and practice singing in a pair — the exam st
- arts on 26 Oct and counts toward your Music grade. | From sheet_csv: Fro
- m: "Paul Siu Hang KOO (Classroom)" <no-reply@classroom.google.com> Subje
- ct: New announcement: "Singing Exam:  S5 Because He…"   Notification set
- ti  (from Darren's Study Pipeline)
-END:VEVENT
-BEGIN:VEVENT
-UID:study-test-3e-music-singing-exam-choose-1-hymn-2026-10-26
-DTSTAMP:20261207T223031
-DTSTART;VALUE=DATE:20261026
-CATEGORIES:Test
-COLOR:#EA4335
-X-APPLE-CALENDAR-COLOR:#EA4335
-SUMMARY:📝 TEST: 3E Music - Singing Exam (Choose 1 hymn\, duet)
-DESCRIPTION:Time to prep — here's what you've got. Practice your chosen h
- ymn with a partner and be ready to perform from 26 Oct — the singing exa
- m counts toward your music grade.  (from Darren's Study Pipeline)
-END:VEVENT
-BEGIN:VEVENT
-UID:study-test-3e-math-chapter-2-test-2026-10-15
-DTSTAMP:20261207T223031
-DTSTART;VALUE=DATE:20261015
-CATEGORIES:Test
-COLOR:#EA4335
-X-APPLE-CALENDAR-COLOR:#EA4335
-SUMMARY:📝 TEST: 3E Math Chapter 2 Test
-DESCRIPTION:Time to prep — here's what you've got. Review Chapter 2 facto
- rization patterns and practice challenging questions before Thursday's t
- est — it covers grouping\, trial & error\, and calculator verification. 
- | Prepare for the Chapter 2 test on 15 October — it covers salaries tax 
- and compound interest\, and counts toward your term grade. | Prepare for
-  the Chapter 2 test on 15 October — it covers Salaries Tax and Compound 
- Interest and counts toward your term grade. | Prepare for the Chapter 2 
- test on 15 October covering simple and compound interest — it includes w
- ord problems and formula applications. | Prepare for the Chapter 2 test 
- on 15 October by reviewing percentage change\, successive change\, and s
- imple/compound interest — this test covers all weekly highlights and con
- tributes to your term grade. | Prepare for the Chapter 2 test on 15 Octo
- ber — it covers percentage change\, successive change\, and simple/compo
- und interest.  (from Darren's Study Pipeline)
-END:VEVENT
-BEGIN:VEVENT
-UID:study-test-ah-q-reading-assessment-2026-10-09
-DTSTAMP:20261207T223031
-DTSTART;VALUE=DATE:20261009
-CATEGORIES:Test
-COLOR:#EA4335
-X-APPLE-CALENDAR-COLOR:#EA4335
-SUMMARY:📝 TEST: Ah Q Reading Assessment
-DESCRIPTION:Time to prep — here's what you've got. Prepare for the closed
- -book reading assessment on 'The True Story of Ah Q' tomorrow — review t
- he text and key themes as it counts toward your term grade.  (from Darre
- n's Study Pipeline)
-END:VEVENT
-BEGIN:VEVENT
-UID:study-test-q-2026-10-08
-DTSTAMP:20261207T223031
-DTSTART;VALUE=DATE:20261008
-CATEGORIES:Test
-COLOR:#EA4335
-X-APPLE-CALENDAR-COLOR:#EA4335
-SUMMARY:📝 TEST: 阿Q正傳 閱讀評估
-DESCRIPTION:Time to prep — here's what you've got. Complete the 阿Q正傳 read
- ing assessment form on Google Forms — it's part of your Chinese reading 
- evaluation. | From sheet_csv: From: "Tze On CHU (Classroom)" <no-reply@c
- lassroom.google.com> Subject: New announcement: "1. 明天交字帖  (完成第1-4頁)  2.
-  明天《阿Q正傳》閱讀評估…"   Notification sett | From sheet_csv: Announcement: 1. 明
- 天上堂帶iPad  2. 明天交單元筆記(如未交)  3. 星期五 《阿Q正傳》閱讀評估  4. 背誦  《出塞》 王昌齡  秦時明月漢時關，萬
- 里長征人未還。 但使龍城飛將在，不教胡馬度陰山。 | From Gmail:  Notification settings   <https:/
- /accounts.google.com/AccountChooser?continue=https://classroom.google.co
- m/s?email%3D241013@std.stpaulscollege.edu.h  (from Darren's Study Pipeli
- ne)
-END:VEVENT
-BEGIN:VEVENT
-UID:study-test-q-2026-10-09
-DTSTAMP:20261207T223031
-DTSTART;VALUE=DATE:20261009
-CATEGORIES:Test
-COLOR:#EA4335
-X-APPLE-CALENDAR-COLOR:#EA4335
-SUMMARY:📝 TEST: 中文 《阿Q正傳》閱讀評估
-DESCRIPTION:Time to prep — here's what you've got. Prepare for the closed
- ‑book reading assessment on 《阿Q正傳》 tomorrow — review key passages and th
- emes covered in class. | Complete the reading assessment on 'The True St
- ory of Ah Q' this Friday — review the text thoroughly as it counts towar
- ds your term grade. | Review 《阿Q正傳》 for the reading assessment on Friday
-  — it counts toward your term grade. | From sheet_csv: Announcement: 1. 
- 以後上課請帶備iPad  2. 明天交字帖  (完成第1-4頁)  3. 明天《阿Q正傳》閱讀評估  (閉卷 closed-book)  4. 
- 背誦《出塞》 王昌齡   秦時明月漢時關，萬里長征人未還。 但使龍城飛將在，不教胡馬度陰山。  (from Darren's Study Pip
- eline)
-END:VEVENT
-BEGIN:VEVENT
-UID:study-test-ih-ces-revision-test-2026-10-30
-DTSTAMP:20261207T223031
-DTSTART;VALUE=DATE:20261030
-CATEGORIES:Test
-COLOR:#EA4335
-X-APPLE-CALENDAR-COLOR:#EA4335
-SUMMARY:📝 TEST: IH-CES Revision Test
-DESCRIPTION:Time to prep — here's what you've got. Study for the IH-CES r
- evision test on Friday\, 30 October — focus on the learning focuses outl
- ined by Ms. Chan as this test will cover the key concepts from the unit.
-   (from Darren's Study Pipeline)
-END:VEVENT
-BEGIN:VEVENT
-UID:study-test-ih-ces-revision-test-module-3-1-2026-10-30
-DTSTAMP:20261207T223031
-DTSTART;VALUE=DATE:20261030
-CATEGORIES:Test
-COLOR:#EA4335
-X-APPLE-CALENDAR-COLOR:#EA4335
-SUMMARY:📝 TEST: IH-CES Revision Test Module 3.1
-DESCRIPTION:Time to prep — here's what you've got. Study Module 3.1 learn
- ing focuses this week — the revision test assesses your understanding of
-  the module and is worth a significant portion of your grade.  (from Dar
- ren's Study Pipeline)
-END:VEVENT
-BEGIN:VEVENT
-UID:study-test-physics-chapter-1-test-2026-10-16
-DTSTAMP:20261207T223031
-DTSTART;VALUE=DATE:20261016
-CATEGORIES:Test
-COLOR:#EA4335
-X-APPLE-CALENDAR-COLOR:#EA4335
-SUMMARY:📝 TEST: Physics Chapter 1 Test
-DESCRIPTION:Time to prep — here's what you've got. Review Chapter 1 conce
- pts this week — the test on October 16 covers all chapter material and c
- ounts toward your term grade. | Review Chapter 1 tonight — the test cove
- rs sections 1.1‑1.4 and counts for a significant portion of your grade. 
-  (from Darren's Study Pipeline)
-END:VEVENT
-BEGIN:VEVENT
-UID:study-test-m-programme-screening-test-2026-10-17
-DTSTAMP:20261207T223031
-DTSTART:20261017T140000
-CATEGORIES:Test
-COLOR:#EA4335
-X-APPLE-CALENDAR-COLOR:#EA4335
-SUMMARY:📝 TEST: M³ Programme Screening Test
-DESCRIPTION:Time to prep — here's what you've got. ⏰ 14:00 Attend the M³ 
- screening test on 17 October at HKU from 2:00 pm to 4:00 pm — this test 
- determines eligibility for the advanced mathematics modules running from
-  late October to December. | Attend the HKU M³ Programme screening test 
- on 17 October at 2:00 pm — this test qualifies you for the advanced math
- ematics modules running from late October to December.  (from Darren's S
- tudy Pipeline)
-END:VEVENT
-BEGIN:VEVENT
-UID:study-test-programming-team-selection-test-2026-10-12
-DTSTAMP:20261207T223031
-DTSTART:20261012T154500
-CATEGORIES:Test
-COLOR:#EA4335
-X-APPLE-CALENDAR-COLOR:#EA4335
-SUMMARY:📝 TEST: Programming Team Selection Test @ CR1 and CR2
-DESCRIPTION:Time to prep — here's what you've got. ⏰ 15:45 · 📍 CR1 and CR
- 2 Attend the Programming Team selection test in CR1 and CR2 on Monday 12
-  October at 15:45 — passing qualifies you for the competitive programmin
- g team.  (from Darren's Study Pipeline)
-END:VEVENT
-BEGIN:VEVENT
-UID:study-test-chinese-q-assessment-2026-10-05
-DTSTAMP:20261207T223031
-DTSTART;VALUE=DATE:20261005
-CATEGORIES:Test
-COLOR:#EA4335
-X-APPLE-CALENDAR-COLOR:#EA4335
-SUMMARY:📝 TEST: Chinese - 《阿Q正傳》 Assessment
-DESCRIPTION:Time to prep — here's what you've got. Read 'The True Story o
- f Ah Q' this week — the simple assessment next week covers the text and 
- counts toward your grade.  (from Darren's Study Pipeline)
-END:VEVENT
-BEGIN:VEVENT
-UID:study-test-8-26-27-q-2026-09-28
-DTSTAMP:20261207T223031
-DTSTART;VALUE=DATE:20260928
-CATEGORIES:Test
-COLOR:#EA4335
-X-APPLE-CALENDAR-COLOR:#EA4335
-SUMMARY:📝 TEST: 中三 中文 第8組 26-27 - 《阿Q正傳》簡單評估
-DESCRIPTION:Time to prep — here's what you've got. 下星期將進行《阿Q正傳》的簡單評估（非本星期
- 五），請提前複習課文重點。  (from Darren's Study Pipeline)
-END:VEVENT
-BEGIN:VEVENT
-UID:study-test-3e-p-4-p-39-2026-10-15
-DTSTAMP:20261207T223031
-DTSTART;VALUE=DATE:20261015
-CATEGORIES:Test
-COLOR:#EA4335
-X-APPLE-CALENDAR-COLOR:#EA4335
-SUMMARY:📝 TEST: 3E 中國歷史 - 測驗一 (P.4-P.39\, 袁世凱事蹟)
-DESCRIPTION:Time to prep — here's what you've got. Review pages 4 to 39 f
- or the Chinese History test on October 15 — it covers up to warlord poli
- tics and includes multiple-choice and data-based questions on Yuan Shika
- i.  (from Darren's Study Pipeline)
-END:VEVENT
-BEGIN:VEVENT
-UID:study-test-chapter-1-test-2026-09-17
-DTSTAMP:20261207T223031
-DTSTART;VALUE=DATE:20260917
-CATEGORIES:Test
-COLOR:#EA4335
-X-APPLE-CALENDAR-COLOR:#EA4335
-SUMMARY:📝 TEST: Chapter 1 Test
-DESCRIPTION:Time to prep — here's what you've got. Prepare for the Chapte
- r 1 Test on Thursday covering laws of integral indices\, scientific nota
- tion\, and binary number systems — review the challenging questions we'l
- l tackle next week. | From sheet_csv: Announcement: Dear 3E\,  This week
- \, we completed Chapter 1: Laws of Integral Indices. Weekly Highlights: 
- Scientific Notation: A concise way to represen  (from Darren's Study Pip
- eline)
-END:VEVENT
-BEGIN:VEVENT
-UID:study-test-2026-09-10
-DTSTAMP:20261207T223031
-DTSTART;VALUE=DATE:20260910
-CATEGORIES:Test
-COLOR:#EA4335
-X-APPLE-CALENDAR-COLOR:#EA4335
-SUMMARY:📝 TEST: 中國歷史 - 地圖測驗
-DESCRIPTION:Time to prep — here's what you've got. Prepare for the map qu
- iz on Thursday — it covers the regions studied this term and counts towa
- rd your grade.  (from Darren's Study Pipeline)
-END:VEVENT
-BEGIN:VEVENT
-UID:study-test-english-final-writing-2026-10-16
-DTSTAMP:20261207T223031
-DTSTART;VALUE=DATE:20261016
-CATEGORIES:Test
-COLOR:#EA4335
-X-APPLE-CALENDAR-COLOR:#EA4335
-SUMMARY:📝 TEST: English Final Writing
-DESCRIPTION:Time to prep — here's what you've got. Bring your Writing Boo
- klet to class tomorrow for the final writing exam — it counts toward you
- r term grade.  (from Darren's Study Pipeline)
-END:VEVENT
-BEGIN:VEVENT
-UID:study-test-chinese-in-class-composition-2026-10-29
-DTSTAMP:20261207T223031
-DTSTART;VALUE=DATE:20261029
-CATEGORIES:Test
-COLOR:#EA4335
-X-APPLE-CALENDAR-COLOR:#EA4335
-SUMMARY:📝 TEST: Chinese - In-class Composition
-DESCRIPTION:Time to prep — here's what you've got. Prepare your compositi
- on draft tonight and bring manuscript paper to class tomorrow — the in-c
- lass writing counts toward your term grade.  (from Darren's Study Pipeli
- ne)
-END:VEVENT
-BEGIN:VEVENT
-UID:study-test-2026-09-07
-DTSTAMP:20261207T223031
-DTSTART;VALUE=DATE:20260907
-CATEGORIES:Test
-COLOR:#EA4335
-X-APPLE-CALENDAR-COLOR:#EA4335
-SUMMARY:📝 TEST: 閱讀評估 (暑期課業)
-DESCRIPTION:Time to prep — here's what you've got. Prepare for the readin
- g assessment on Monday — it covers the summer homework and counts toward
-  your term grade. | Prepare for tomorrow's closed-book reading assessmen
- t on summer homework — it includes multiple choice and short answer ques
- tions covering the summer reading material. | Prepare for the closed-boo
- k reading assessment on summer homework tomorrow in class — it includes 
- multiple choice and short answer questions covering the summer reading m
- aterial. | Prepare for the reading assessment on Monday — it covers the 
- summer homework and counts toward your grade. | From sheet_csv: Announce
- ment: 記得明天堂上 閱讀評估 (暑期課業)  閉卷測試(close book) 題目型式含選擇題及短問答。 | From sheet_cs
- v: Announcement: 1. 下星期一 閱讀評估 (暑期課業)   2. 熟讀 ： 《江雪》 千山鳥飛絕，萬徑人蹤滅； 孤舟蓑笠翁，獨
- 釣寒江雪。  《九月九日憶山東兄弟》 獨在異鄉為異客，每逢佳節倍思親。 遙知兄弟登高處，遍插茱萸少一人。      (from Darren's
-  Study Pipeline)
-END:VEVENT
-BEGIN:VEVENT
-UID:study-test-3e-music-singing-exam-2026-11-09
-DTSTAMP:20261207T223031
-DTSTART;VALUE=DATE:20261109
-CATEGORIES:Test
-COLOR:#EA4335
-X-APPLE-CALENDAR-COLOR:#EA4335
-SUMMARY:📝 TEST: 3E Music - Singing Exam
-DESCRIPTION:Time to prep — here's what you've got. Prepare for your Singi
- ng Exam starting 9 November — practice your pieces daily and review the 
- rubric on Google Classroom.  (from Darren's Study Pipeline)
-END:VEVENT
-BEGIN:VEVENT
-UID:study-test-3e-music-instrumental-exam-2027-03-02
-DTSTAMP:20261207T223031
-DTSTART;VALUE=DATE:20270302
-CATEGORIES:Test
-COLOR:#EA4335
-X-APPLE-CALENDAR-COLOR:#EA4335
-SUMMARY:📝 TEST: 3E Music - Instrumental Exam
-DESCRIPTION:Time to prep — here's what you've got. Rehearse your instrume
- nt pieces thoroughly — the instrumental exam starts on 2 March and contr
- ibutes to your final mark.  (from Darren's Study Pipeline)
-END:VEVENT
-BEGIN:VEVENT
-UID:study-test-3e-music-written-exam-2026-09-07
-DTSTAMP:20261207T223031
-DTSTART;VALUE=DATE:20260907
-CATEGORIES:Test
-COLOR:#EA4335
-X-APPLE-CALENDAR-COLOR:#EA4335
-SUMMARY:📝 TEST: 3E Music - Written Exam
-DESCRIPTION:Time to prep — here's what you've got. Review all theory topi
- cs covered this year — the written exam in June will test your comprehen
- sive understanding.  (from Darren's Study Pipeline)
-END:VEVENT
-BEGIN:VEVENT
-UID:study-test-1-2-ipad-2026-11-01
-DTSTAMP:20261207T223031
-DTSTART;VALUE=DATE:20261101
-CATEGORIES:Test
-COLOR:#EA4335
-X-APPLE-CALENDAR-COLOR:#EA4335
-SUMMARY:📝 TEST: 1. 明天用星凱文言文練習  2. 帶iPad    課外閱讀 簡短評估…
-DESCRIPTION:Time to prep — here's what you've got. From sheet_csv: From: 
- "Tze On CHU (Classroom)" <no-reply@classroom.google.com> Subject: New an
- nouncement: "1. 明天用星凱文言文練習  2. 帶iPad    課外閱讀 簡短評估…"   Notification sett 
- | From Gmail:  Notification settings   <https://accounts.google.com/Acco
- untChooser?continue=https://classroom.google.com/s?email%3D241013@std.st
- paulscollege.edu.h  (from Darren's Study Pipeline)
-END:VEVENT
-BEGIN:VEVENT
-UID:study-test-dear-3e-this-week-marked-the-end-of-2026-11-05
-DTSTAMP:20261207T223031
-DTSTART;VALUE=DATE:20261105
-CATEGORIES:Test
-COLOR:#EA4335
-X-APPLE-CALENDAR-COLOR:#EA4335
-SUMMARY:📝 TEST: Dear 3E\,  This week marked the end of…
-DESCRIPTION:Time to prep — here's what you've got. From sheet_csv: From: 
- "Jeffrey Ka Lap NG (Classroom)" <no-reply@classroom.google.com> Subject:
-  New announcement: "Dear 3E\,  This week marked the end of…"   Notific |
-  From sheet_csv: Announcement: Dear 3E\,  This week marked the end of al
- l Junior Algebra topics as we officially transitioned to Geometry\, kick
- ing off Chapter 4: Quadri  (from Darren's Study Pipeline)
-END:VEVENT
-BEGIN:VEVENT
-UID:study-test-1-2026-10-28
-DTSTAMP:20261207T223031
-DTSTART;VALUE=DATE:20261028
-CATEGORIES:Test
-COLOR:#EA4335
-X-APPLE-CALENDAR-COLOR:#EA4335
-SUMMARY:📝 TEST: 1. 記得明天堂上作文，宜先作準備，並帶備原稿紙。 …
-DESCRIPTION:Time to prep — here's what you've got. From sheet_csv: From: 
- "Tze On CHU (Classroom)" <no-reply@classroom.google.com> Subject: New an
- nouncement: "1. 記得明天堂上作文，宜先作準備，並帶備原稿紙。 …"   Notification settings   <h  
- (from Darren's Study Pipeline)
-END:VEVENT
-BEGIN:VEVENT
-UID:study-test-1-2-2026-10-26
-DTSTAMP:20261207T223031
-DTSTART;VALUE=DATE:20261026
-CATEGORIES:Test
-COLOR:#EA4335
-X-APPLE-CALENDAR-COLOR:#EA4335
-SUMMARY:📝 TEST: 1. 作文改正 (補上一段，並改正錯別字。)  2. 完成寫作工作紙練習一。 …
-DESCRIPTION:Time to prep — here's what you've got. From sheet_csv: From: 
- "Tze On CHU (Classroom)" <no-reply@classroom.google.com> Subject: New an
- nouncement: "1. 作文改正 (補上一段，並改正錯別字。)  2. 完成寫作工作紙練習一。 …"   Notification s 
-  (from Darren's Study Pipeline)
-END:VEVENT
-BEGIN:VEVENT
-UID:study-test-ch1-2-test-corr-2026-10-21
-DTSTAMP:20261207T223031
-DTSTART;VALUE=DATE:20261021
-CATEGORIES:Test
-COLOR:#EA4335
-X-APPLE-CALENDAR-COLOR:#EA4335
-SUMMARY:📝 TEST: Ch1-2 Test corr
-DESCRIPTION:Time to prep — here's what you've got. From sheet_csv: From: 
- "Lai Yi KWOK (Classroom)" <no-reply@classroom.google.com> Subject: New a
- ssignment: "Ch1-2 Test corr"   Notification settings   <https://accoun  
- (from Darren's Study Pipeline)
-END:VEVENT
-BEGIN:VEVENT
-UID:study-test-2026-10-19
-DTSTAMP:20261207T223031
-DTSTART;VALUE=DATE:20261019
-CATEGORIES:Test
-COLOR:#EA4335
-X-APPLE-CALENDAR-COLOR:#EA4335
-SUMMARY:📝 TEST: 記得明天  小測《爸爸的花兒落了》
-DESCRIPTION:Time to prep — here's what you've got. From sheet_csv: From: 
- "Tze On CHU (Classroom)" <no-reply@classroom.google.com> Subject: New an
- nouncement: "記得明天  小測《爸爸的花兒落了》"   Notification settings   <https://acc |
-  From Gmail:  Notification settings   <https://accounts.google.com/Accou
- ntChooser?continue=https://classroom.google.com/s?email%3D241013@std.stp
- aulscollege.edu.h  (from Darren's Study Pipeline)
-END:VEVENT
-BEGIN:VEVENT
-UID:study-test-1-2026-10-16
-DTSTAMP:20261207T223031
-DTSTART;VALUE=DATE:20261016
-CATEGORIES:Test
-COLOR:#EA4335
-X-APPLE-CALENDAR-COLOR:#EA4335
-SUMMARY:📝 TEST: 1. 下星期二小測《爸爸的花兒落了》 …
-DESCRIPTION:Time to prep — here's what you've got. From sheet_csv: From: 
- "Tze On CHU (Classroom)" <no-reply@classroom.google.com> Subject: New an
- nouncement: "1. 下星期二小測《爸爸的花兒落了》 …"   Notification settings   <https:// |
-  From Gmail:  Notification settings   <https://accounts.google.com/Accou
- ntChooser?continue=https://classroom.google.com/s?email%3D241013@std.stp
- aulscollege.edu.h  (from Darren's Study Pipeline)
-END:VEVENT
-BEGIN:VEVENT
-UID:study-test-e-2026-10-13
-DTSTAMP:20261207T223031
-DTSTART;VALUE=DATE:20261013
-CATEGORIES:Test
-COLOR:#EA4335
-X-APPLE-CALENDAR-COLOR:#EA4335
-SUMMARY:📝 TEST: 課外閱讀：  劉紹銘《吃馬鈴薯的日子》  香港教育城「e 悅讀學校計劃」…
-DESCRIPTION:Time to prep — here's what you've got. From sheet_csv: From: 
- "Tze On CHU (Classroom)" <no-reply@classroom.google.com> Subject: New an
- nouncement: "課外閱讀：  劉紹銘《吃馬鈴薯的日子》  香港教育城「e 悅讀學校計劃」…"   Notification sett 
-  (from Darren's Study Pipeline)
-END:VEVENT
-BEGIN:VEVENT
-UID:study-test-dear-3e-please-bring-your-writing-2026-10-13
-DTSTAMP:20261207T223031
-DTSTART;VALUE=DATE:20261013
-CATEGORIES:Test
-COLOR:#EA4335
-X-APPLE-CALENDAR-COLOR:#EA4335
-SUMMARY:📝 TEST: Dear 3E\,   Please bring your Writing…
-DESCRIPTION:Time to prep — here's what you've got. From sheet_csv: From: 
- "Candace MOU (Classroom)" <no-reply@classroom.google.com> Subject: New a
- nnouncement: "Dear 3E\,   Please bring your Writing…"   Notification set
-   (from Darren's Study Pipeline)
-END:VEVENT
-BEGIN:VEVENT
-UID:study-test-1-ipad-2-3-p5-6-4-2026-10-13
-DTSTAMP:20261207T223031
-DTSTART;VALUE=DATE:20261013
-CATEGORIES:Test
-COLOR:#EA4335
-X-APPLE-CALENDAR-COLOR:#EA4335
-SUMMARY:📝 TEST: 1 記得帶iPad 上堂  2. 背詩  3. 字帖 P5-6  4 下星期二小測 《爸爸的花兒落了》
-DESCRIPTION:Time to prep — here's what you've got. From sheet_csv: Announ
- cement: 1 記得帶iPad 上堂  2. 背詩  3. 字帖 P5-6  4 下星期二小測 《爸爸的花兒落了》  (from Darre
- n's Study Pipeline)
-END:VEVENT
-BEGIN:VEVENT
-UID:study-test-dear-3e-please-bring-your-writing-b-2026-10-14
-DTSTAMP:20261207T223031
-DTSTART;VALUE=DATE:20261014
-CATEGORIES:Test
-COLOR:#EA4335
-X-APPLE-CALENDAR-COLOR:#EA4335
-SUMMARY:📝 TEST: Dear 3E\,   Please bring your Writing Booklets instead of
-  the Listening book tomo...
-DESCRIPTION:Time to prep — here's what you've got. From sheet_csv: Announ
- cement: Dear 3E\,   Please bring your Writing Booklets instead of the Li
- stening book tomorrow\, as well as your marked Test Paper 1 scripts (I h
- av  (from Darren's Study Pipeline)
-END:VEVENT
-BEGIN:VEVENT
-UID:study-test-10-2026-10-14
-DTSTAMP:20261207T223031
-DTSTART;VALUE=DATE:20261014
-CATEGORIES:Test
-COLOR:#EA4335
-X-APPLE-CALENDAR-COLOR:#EA4335
-SUMMARY:📝 TEST: 舞台劇——「無名碑」(參與的同學將獲加下次的測驗分數10%) 一齣以本校校友、革命烈士楊衢雲的生平事蹟為藍本的舞台
- 劇——「無名碑」。 為鼓勵同學踴躍參與是次難得...
-DESCRIPTION:Time to prep — here's what you've got. From sheet_csv: Announ
- cement: 舞台劇——「無名碑」(參與的同學將獲加下次的測驗分數10%) 一齣以本校校友、革命烈士楊衢雲的生平事蹟為藍本的舞台劇——「無名碑
- 」。 為鼓勵同學踴躍參與是次難得的學習經歷，中史科將為有意觀賞的同學統一購票，學校提供資助。全日制學生門票原價為港幣120元，有興趣觀賞的同學請
-  | From study_scan_queue (source=sheet_csv): Announcement: 舞台劇——「無名碑」(參與
- 的同學將獲加下次的測驗分數10%) 一齣以本校校友、革命烈士楊衢雲的生平事蹟為藍本的舞台劇——「無名碑」。 為鼓勵同學踴躍參與是次難得的學習經歷
- ，中史科將為有意觀賞的同學統一購票，學校提供資助。全日制學生門票原價為港幣120元，有興趣觀賞的同學請  (from Darren's Stud
- y Pipeline)
-END:VEVENT
-BEGIN:VEVENT
-UID:study-test-singing-exam-s5-because-he-lives-ve-2026-10-26
-DTSTAMP:20261207T223031
-DTSTART;VALUE=DATE:20261026
-CATEGORIES:Test
-COLOR:#EA4335
-X-APPLE-CALENDAR-COLOR:#EA4335
-SUMMARY:📝 TEST: Singing Exam:  S5 Because He Lives (Verse 1-2) S6 I asked
-  the Lord (Verse 2-5) S...
-DESCRIPTION:Time to prep — here's what you've got. From sheet_csv: Announ
- cement: Singing Exam:  S5 Because He Lives (Verse 1-2) S6 I asked the Lo
- rd (Verse 2-5) S24 Pass It On (Verse 1-2)  Choose 1 hymn\, and sing in a
-    (from Darren's Study Pipeline)
-END:VEVENT
-BEGIN:VEVENT
-UID:study-test-1-ipad-2-3-2026-10-07
-DTSTAMP:20261207T223031
-DTSTART;VALUE=DATE:20261007
-CATEGORIES:Test
-COLOR:#EA4335
-X-APPLE-CALENDAR-COLOR:#EA4335
-SUMMARY:📝 TEST: 1. 明天上堂帶iPad  2. 明天交單元筆記(如未交)  3. 星期五…
-DESCRIPTION:Time to prep — here's what you've got. From sheet_csv: From: 
- "Tze On CHU (Classroom)" <no-reply@classroom.google.com> Subject: New an
- nouncement: "1. 明天上堂帶iPad  2. 明天交單元筆記(如未交)  3. 星期五…"   Notification set 
-  (from Darren's Study Pipeline)
-END:VEVENT
-BEGIN:VEVENT
-UID:study-test-1-p1-2-2-2026-10-06
-DTSTAMP:20261207T223031
-DTSTART;VALUE=DATE:20261006
-CATEGORIES:Test
-COLOR:#EA4335
-X-APPLE-CALENDAR-COLOR:#EA4335
-SUMMARY:📝 TEST: 1. 明天背默《五柳先生傳》+ 成語P1\,2 (帶原稿紙)  2. 星期五…
-DESCRIPTION:Time to prep — here's what you've got. From sheet_csv: From: 
- "Tze On CHU (Classroom)" <no-reply@classroom.google.com> Subject: New an
- nouncement: "1. 明天背默《五柳先生傳》+ 成語P1\,2 (帶原稿紙)  2. 星期五…"   Notification set
-   (from Darren's Study Pipeline)
-END:VEVENT
-BEGIN:VEVENT
-UID:study-test-dear-boys-i-would-like-to-schedule--2026-10-06
-DTSTAMP:20261207T223031
-DTSTART;VALUE=DATE:20261006
-CATEGORIES:Test
-COLOR:#EA4335
-X-APPLE-CALENDAR-COLOR:#EA4335
-SUMMARY:📝 TEST: Dear boys\, I would like to schedule two…
-DESCRIPTION:Time to prep — here's what you've got. From sheet_csv: From: 
- "Hiu Yee\, Joyce CHAN (Classroom)" <no-reply@classroom.google.com> Subje
- ct: New announcement: "Dear boys\, I would like to schedule two…"   Noti
-   (from Darren's Study Pipeline)
-END:VEVENT
-BEGIN:VEVENT
-UID:study-test-1-p1-2-2-q-2026-10-07
-DTSTAMP:20261207T223031
-DTSTART;VALUE=DATE:20261007
-CATEGORIES:Test
-COLOR:#EA4335
-X-APPLE-CALENDAR-COLOR:#EA4335
-SUMMARY:📝 TEST: 1. 明天背默《五柳先生傳》+ 成語P1\,2 (帶原稿紙)  2. 星期五 《阿Q正傳》閱讀評估
-DESCRIPTION:Time to prep — here's what you've got. From sheet_csv: Announ
- cement: 1. 明天背默《五柳先生傳》+ 成語P1\,2 (帶原稿紙)  2. 星期五 《阿Q正傳》閱讀評估  (from Darren'
- s Study Pipeline)
-END:VEVENT
-BEGIN:VEVENT
-UID:study-test-there-will-be-a-test-for-chapter-1--2026-10-16
-DTSTAMP:20261207T223031
-DTSTART;VALUE=DATE:20261016
-CATEGORIES:Test
-COLOR:#EA4335
-X-APPLE-CALENDAR-COLOR:#EA4335
-SUMMARY:📝 TEST: There will be a test for chapter 1 on the following week 
- (16 Oct) Cheers.
-DESCRIPTION:Time to prep — here's what you've got. From sheet_csv: Announ
- cement:  There will be a test for chapter 1 on the following week (16 Oc
- t) Cheers.  (from Darren's Study Pipeline)
-END:VEVENT
-BEGIN:VEVENT
-UID:study-test-q-2026-09-28
-DTSTAMP:20261207T223031
-DTSTART;VALUE=DATE:20260928
-CATEGORIES:Test
-COLOR:#EA4335
-X-APPLE-CALENDAR-COLOR:#EA4335
-SUMMARY:📝 TEST: 本星期請閱讀《阿Q正傳》，下星期會簡單評估(不是本星期五)，原定本星期的默書亦會…
-DESCRIPTION:Time to prep — here's what you've got. From sheet_csv: From: 
- "Tze On CHU (Classroom)" <no-reply@classroom.google.com> Subject: New an
- nouncement: "本星期請閱讀《阿Q正傳》，下星期會簡單評估(不是本星期五)，原定本星期的默書亦會…"   Notification  
-  (from Darren's Study Pipeline)
-END:VEVENT
-BEGIN:VEVENT
-UID:study-test-q-q-https-z-2026-10-02
-DTSTAMP:20261207T223031
-DTSTART;VALUE=DATE:20261002
-CATEGORIES:Test
-COLOR:#EA4335
-X-APPLE-CALENDAR-COLOR:#EA4335
-SUMMARY:📝 TEST: 本星期請閱讀《阿Q正傳》，下星期會簡單評估(不是本星期五)，原定本星期的默書亦會改為下星期。  《阿Q正傳》 ht
- tps://z
-DESCRIPTION:Time to prep — here's what you've got. Recovered from queue  
- (from Darren's Study Pipeline)
-END:VEVENT
-BEGIN:VEVENT
-UID:study-test-dear-3e-this-week-we-continued-2026-10-15
-DTSTAMP:20261207T223031
-DTSTART;VALUE=DATE:20261015
-CATEGORIES:Test
-COLOR:#EA4335
-X-APPLE-CALENDAR-COLOR:#EA4335
-SUMMARY:📝 TEST: Dear 3E\,  This week\, we continued…
-DESCRIPTION:Time to prep — here's what you've got. From sheet_csv: From: 
- "Jeffrey Ka Lap NG (Classroom)" <no-reply@classroom.google.com> Subject:
-  New announcement: "Dear 3E\,  This week\, we continued…"   Notification
-   | From sheet_csv: Announcement: Dear 3E\,  This week\, we continued Ch
- apter 2 by diving into Simple Interest and Compound Interest. (Note on v
- ariables: P = Principal\, A = | From sheet_csv: From: "Jeffrey Ka Lap NG
-  (Classroom)" <no-reply@classroom.google.com> Subject: New announcement:
-  "Dear 3E\, This week\, we wrapped up…"   Notification  (from Darren's S
- tudy Pipeline)
-END:VEVENT
-BEGIN:VEVENT
-UID:study-test-invitation-to-join-the-computer-aid-2026-09-28
-DTSTAMP:20261207T223031
-DTSTART;VALUE=DATE:20260928
-CATEGORIES:Test
-COLOR:#EA4335
-X-APPLE-CALENDAR-COLOR:#EA4335
-SUMMARY:📝 TEST: Invitation to join the computer-aided design (CAD) course
-DESCRIPTION:Time to prep — here's what you've got. From sheet_csv: From: 
- Haoxiang HU <211073@std.stpaulscollege.edu.hk> Subject: Invitation to jo
- in the computer-aided design (CAD) course  Dear fellow students\,  I ho 
-  (from Darren's Study Pipeline)
-END:VEVENT
-BEGIN:VEVENT
-UID:study-test-relief-features-2026-09-25
-DTSTAMP:20261207T223031
-DTSTART;VALUE=DATE:20260925
-CATEGORIES:Test
-COLOR:#EA4335
-X-APPLE-CALENDAR-COLOR:#EA4335
-SUMMARY:📝 TEST: Relief features
-DESCRIPTION:Time to prep — here's what you've got. From sheet_csv: From: 
- "Wing Hin YU (Classroom)" <no-reply@classroom.google.com> Subject: New a
- ssignment: "Relief features"   Notification settings   <https://accoun  
- (from Darren's Study Pipeline)
-END:VEVENT
-BEGIN:VEVENT
-UID:study-test-oncert-example-for-concert-report-h-2026-09-23
-DTSTAMP:20261207T223031
-DTSTART;VALUE=DATE:20260923
-CATEGORIES:Test
-COLOR:#EA4335
-X-APPLE-CALENDAR-COLOR:#EA4335
-SUMMARY:📝 TEST: oncert Example for Concert Report:  HK…
-DESCRIPTION:Time to prep — here's what you've got. From sheet_csv: From: 
- "Paul Siu Hang KOO (Classroom)" <no-reply@classroom.google.com> Subject:
-  New announcement: "oncert Example for Concert Report:  HK…"   Notifi  (
- from Darren's Study Pipeline)
-END:VEVENT
-BEGIN:VEVENT
-UID:study-test-oncert-example-for-concert-report-h-2026-09-24
-DTSTAMP:20261207T223031
-DTSTART;VALUE=DATE:20260924
-CATEGORIES:Test
-COLOR:#EA4335
-X-APPLE-CALENDAR-COLOR:#EA4335
-SUMMARY:📝 TEST: oncert Example for Concert Report:  HK Phil: National Day
-  Concert: Zitong Wang P...
-DESCRIPTION:Time to prep — here's what you've got. From study_scan_queue 
- (source=sheet_csv): Announcement: oncert Example for Concert Report:  HK
-  Phil: National Day Concert: Zitong Wang Plays Prokofiev\, Date: 2026/09
- /24 Hong Kong Sinfonietta —  (from Darren's Study Pipeline)
-END:VEVENT
-BEGIN:VEVENT
-UID:study-test-territory-wide-inter-school-nationa-2026-09-23
-DTSTAMP:20261207T223031
-DTSTART;VALUE=DATE:20260923
-CATEGORIES:Test
-COLOR:#EA4335
-X-APPLE-CALENDAR-COLOR:#EA4335
-SUMMARY:📝 TEST: Territory-wide Inter-school National Security Knowledge C
- hallenge (2026/27)  Dea...
-DESCRIPTION:Time to prep — here's what you've got. From sheet_csv: Announ
- cement: Territory-wide Inter-school National Security Knowledge Challeng
- e (2026/27)  Dear boys\,  You are cordially invited to complete the capt
- i  (from Darren's Study Pipeline)
-END:VEVENT
-BEGIN:VEVENT
-UID:study-test-data-file-for-test-paper-1-2026-09-21
-DTSTAMP:20261207T223031
-DTSTART;VALUE=DATE:20260921
-CATEGORIES:Test
-COLOR:#EA4335
-X-APPLE-CALENDAR-COLOR:#EA4335
-SUMMARY:📝 TEST: Data File for Test Paper 1
-DESCRIPTION:Time to prep — here's what you've got. From sheet_csv: From: 
- "Candace MOU (Classroom)" <no-reply@classroom.google.com> Subject: New a
- nnouncement: "Data File for Test Paper 1"   Notification settings   <h  
- (from Darren's Study Pipeline)
-END:VEVENT
-BEGIN:VEVENT
-UID:study-test-dear-3e-this-week-we-wrapped-up-cha-2026-10-15
-DTSTAMP:20261207T223031
-DTSTART;VALUE=DATE:20261015
-CATEGORIES:Test
-COLOR:#EA4335
-X-APPLE-CALENDAR-COLOR:#EA4335
-SUMMARY:📝 TEST: Dear 3E\, This week\, we wrapped up Chapter 1 and officia
- lly kicked off Chapter 2:...
-DESCRIPTION:Time to prep — here's what you've got. From sheet_csv: Announ
- cement: Dear 3E\, This week\, we wrapped up Chapter 1 and officially kic
- ked off Chapter 2: More about Percentage. Weekly Highlights: Translating
-  W  (from Darren's Study Pipeline)
-END:VEVENT
-BEGIN:VEVENT
-UID:study-test-hello-3e-for-monday-s-single-lesson-2026-09-18
-DTSTAMP:20261207T223031
-DTSTART;VALUE=DATE:20260918
-CATEGORIES:Test
-COLOR:#EA4335
-X-APPLE-CALENDAR-COLOR:#EA4335
-SUMMARY:📝 TEST: Hello 3E! For Monday's single lesson…
-DESCRIPTION:Time to prep — here's what you've got. From sheet_csv: From: 
- "Candace MOU (Classroom)" <no-reply@classroom.google.com> Subject: New a
- nnouncement: "Hello 3E! For Monday's single lesson…"   Notification set 
-  (from Darren's Study Pipeline)
-END:VEVENT
-BEGIN:VEVENT
-UID:study-test-hello-3e-for-monday-s-single-lesson-2026-09-21
-DTSTAMP:20261207T223031
-DTSTART;VALUE=DATE:20260921
-CATEGORIES:Test
-COLOR:#EA4335
-X-APPLE-CALENDAR-COLOR:#EA4335
-SUMMARY:📝 TEST: Hello 3E! For Monday's single lesson (Period 1)\, please 
- bring your Performance P...
-DESCRIPTION:Time to prep — here's what you've got. From sheet_csv: Announ
- cement: Hello 3E! For Monday's single lesson (Period 1)\, please bring y
- our Performance Plus Listening book. We will use the Data File for Test 
- P  (from Darren's Study Pipeline)
-END:VEVENT
-BEGIN:VEVENT
-UID:study-test-2026-10-15-p-4-p-39-p-29-2026-09-17
-DTSTAMP:20261207T223031
-DTSTART;VALUE=DATE:20260917
-CATEGORIES:Test
-COLOR:#EA4335
-X-APPLE-CALENDAR-COLOR:#EA4335
-SUMMARY:📝 TEST: 中國歷史測驗一 日期: 2026年10月15日星期四 範圍: P.4-P.39(更新至p.29軍閥政治） 選擇題、
- 資料題（關於袁世凱的事蹟)
-DESCRIPTION:Time to prep — here's what you've got. From sheet_csv: Announ
- cement: 中國歷史測驗一 日期: 2026年10月15日星期四 範圍: P.4-P.39(更新至p.29軍閥政治） 選擇題、資料題（關於袁
- 世凱的事蹟)  (from Darren's Study Pipeline)
-END:VEVENT
-BEGIN:VEVENT
-UID:study-test-1st-term-singing-exam-start-from-th-2027-03-20
-DTSTAMP:20261207T223031
-DTSTART;VALUE=DATE:20270320
-CATEGORIES:Test
-COLOR:#EA4335
-X-APPLE-CALENDAR-COLOR:#EA4335
-SUMMARY:📝 TEST: 1st Term: Singing Exam (start from the 9th November\, 202
- 6) Concert Report (1st D...
-DESCRIPTION:Time to prep — here's what you've got. From sheet_csv: Announ
- cement: 1st Term: Singing Exam (start from the 9th November\, 2026) Conc
- ert Report (1st December 2026) Worksheets 2nd Term: Instrumental Exam (s
- t  (from Darren's Study Pipeline)
-END:VEVENT
-BEGIN:VEVENT
-UID:study-test-2026-9-10-2026-09-10
-DTSTAMP:20261207T223031
-DTSTART;VALUE=DATE:20260910
-CATEGORIES:Test
-COLOR:#EA4335
-X-APPLE-CALENDAR-COLOR:#EA4335
-SUMMARY:📝 TEST: 地圖測驗及交地圖工作紙 --  2026年9月10日星期四
-DESCRIPTION:Time to prep — here's what you've got. From sheet_csv: Announ
- cement: 地圖測驗及交地圖工作紙 --  2026年9月10日星期四  (from Darren's Study Pipeline)
-END:VEVENT
-BEGIN:VEVENT
-UID:study-test-2026-10-15-p-4-p-39-2026-10-15
-DTSTAMP:20261207T223031
-DTSTART;VALUE=DATE:20261015
-CATEGORIES:Test
-COLOR:#EA4335
-X-APPLE-CALENDAR-COLOR:#EA4335
-SUMMARY:📝 TEST: 中國歷史測驗一 日期: 2026年10月15日星期四 範圍: P.4-P.39…
-DESCRIPTION:Time to prep — here's what you've got. From Gmail:  Notificat
- ion settings   <https://accounts.google.com/AccountChooser?continue=http
- s://classroom.google.com/s?email%3D241013@std.stpaulscollege.edu.h  (fro
- m Darren's Study Pipeline)
-END:VEVENT
-BEGIN:VEVENT
-UID:study-test-new-modules-and-screening-test-hku--2026-09-18
-DTSTAMP:20261207T223031
-DTSTART;VALUE=DATE:20260918
-CATEGORIES:Test
-COLOR:#EA4335
-X-APPLE-CALENDAR-COLOR:#EA4335
-SUMMARY:📝 TEST: New Modules and Screening Test - HKU Multidimensional Mat
- hematic
-DESCRIPTION:Time to prep — here's what you've got. From queue recovery  (
- from Darren's Study Pipeline)
-END:VEVENT
-BEGIN:VEVENT
-UID:study-test-answers-to-chapter-tests-2026-09-19
-DTSTAMP:20261207T223031
-DTSTART;VALUE=DATE:20260919
-CATEGORIES:Test
-COLOR:#EA4335
-X-APPLE-CALENDAR-COLOR:#EA4335
-SUMMARY:📝 TEST: Answers to Chapter Tests
-DESCRIPTION:Time to prep — here's what you've got. From Gmail:  Notificat
- ion settings   <https://accounts.google.com/AccountChooser?continue=http
- s://classroom.google.com/s?email%3D241013@std.stpaulscollege.edu.h  (fro
- m Darren's Study Pipeline)
-END:VEVENT
-BEGIN:VEVENT
-UID:study-test-programming-team-2026-2027-selectio-2026-10-09
-DTSTAMP:20261207T223031
-DTSTART;VALUE=DATE:20261009
-CATEGORIES:Test
-COLOR:#EA4335
-X-APPLE-CALENDAR-COLOR:#EA4335
-SUMMARY:📝 TEST: Programming Team 2026-2027 Selection Test
-DESCRIPTION:Time to prep — here's what you've got. From Gmail: Dear all\,
-   The Programming Team is currently initiating its first recruitment cyc
- le to identify and train capable students for upcoming inter-schoo  (fro
- m Darren's Study Pipeline)
-END:VEVENT
-BEGIN:VEVENT
-UID:study-test-there-will-be-a-test-for-chapter-1--2026-10-02
-DTSTAMP:20261207T223031
-DTSTART;VALUE=DATE:20261002
-CATEGORIES:Test
-COLOR:#EA4335
-X-APPLE-CALENDAR-COLOR:#EA4335
-SUMMARY:📝 TEST: There will be a test for chapter 1 on…
-DESCRIPTION:Time to prep — here's what you've got. From Gmail:  Notificat
- ion settings   <https://accounts.google.com/AccountChooser?continue=http
- s://classroom.google.com/s?email%3D241013@std.stpaulscollege.edu.h  (fro
- m Darren's Study Pipeline)
-END:VEVENT
-BEGIN:VEVENT
-UID:study-test-singing-exam-s5-because-he-2026-10-12
-DTSTAMP:20261207T223031
-DTSTART;VALUE=DATE:20261012
-CATEGORIES:Test
-COLOR:#EA4335
-X-APPLE-CALENDAR-COLOR:#EA4335
-SUMMARY:📝 TEST: Singing Exam:  S5 Because He…
-DESCRIPTION:Time to prep — here's what you've got. From Gmail:  Notificat
- ion settings   <https://accounts.google.com/AccountChooser?continue=http
- s://classroom.google.com/s?email%3D241013@std.stpaulscollege.edu.h  (fro
- m Darren's Study Pipeline)
-END:VEVENT
-BEGIN:VEVENT
-UID:study-test-q-2026-10-14
-DTSTAMP:20261207T223031
-DTSTART;VALUE=DATE:20261014
-CATEGORIES:Test
-COLOR:#EA4335
-X-APPLE-CALENDAR-COLOR:#EA4335
-SUMMARY:📝 TEST: 阿Q正傳 閱讀評估
-DESCRIPTION:Time to prep — here's what you've got. From Gmail:  Notificat
- ion settings   <https://accounts.google.com/AccountChooser?continue=http
- s://classroom.google.com/s?email%3D241013@std.stpaulscollege.edu.h  (fro
- m Darren's Study Pipeline)
-END:VEVENT
-BEGIN:VEVENT
-UID:study-test-2022-tsa-1-2026-10-15
-DTSTAMP:20261207T223031
-DTSTART;VALUE=DATE:20261015
-CATEGORIES:Test
-COLOR:#EA4335
-X-APPLE-CALENDAR-COLOR:#EA4335
-SUMMARY:📝 TEST: 2022 TSA 聆聽(分卷1)
-DESCRIPTION:Time to prep — here's what you've got. From Gmail:  Notificat
- ion settings   <https://accounts.google.com/AccountChooser?continue=http
- s://classroom.google.com/s?email%3D241013@std.stpaulscollege.edu.h  (fro
- m Darren's Study Pipeline)
-END:VEVENT
-BEGIN:VEVENT
-UID:study-test-first-term-uniform-test-syllabus-2026-10-23
-DTSTAMP:20261207T223031
-DTSTART;VALUE=DATE:20261023
-CATEGORIES:Test
-COLOR:#EA4335
-X-APPLE-CALENDAR-COLOR:#EA4335
-SUMMARY:📝 TEST: First Term Uniform Test Syllabus
-DESCRIPTION:Time to prep — here's what you've got. From Gmail:  Notificat
- ion settings   <https://accounts.google.com/AccountChooser?continue=http
- s://classroom.google.com/s?email%3D241013@std.stpaulscollege.edu.h  (fro
- m Darren's Study Pipeline)
-END:VEVENT
-BEGIN:VEVENT
-UID:study-test-test-solutions-2026-10-30
-DTSTAMP:20261207T223031
-DTSTART;VALUE=DATE:20261030
-CATEGORIES:Test
-COLOR:#EA4335
-X-APPLE-CALENDAR-COLOR:#EA4335
-SUMMARY:📝 TEST: Test solutions
-DESCRIPTION:Time to prep — here's what you've got. From Gmail:  Notificat
- ion settings   <https://accounts.google.com/AccountChooser?continue=http
- s://classroom.google.com/s?email%3D241013@std.stpaulscollege.edu.h  (fro
- m Darren's Study Pipeline)
-END:VEVENT
-BEGIN:VEVENT
-UID:study-test-ch1-2-test-corr-2026-11-03
-DTSTAMP:20261207T223031
-DTSTART;VALUE=DATE:20261103
-CATEGORIES:Test
-COLOR:#EA4335
-X-APPLE-CALENDAR-COLOR:#EA4335
-SUMMARY:📝 TEST: Ch1-2 Test corr
-DESCRIPTION:Time to prep — here's what you've got. From Gmail:  Notificat
- ion settings   <https://accounts.google.com/AccountChooser?continue=http
- s://classroom.google.com/s?email%3D241013@std.stpaulscollege.edu.h  (fro
- m Darren's Study Pipeline)
-END:VEVENT
-BEGIN:VEVENT
-UID:study-test-good-work-module-3-1-revision-test-2026-11-03
-DTSTAMP:20261207T223031
-DTSTART;VALUE=DATE:20261103
-CATEGORIES:Test
-COLOR:#EA4335
-X-APPLE-CALENDAR-COLOR:#EA4335
-SUMMARY:📝 TEST: Good work: Module 3.1 Revision Test
-DESCRIPTION:Time to prep — here's what you've got. From Gmail:  Notificat
- ion settings   <https://accounts.google.com/AccountChooser?continue=http
- s://classroom.google.com/s?email%3D241013@std.stpaulscollege.edu.h  (fro
- m Darren's Study Pipeline)
-END:VEVENT
-BEGIN:VEVENT
-UID:study-test-e-2026-11-10
-DTSTAMP:20261207T223031
-DTSTART;VALUE=DATE:20261110
-CATEGORIES:Test
-COLOR:#EA4335
-X-APPLE-CALENDAR-COLOR:#EA4335
-SUMMARY:📝 TEST: 記得本星期完成 e 悅讀，下星期評估  胡燕青 《蝦子香》散文集：…
-DESCRIPTION:Time to prep — here's what you've got. From Gmail:  Notificat
- ion settings   <https://accounts.google.com/AccountChooser?continue=http
- s://classroom.google.com/s?email%3D241013@std.stpaulscollege.edu.h  (fro
- m Darren's Study Pipeline)
-END:VEVENT
-BEGIN:VEVENT
-UID:study-test-uniform-test-date-4-dec-2026-fri-2026-12-04
-DTSTAMP:20261207T223031
-DTSTART;VALUE=DATE:20261204
-CATEGORIES:Test
-COLOR:#EA4335
-X-APPLE-CALENDAR-COLOR:#EA4335
-SUMMARY:📝 TEST: Uniform Test  Date: 4 Dec 2026 (Fri)…
-DESCRIPTION:Time to prep — here's what you've got. From Gmail:  Notificat
- ion settings   <https://accounts.google.com/AccountChooser?continue=http
- s://classroom.google.com/s?email%3D241013@std.stpaulscollege.edu.h  (fro
- m Darren's Study Pipeline)
-END:VEVENT
-BEGIN:VEVENT
-UID:study-test-ch2-chemistry-test-rescheduled-to-2-2026-11-24
-DTSTAMP:20261207T223031
-DTSTART;VALUE=DATE:20261124
-CATEGORIES:Test
-COLOR:#EA4335
-X-APPLE-CALENDAR-COLOR:#EA4335
-SUMMARY:📝 TEST: Ch2 Chemistry Test (rescheduled to 24 Nov due to Sports D
- ay)
-DESCRIPTION:Time to prep — here's what you've got. Ch2 test rescheduled f
- rom original date to 24 Nov because of Sports Day on 17 Nov. Source: Gma
- il announcement from Nov 2.  (from Darren's Study Pipeline)
-END:VEVENT
-BEGIN:VEVENT
-UID:study-test-mathematics-team-2026-2027-selectio-2026-09-05
-DTSTAMP:20261207T223031
-DTSTART;VALUE=DATE:20260905
-CATEGORIES:Test
-COLOR:#EA4335
-X-APPLE-CALENDAR-COLOR:#EA4335
-SUMMARY:📝 TEST: Mathematics Team 2026-2027 Selection Test
-DESCRIPTION:Time to prep — here's what you've got. From Gmail rescan: Hel
- lo I am from 1D 20 Hayden Lui\, I want to do the form for the maths team
-  today but it said unavailable\,but the deline is 7th of sep on or befor
- e\,ca  (from Darren's Study Pipeline)
-END:VEVENT
-BEGIN:VEVENT
-UID:study-test-1st-term-singing-exam-start-from-th-2026-09-07
-DTSTAMP:20261207T223031
-DTSTART;VALUE=DATE:20260907
-CATEGORIES:Test
-COLOR:#EA4335
-X-APPLE-CALENDAR-COLOR:#EA4335
-SUMMARY:📝 TEST: 1st Term: Singing Exam (start from the…
-DESCRIPTION:Time to prep — here's what you've got. From Gmail rescan:  No
- tification settings   <https://accounts.google.com/AccountChooser?contin
- ue=https://classroom.google.com/s?email%3D241013@std.stpaulscollege.edu.
- h  (from Darren's Study Pipeline)
-END:VEVENT
-BEGIN:VEVENT
-UID:study-test-chapter-4-test-quadrilaterals-resch-2026-11-27
-DTSTAMP:20261207T223031
-DTSTART;VALUE=DATE:20261127
-CATEGORIES:Test
-COLOR:#EA4335
-X-APPLE-CALENDAR-COLOR:#EA4335
-SUMMARY:📝 TEST: Chapter 4 Test - Quadrilaterals (Rescheduled)
-DESCRIPTION:Time to prep — here's what you've got. Chapter 4 Test resched
- uled to 27 November (Thursday). Source: Gmail announcement from Jeffrey 
- Ka Lap NG (Classroom)\, 3E Math\, posted 14 Nov 2026.  (from Darren's St
- udy Pipeline)
-END:VEVENT
-BEGIN:VEVENT
-UID:study-test-master-the-english-language-hkdse-w-2026-10-09
-DTSTAMP:20261207T223031
-DTSTART;VALUE=DATE:20261009
-CATEGORIES:Test
-COLOR:#EA4335
-X-APPLE-CALENDAR-COLOR:#EA4335
-SUMMARY:📝 TEST: Master the English Language HKDSE with SCMP's Mock Exam –
-  Limited Early Bird Off...
-DESCRIPTION:Time to prep — here's what you've got. From Gmail full rescan
- : View in browser https://subscriptionstudentandgrowth.cmail20.com/t/t-e
- -ydjdidtt-irttltbth-q/  Dear Student\,  It's time to get exam ready with
-  the   (from Darren's Study Pipeline)
-END:VEVENT
-BEGIN:VEVENT
-UID:study-test-11-12-2026-12-08
-DTSTAMP:20261207T223031
-DTSTART;VALUE=DATE:20261208
-CATEGORIES:Test
-COLOR:#EA4335
-X-APPLE-CALENDAR-COLOR:#EA4335
-SUMMARY:📝 TEST: 第一課習慣用語小測 (第11-12頁)
-DESCRIPTION:Time to prep — here's what you've got. Prepare for tomorrow's
-  quiz on Lesson 1 idioms (pages 11-12) — review the vocabulary and usage
-  patterns tonight. | Review the idioms on pages 11‑12 tonight — the quiz
-  tomorrow covers Lesson 1 and will affect your term score. | Review the 
- idioms on pages 11-12 of Lesson 1 tonight — the quiz tomorrow covers the
- se phrases and counts toward your grade.  (from Darren's Study Pipeline)
-END:VEVENT
-END:VCALENDAR
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//DarrenStudy//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:study-study_tests-0-20261102
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261102
+DTEND;VALUE=DATE:20261102
+SUMMARY:TEST: 課外閱讀簡短評估 劉紹銘《吃馬鈴薯的日子》
+DESCRIPTION:Bring your iPad tomorrow for the short assessment on 'Days of Eating Potatoes' — the reading is available on Hong Kong Reading City. | Bring your iPad for the short extracurricular reading assessment on 'The Days of Eating Potatoes' — the assessment covers the e-reading material and is part of your coursework. | From sheet_csv: Announcement: 1. 明天用星凱文言文練習\n\n2. 帶iPad    課外閱讀 簡短評估\n劉紹銘《吃馬鈴薯的日子》\n香港教育城「e 悅讀學校計劃」\nhttps://www.hkreadingcity.net/book/details/5faa445f6a0b62e32c8b4749 | From sheet_csv: From: "Tze On CHU (Classroom)" <no-reply@classroom.google.com>\nSubject: New assignment: "劉紹銘《吃馬鈴薯的日子》閱後評估"\n\n\nNotification settings  \n<https://accoun
+X-SRC:0
+END:VEVENT
+BEGIN:VEVENT
+UID:study-study_tests-1-20261105
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261105
+SUMMARY:TEST: Math Chapter 3 Test
+DESCRIPTION:Review Chapter 3 factorization techniques tonight — the test on Thursday covers multi-part problems\, pattern recognition\, and calculator verification (Formula 01). | Prepare for the Chapter 3 test on Thursday covering all Junior Algebra topics — review the full solution guides on Google Classroom to master the material before the exam. | Prepare for the Chapter 3 factorization test on Thursday — it covers multi-part questions and calculator verification\, and counts toward your mid-year exam. | Prepare for the Chapter 3 test on November 5 — it covers factorization techniques from Chapter 3 and counts toward your mid-year exam. Review multi-part questions and practice using previous results.
+X-SRC:0
+END:VEVENT
+BEGIN:VEVENT
+UID:study-study_tests-2-20261102
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261102
+DTEND;VALUE=DATE:20261102
+SUMMARY:TEST: Chinese - Extracurricular Reading Assessment
+DESCRIPTION:Prepare for the extracurricular reading assessment moved to Monday — review your reading materials over the weekend as it counts toward your term grade.
+X-SRC:0
+END:VEVENT
+BEGIN:VEVENT
+UID:study-study_tests-3-20261102
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261102
+DTEND;VALUE=DATE:20261102
+SUMMARY:TEST: 中三 中文 第8組 26-27 - 課外閱讀評估
+DESCRIPTION:Prepare for the extracurricular reading assessment on Monday — it has been postponed from the original date.
+X-SRC:0
+END:VEVENT
+BEGIN:VEVENT
+UID:study-study_tests-4-20261029
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261029
+SUMMARY:TEST: 中文堂上作文
+DESCRIPTION:今晚準備好草稿 — 明天堂上作文涵蓋指定題目，佔學期成績一部分。
+X-SRC:0
+END:VEVENT
+BEGIN:VEVENT
+UID:study-study_tests-5-20261030
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261030
+DTEND;VALUE=DATE:20261030
+SUMMARY:TEST: 課外閱讀簡短評估
+DESCRIPTION:星期五前閱讀劉紹銘《吃馬鈴薯的日子》 — 這是e悅讀計劃的評估，會考核你的閱讀理解。
+X-SRC:0
+END:VEVENT
+BEGIN:VEVENT
+UID:study-study_tests-6-20261030
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261030
+DTEND;VALUE=DATE:20261030
+SUMMARY:TEST: Chinese - Extracurricular Reading Quiz (吃馬鈴薯的日子)
+DESCRIPTION:Review the story 《吃馬鈴薯的日子》 on the HK Reading City platform before Friday — the short quiz will test your comprehension and counts for your reading grade.
+X-SRC:0
+END:VEVENT
+BEGIN:VEVENT
+UID:study-study_tests-7-20261029
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261029
+SUMMARY:TEST: 課外閱讀 簡短評估
+DESCRIPTION:Prepare for the short extracurricular reading assessment on Thursday — it covers 《吃馬鈴薯的日子》 from the e-reading platform. | Prepare for Thursday's short reading assessment on 《吃馬鈴薯的日子》 — it counts toward your term grade. | Prepare for Thursday's short reading assessment on 《吃馬鈴薯的日子》 — review the e‑reading material on Hong Kong Reading City so you can answer the questions confidently. | From sheet_csv: Announcement: 1. 記得明天堂上作文，宜先作準備，並帶備原稿紙。\n\n2.暫定星期五課外閱讀 簡短評估\n劉紹銘《吃馬鈴薯的日子》\n香港教育城「e 悅讀學校計劃」\nhttps://www.hkreadingcity.net/book/details/5faa445f6a0b62e32c8b | From sheet_csv: Announcement: 1. 作文改正 (補上一段，並改正錯別字。)\n\n2. 完成寫作工作紙練習一。\n\n3. 星期四 課外閱讀 簡短評估\n\n劉紹銘《吃馬鈴薯的日子》香港教育城「e 悅讀學校計劃」\nhttps://www.hkreadingcity.net/book/details/5faa445 | Recovered from queue
+X-SRC:0
+END:VEVENT
+BEGIN:VEVENT
+UID:study-study_tests-8-20261027
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261027
+SUMMARY:TEST: English Listening Paper
+DESCRIPTION:Bring your Data File to class tomorrow to complete the Listening Paper — it covers the remaining sections and counts toward your term grade. | Bring your Data File to class tomorrow for the Listening Paper — the paper will be completed and counts toward your grade.
+X-SRC:0
+END:VEVENT
+BEGIN:VEVENT
+UID:study-study_tests-9-20261105
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261105
+SUMMARY:TEST: First Term Uniform Test
+DESCRIPTION:Read the uploaded syllabus on Google Classroom thoroughly and begin revision for the First Term Uniform Test on 5 November — this test covers the first term curriculum and is a major assessment.
+X-SRC:0
+END:VEVENT
+BEGIN:VEVENT
+UID:study-study_tests-10-20261020
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261020
+DTEND;VALUE=DATE:20261020
+SUMMARY:TEST: 小測《爸爸的花兒落了》
+DESCRIPTION:Prepare for the Chinese quiz on 'Father's Flowers Have Fallen' tomorrow — review the text tonight so you're ready for the in-class assessment. | Prepare for tomorrow's Chinese quiz on 'Father's Flowers Have Fallen' — review the text and key passages tonight as it counts toward your term grade. | Prepare for the quiz on 'Father's Flowers Fell' next Tuesday — review the text and notes to score well in this Chinese assessment. | Prepare for the quiz on 《爸爸的花兒落了》 next Tuesday — review the text\, key phrases\, and comprehension questions. | Prepare for the quiz on 《爸爸的花兒落了》 next Tuesday — review the poem and class notes so you’re ready for the test. | Review the text '爸爸的花兒落了' tonight — the quiz covers this reading and counts toward your Chinese grade. | From sheet_csv: Announcement: 記得明天\n\n小測《爸爸的花兒落了》 | From sheet_csv: Announcement: 1. 下星期二小測《爸爸的花兒落了》\n\n2. 課外閱讀：劉紹銘《吃馬鈴薯的日子》\n香港教育城「e 悅讀學校計劃」\nhttps://www.hkreadingcity.net/book/details/5faa445f6a0b62e32c8b4749\n\n3. 字帖P5-6\n
+X-SRC:0
+END:VEVENT
+BEGIN:VEVENT
+UID:study-study_tests-11-20261027
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261027
+SUMMARY:TEST: 中三 中文 第8組 26-27 - 爸爸的花兒落了 小測
+DESCRIPTION:Prepare for the quiz on 《爸爸的花兒落了》 by reviewing the text and notes — the test covers key passages and counts toward your term grade. | Review the text 《爸爸的花兒落了》 for the Chinese quiz on 2026-10-27 — focus on key passages and vocabulary to perform well in class.
+X-SRC:0
+END:VEVENT
+BEGIN:VEVENT
+UID:study-study_tests-12-20261016
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261016
+DTEND;VALUE=DATE:20261016
+SUMMARY:TEST: Final Writing – bring Writing Booklet
+DESCRIPTION:Pack your Writing Booklet tonight so you’re ready for the final writing session tomorrow.
+X-SRC:0
+END:VEVENT
+BEGIN:VEVENT
+UID:study-study_tests-13-20261019
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261019
+DTEND;VALUE=DATE:20261019
+SUMMARY:TEST: Chinese - Reading Assessment on '吃馬鈴薯的日子'
+DESCRIPTION:Complete reading '吃馬鈴薯的日子' on Hong Kong Education City platform — a simple post-reading assessment will be held next week to check understanding.
+X-SRC:0
+END:VEVENT
+BEGIN:VEVENT
+UID:study-study_tests-14-20261019
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261019
+DTEND;VALUE=DATE:20261019
+SUMMARY:TEST: 中三中文第8組 - 課外閱讀《吃馬鈴薯的日子》閱後評估
+DESCRIPTION:Complete reading 《吃馬鈴薯的日子》 on the e-Reading platform this week — the post-reading assessment next week will cover the story content and counts towards your Chinese grade.
+X-SRC:0
+END:VEVENT
+BEGIN:VEVENT
+UID:study-study_tests-15-20261026
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261026
+DTEND;VALUE=DATE:20261026
+SUMMARY:TEST: Singing Exam - Hymn Selection (S5 Because He Lives\, S6 I asked the Lord\, S24 Pass It On)
+DESCRIPTION:Prepare your chosen hymn (S5 Because He Lives verses 1-2\, S6 I asked the Lord verses 2-5\, or S24 Pass It On verses 1-2) and practice singing in a pair — the exam starts on 26 Oct and counts toward your Music grade. | From sheet_csv: From: "Paul Siu Hang KOO (Classroom)" <no-reply@classroom.google.com>\nSubject: New announcement: "Singing Exam:\n\nS5 Because He…"\n\n\nNotification setti
+X-SRC:0
+END:VEVENT
+BEGIN:VEVENT
+UID:study-study_tests-16-20261026
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261026
+DTEND;VALUE=DATE:20261026
+SUMMARY:TEST: 3E Music - Singing Exam (Choose 1 hymn\, duet)
+DESCRIPTION:Practice your chosen hymn with a partner and be ready to perform from 26 Oct — the singing exam counts toward your music grade.
+X-SRC:0
+END:VEVENT
+BEGIN:VEVENT
+UID:study-study_tests-17-20261015
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261015
+DTEND;VALUE=DATE:20261015
+SUMMARY:TEST: 3E Math Chapter 2 Test
+DESCRIPTION:Review Chapter 2 factorization patterns and practice challenging questions before Thursday's test — it covers grouping\, trial & error\, and calculator verification. | Prepare for the Chapter 2 test on 15 October — it covers salaries tax and compound interest\, and counts toward your term grade. | Prepare for the Chapter 2 test on 15 October — it covers Salaries Tax and Compound Interest and counts toward your term grade. | Prepare for the Chapter 2 test on 15 October covering simple and compound interest — it includes word problems and formula applications. | Prepare for the Chapter 2 test on 15 October by reviewing percentage change\, successive change\, and simple/compound interest — this test covers all weekly highlights and contributes to your term grade. | Prepare for the Chapter 2 test on 15 October — it covers percentage change\, successive change\, and simple/compound interest.
+X-SRC:0
+END:VEVENT
+BEGIN:VEVENT
+UID:study-study_tests-18-20261009
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261009
+DTEND;VALUE=DATE:20261009
+SUMMARY:TEST: Ah Q Reading Assessment
+DESCRIPTION:Prepare for the closed-book reading assessment on 'The True Story of Ah Q' tomorrow — review the text and key themes as it counts toward your term grade.
+X-SRC:0
+END:VEVENT
+BEGIN:VEVENT
+UID:study-study_tests-19-20261008
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261008
+DTEND;VALUE=DATE:20261008
+SUMMARY:TEST: 阿Q正傳 閱讀評估
+DESCRIPTION:Complete the 阿Q正傳 reading assessment form on Google Forms — it's part of your Chinese reading evaluation. | From sheet_csv: From: "Tze On CHU (Classroom)" <no-reply@classroom.google.com>\nSubject: New announcement: "1. 明天交字帖  (完成第1-4頁)\n\n2. 明天《阿Q正傳》閱讀評估…"\n\n\nNotification sett | From sheet_csv: Announcement: 1. 明天上堂帶iPad\n\n2. 明天交單元筆記(如未交)\n\n3. 星期五 《阿Q正傳》閱讀評估\n\n4. 背誦\n\n《出塞》 王昌齡 \n秦時明月漢時關，萬里長征人未還。\n但使龍城飛將在，不教胡馬度陰山。 | From Gmail: \nNotification settings  \n<https://accounts.google.com/AccountChooser?continue=https://classroom.google.com/s?email%3D241013@std.stpaulscollege.edu.h
+X-SRC:0
+END:VEVENT
+BEGIN:VEVENT
+UID:study-study_tests-20-20261009
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261009
+DTEND;VALUE=DATE:20261009
+SUMMARY:TEST: 中文 《阿Q正傳》閱讀評估
+DESCRIPTION:Prepare for the closed‑book reading assessment on 《阿Q正傳》 tomorrow — review key passages and themes covered in class. | Complete the reading assessment on 'The True Story of Ah Q' this Friday — review the text thoroughly as it counts towards your term grade. | Review 《阿Q正傳》 for the reading assessment on Friday — it counts toward your term grade. | From sheet_csv: Announcement: 1. 以後上課請帶備iPad\n\n2. 明天交字帖  (完成第1-4頁)\n\n3. 明天《阿Q正傳》閱讀評估  (閉卷 closed-book)\n\n4. 背誦《出塞》 王昌齡 \n\n秦時明月漢時關，萬里長征人未還。\n但使龍城飛將在，不教胡馬度陰山。
+X-SRC:0
+END:VEVENT
+BEGIN:VEVENT
+UID:study-study_tests-21-20261030
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261030
+DTEND;VALUE=DATE:20261030
+SUMMARY:TEST: IH-CES Revision Test
+DESCRIPTION:Study for the IH-CES revision test on Friday\, 30 October — focus on the learning focuses outlined by Ms. Chan as this test will cover the key concepts from the unit.
+X-SRC:0
+END:VEVENT
+BEGIN:VEVENT
+UID:study-study_tests-22-20261030
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261030
+DTEND;VALUE=DATE:20261030
+SUMMARY:TEST: IH-CES Revision Test Module 3.1
+DESCRIPTION:Study Module 3.1 learning focuses this week — the revision test assesses your understanding of the module and is worth a significant portion of your grade.
+X-SRC:0
+END:VEVENT
+BEGIN:VEVENT
+UID:study-study_tests-23-20261016
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261016
+DTEND;VALUE=DATE:20261016
+SUMMARY:TEST: Physics Chapter 1 Test
+DESCRIPTION:Review Chapter 1 concepts this week — the test on October 16 covers all chapter material and counts toward your term grade. | Review Chapter 1 tonight — the test covers sections 1.1‑1.4 and counts for a significant portion of your grade.
+X-SRC:0
+END:VEVENT
+BEGIN:VEVENT
+UID:study-study_tests-24-20261017
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261017
+SUMMARY:TEST: M³ Programme Screening Test
+DESCRIPTION:Attend the M³ screening test on 17 October at HKU from 2:00 pm to 4:00 pm — this test determines eligibility for the advanced mathematics modules running from late October to December. | Attend the HKU M³ Programme screening test on 17 October at 2:00 pm — this test qualifies you for the advanced mathematics modules running from late October to December.
+X-SRC:0
+END:VEVENT
+BEGIN:VEVENT
+UID:study-study_tests-25-20261012
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261012
+DTEND;VALUE=DATE:20261012
+SUMMARY:TEST: Programming Team Selection Test
+DESCRIPTION:Attend the Programming Team selection test in CR1 and CR2 on Monday 12 October at 15:45 — passing qualifies you for the competitive programming team.
+X-SRC:0
+END:VEVENT
+BEGIN:VEVENT
+UID:study-study_tests-26-20261005
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261005
+DTEND;VALUE=DATE:20261005
+SUMMARY:TEST: Chinese - 《阿Q正傳》 Assessment
+DESCRIPTION:Read 'The True Story of Ah Q' this week — the simple assessment next week covers the text and counts toward your grade.
+X-SRC:0
+END:VEVENT
+BEGIN:VEVENT
+UID:study-study_tests-27-20260928
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20260928
+DTEND;VALUE=DATE:20260928
+SUMMARY:TEST: 中三 中文 第8組 26-27 - 《阿Q正傳》簡單評估
+DESCRIPTION:下星期將進行《阿Q正傳》的簡單評估（非本星期五），請提前複習課文重點。
+X-SRC:0
+END:VEVENT
+BEGIN:VEVENT
+UID:study-study_tests-28-20261015
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261015
+DTEND;VALUE=DATE:20261015
+SUMMARY:TEST: 3E 中國歷史 - 測驗一 (P.4-P.39\, 袁世凱事蹟)
+DESCRIPTION:Review pages 4 to 39 for the Chinese History test on October 15 — it covers up to warlord politics and includes multiple-choice and data-based questions on Yuan Shikai.
+X-SRC:0
+END:VEVENT
+BEGIN:VEVENT
+UID:study-study_tests-29-20260917
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20260917
+DTEND;VALUE=DATE:20260917
+SUMMARY:TEST: Chapter 1 Test
+DESCRIPTION:Prepare for the Chapter 1 Test on Thursday covering laws of integral indices\, scientific notation\, and binary number systems — review the challenging questions we'll tackle next week. | From sheet_csv: Announcement: Dear 3E\,\n\nThis week\, we completed Chapter 1: Laws of Integral Indices.\nWeekly Highlights:\nScientific Notation: A concise way to represen
+X-SRC:0
+END:VEVENT
+BEGIN:VEVENT
+UID:study-study_tests-30-20260910
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20260910
+DTEND;VALUE=DATE:20260910
+SUMMARY:TEST: 中國歷史 - 地圖測驗
+DESCRIPTION:Prepare for the map quiz on Thursday — it covers the regions studied this term and counts toward your grade.
+X-SRC:0
+END:VEVENT
+BEGIN:VEVENT
+UID:study-study_tests-31-20261016
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261016
+DTEND;VALUE=DATE:20261016
+SUMMARY:TEST: English Final Writing
+DESCRIPTION:Bring your Writing Booklet to class tomorrow for the final writing exam — it counts toward your term grade.
+X-SRC:0
+END:VEVENT
+BEGIN:VEVENT
+UID:study-study_tests-32-20261029
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261029
+SUMMARY:TEST: Chinese - In-class Composition
+DESCRIPTION:Prepare your composition draft tonight and bring manuscript paper to class tomorrow — the in-class writing counts toward your term grade.
+X-SRC:0
+END:VEVENT
+BEGIN:VEVENT
+UID:study-study_tests-33-20260907
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20260907
+DTEND;VALUE=DATE:20260907
+SUMMARY:TEST: 閱讀評估 (暑期課業)
+DESCRIPTION:Prepare for the reading assessment on Monday — it covers the summer homework and counts toward your term grade. | Prepare for tomorrow's closed-book reading assessment on summer homework — it includes multiple choice and short answer questions covering the summer reading material. | Prepare for the closed-book reading assessment on summer homework tomorrow in class — it includes multiple choice and short answer questions covering the summer reading material. | Prepare for the reading assessment on Monday — it covers the summer homework and counts toward your grade. | From sheet_csv: Announcement: 記得明天堂上 閱讀評估 (暑期課業)\n\n閉卷測試(close book)\n題目型式含選擇題及短問答。 | From sheet_csv: Announcement: 1. 下星期一 閱讀評估 (暑期課業) \n\n2. 熟讀 ：\n《江雪》\n千山鳥飛絕，萬徑人蹤滅；\n孤舟蓑笠翁，獨釣寒江雪。\n\n《九月九日憶山東兄弟》\n獨在異鄉為異客，每逢佳節倍思親。\n遙知兄弟登高處，遍插茱萸少一人。\n\n\n\n
+X-SRC:ann_877596821656
+END:VEVENT
+BEGIN:VEVENT
+UID:study-study_tests-34-20261109
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261109
+SUMMARY:TEST: 3E Music - Singing Exam
+DESCRIPTION:Prepare for your Singing Exam starting 9 November — practice your pieces daily and review the rubric on Google Classroom.
+X-SRC:ann_878000845365
+END:VEVENT
+BEGIN:VEVENT
+UID:study-study_tests-35-20270302
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270302
+SUMMARY:TEST: 3E Music - Instrumental Exam
+DESCRIPTION:Rehearse your instrument pieces thoroughly — the instrumental exam starts on 2 March and contributes to your final mark.
+X-SRC:ann_878000845365
+END:VEVENT
+BEGIN:VEVENT
+UID:study-study_tests-36-20260907
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20260907
+DTEND;VALUE=DATE:20260907
+SUMMARY:TEST: 3E Music - Written Exam
+DESCRIPTION:Review all theory topics covered this year — the written exam in June will test your comprehensive understanding.
+X-SRC:ann_878000845365
+END:VEVENT
+BEGIN:VEVENT
+UID:study-study_tests-37-20261101
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261101
+SUMMARY:TEST: 1. 明天用星凱文言文練習\n\n2. 帶iPad    課外閱讀 簡短評估…
+DESCRIPTION:From sheet_csv: From: "Tze On CHU (Classroom)" <no-reply@classroom.google.com>\nSubject: New announcement: "1. 明天用星凱文言文練習\n\n2. 帶iPad    課外閱讀 簡短評估…"\n\n\nNotification sett | From Gmail: \nNotification settings  \n<https://accounts.google.com/AccountChooser?continue=https://classroom.google.com/s?email%3D241013@std.stpaulscollege.edu.h
+X-SRC:gmail_1a1973d21c96d850
+END:VEVENT
+BEGIN:VEVENT
+UID:study-study_tests-38-20261105
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261105
+SUMMARY:TEST: Dear 3E\,\n\nThis week marked the end of…
+DESCRIPTION:From sheet_csv: From: "Jeffrey Ka Lap NG (Classroom)" <no-reply@classroom.google.com>\nSubject: New announcement: "Dear 3E\,\n\nThis week marked the end of…"\n\n\nNotific | From sheet_csv: Announcement: Dear 3E\,\n\nThis week marked the end of all Junior Algebra topics as we officially transitioned to Geometry\, kicking off Chapter 4: Quadri
+X-SRC:gmail_1a18f797a24854fb
+END:VEVENT
+BEGIN:VEVENT
+UID:study-study_tests-39-20261029
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261029
+SUMMARY:TEST: 明天堂上繼續完成餘下作文。\n\n原定的課外閱讀評估將順延至星期一。
+DESCRIPTION:From sheet_csv: From: "Tze On CHU (Classroom)" <no-reply@classroom.google.com>\nSubject: New announcement: "明天堂上繼續完成餘下作文。\n\n原定的課外閱讀評估將順延至星期一。"\n\n\nNotification settings  | From Gmail: \nNotification settings  \n<https://accounts.google.com/AccountChooser?continue=https://classroom.google.com/s?email%3D241013@std.stpaulscollege.edu.h
+X-SRC:gmail_1a186946d302cd3d
+END:VEVENT
+BEGIN:VEVENT
+UID:study-study_tests-40-20261030
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261030
+DTEND;VALUE=DATE:20261030
+SUMMARY:TEST: 明天堂上繼續完成餘下作文。\n\n原定的課外閱讀評估將順延至星期一。
+DESCRIPTION:From sheet_csv: Announcement: 明天堂上繼續完成餘下作文。\n\n原定的課外閱讀評估將順延至星期一。
+X-SRC:ann_896517087053
+END:VEVENT
+BEGIN:VEVENT
+UID:study-study_tests-41-20261028
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261028
+SUMMARY:TEST: 1. 記得明天堂上作文，宜先作準備，並帶備原稿紙。\n…
+DESCRIPTION:From sheet_csv: From: "Tze On CHU (Classroom)" <no-reply@classroom.google.com>\nSubject: New announcement: "1. 記得明天堂上作文，宜先作準備，並帶備原稿紙。\n…"\n\n\nNotification settings  \n<h
+X-SRC:gmail_1a18193753c359d7
+END:VEVENT
+BEGIN:VEVENT
+UID:study-study_tests-42-20261026
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261026
+DTEND;VALUE=DATE:20261026
+SUMMARY:TEST: 1. 作文改正 (補上一段，並改正錯別字。)\n\n2. 完成寫作工作紙練習一。\n…
+DESCRIPTION:From sheet_csv: From: "Tze On CHU (Classroom)" <no-reply@classroom.google.com>\nSubject: New announcement: "1. 作文改正 (補上一段，並改正錯別字。)\n\n2. 完成寫作工作紙練習一。\n…"\n\n\nNotification s
+X-SRC:gmail_1a177301d9ed7c41
+END:VEVENT
+BEGIN:VEVENT
+UID:study-study_tests-43-20261021
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261021
+DTEND;VALUE=DATE:20261021
+SUMMARY:TEST: Ch1-2 Test corr
+DESCRIPTION:From sheet_csv: From: "Lai Yi KWOK (Classroom)" <no-reply@classroom.google.com>\nSubject: New assignment: "Ch1-2 Test corr"\n\n\nNotification settings  \n<https://accoun
+X-SRC:gmail_1a1580f7bfaa90df
+END:VEVENT
+BEGIN:VEVENT
+UID:study-study_tests-44-20261019
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261019
+DTEND;VALUE=DATE:20261019
+SUMMARY:TEST: 記得明天\n\n小測《爸爸的花兒落了》
+DESCRIPTION:From sheet_csv: From: "Tze On CHU (Classroom)" <no-reply@classroom.google.com>\nSubject: New announcement: "記得明天\n\n小測《爸爸的花兒落了》"\n\n\nNotification settings  \n<https://acc | From Gmail: \nNotification settings  \n<https://accounts.google.com/AccountChooser?continue=https://classroom.google.com/s?email%3D241013@std.stpaulscollege.edu.h
+X-SRC:gmail_1a1522beea7afbef
+END:VEVENT
+BEGIN:VEVENT
+UID:study-study_tests-45-20261016
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261016
+DTEND;VALUE=DATE:20261016
+SUMMARY:TEST: 1. 下星期二小測《爸爸的花兒落了》\n…
+DESCRIPTION:From sheet_csv: From: "Tze On CHU (Classroom)" <no-reply@classroom.google.com>\nSubject: New announcement: "1. 下星期二小測《爸爸的花兒落了》\n…"\n\n\nNotification settings  \n<https:// | From Gmail: \nNotification settings  \n<https://accounts.google.com/AccountChooser?continue=https://classroom.google.com/s?email%3D241013@std.stpaulscollege.edu.h
+X-SRC:gmail_1a143ccd18224888
+END:VEVENT
+BEGIN:VEVENT
+UID:study-study_tests-46-20261013
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261013
+DTEND;VALUE=DATE:20261013
+SUMMARY:TEST: 課外閱讀：\n\n劉紹銘《吃馬鈴薯的日子》\n\n香港教育城「e 悅讀學校計劃」…
+DESCRIPTION:From sheet_csv: From: "Tze On CHU (Classroom)" <no-reply@classroom.google.com>\nSubject: New announcement: "課外閱讀：\n\n劉紹銘《吃馬鈴薯的日子》\n\n香港教育城「e 悅讀學校計劃」…"\n\n\nNotification sett
+X-SRC:gmail_1a1343b1fa683281
+END:VEVENT
+BEGIN:VEVENT
+UID:study-study_tests-47-20261013
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261013
+DTEND;VALUE=DATE:20261013
+SUMMARY:TEST: Dear 3E\, \n\nPlease bring your Writing…
+DESCRIPTION:From sheet_csv: From: "Candace MOU (Classroom)" <no-reply@classroom.google.com>\nSubject: New announcement: "Dear 3E\, \n\nPlease bring your Writing…"\n\n\nNotification set
+X-SRC:gmail_1a1341376cadb82f
+END:VEVENT
+BEGIN:VEVENT
+UID:study-study_tests-48-20261013
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261013
+DTEND;VALUE=DATE:20261013
+SUMMARY:TEST: 1 記得帶iPad 上堂\n\n2. 背詩\n\n3. 字帖 P5-6\n\n4 下星期二小測 《爸爸的花兒落了》
+DESCRIPTION:From sheet_csv: Announcement: 1 記得帶iPad 上堂\n\n2. 背詩\n\n3. 字帖 P5-6\n\n4 下星期二小測 《爸爸的花兒落了》
+X-SRC:ann_891733101925
+END:VEVENT
+BEGIN:VEVENT
+UID:study-study_tests-49-20261014
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261014
+DTEND;VALUE=DATE:20261014
+SUMMARY:TEST: Dear 3E\, \n\nPlease bring your Writing Booklets instead of the Listening book tomo...
+DESCRIPTION:From sheet_csv: Announcement: Dear 3E\, \n\nPlease bring your Writing Booklets instead of the Listening book tomorrow\, as well as your marked Test Paper 1 scripts (I hav
+X-SRC:ann_891767310634
+END:VEVENT
+BEGIN:VEVENT
+UID:study-study_tests-50-20261014
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261014
+DTEND;VALUE=DATE:20261014
+SUMMARY:TEST: 舞台劇——「無名碑」(參與的同學將獲加下次的測驗分數10%)\n一齣以本校校友、革命烈士楊衢雲的生平事蹟為藍本的舞台劇——「無名碑」。\n為鼓勵同學踴躍參與是次難得...
+DESCRIPTION:From sheet_csv: Announcement: 舞台劇——「無名碑」(參與的同學將獲加下次的測驗分數10%)\n一齣以本校校友、革命烈士楊衢雲的生平事蹟為藍本的舞台劇——「無名碑」。\n為鼓勵同學踴躍參與是次難得的學習經歷，中史科將為有意觀賞的同學統一購票，學校提供資助。全日制學生門票原價為港幣120元，有興趣觀賞的同學請 | From study_scan_queue (source=sheet_csv): Announcement: 舞台劇——「無名碑」(參與的同學將獲加下次的測驗分數10%)\n一齣以本校校友、革命烈士楊衢雲的生平事蹟為藍本的舞台劇——「無名碑」。\n為鼓勵同學踴躍參與是次難得的學習經歷，中史科將為有意觀賞的同學統一購票，學校提供資助。全日制學生門票原價為港幣120元，有興趣觀賞的同學請
+X-SRC:ann_890496416471
+END:VEVENT
+BEGIN:VEVENT
+UID:study-study_tests-51-20261026
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261026
+DTEND;VALUE=DATE:20261026
+SUMMARY:TEST: Singing Exam:\n\nS5 Because He Lives (Verse 1-2)\nS6 I asked the Lord (Verse 2-5)\nS...
+DESCRIPTION:From sheet_csv: Announcement: Singing Exam:\n\nS5 Because He Lives (Verse 1-2)\nS6 I asked the Lord (Verse 2-5)\nS24 Pass It On (Verse 1-2)\n\nChoose 1 hymn\, and sing in a 
+X-SRC:ann_890489266258
+END:VEVENT
+BEGIN:VEVENT
+UID:study-study_tests-52-20261007
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261007
+DTEND;VALUE=DATE:20261007
+SUMMARY:TEST: 1. 明天上堂帶iPad\n\n2. 明天交單元筆記(如未交)\n\n3. 星期五…
+DESCRIPTION:From sheet_csv: From: "Tze On CHU (Classroom)" <no-reply@classroom.google.com>\nSubject: New announcement: "1. 明天上堂帶iPad\n\n2. 明天交單元筆記(如未交)\n\n3. 星期五…"\n\n\nNotification set
+X-SRC:gmail_1a11564ea5e91281
+END:VEVENT
+BEGIN:VEVENT
+UID:study-study_tests-53-20261006
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261006
+DTEND;VALUE=DATE:20261006
+SUMMARY:TEST: 1. 明天背默《五柳先生傳》+ 成語P1\,2 (帶原稿紙)\n\n2. 星期五…
+DESCRIPTION:From sheet_csv: From: "Tze On CHU (Classroom)" <no-reply@classroom.google.com>\nSubject: New announcement: "1. 明天背默《五柳先生傳》+ 成語P1\,2 (帶原稿紙)\n\n2. 星期五…"\n\n\nNotification set
+X-SRC:gmail_1a1102a67571d9aa
+END:VEVENT
+BEGIN:VEVENT
+UID:study-study_tests-54-20261006
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261006
+DTEND;VALUE=DATE:20261006
+SUMMARY:TEST: Dear boys\,\nI would like to schedule two…
+DESCRIPTION:From sheet_csv: From: "Hiu Yee\, Joyce CHAN (Classroom)" <no-reply@classroom.google.com>\nSubject: New announcement: "Dear boys\,\nI would like to schedule two…"\n\n\nNoti
+X-SRC:gmail_1a10efd4b9b04656
+END:VEVENT
+BEGIN:VEVENT
+UID:study-study_tests-55-20261007
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261007
+DTEND;VALUE=DATE:20261007
+SUMMARY:TEST: 1. 明天背默《五柳先生傳》+ 成語P1\,2 (帶原稿紙)\n\n2. 星期五 《阿Q正傳》閱讀評估
+DESCRIPTION:From sheet_csv: Announcement: 1. 明天背默《五柳先生傳》+ 成語P1\,2 (帶原稿紙)\n\n2. 星期五 《阿Q正傳》閱讀評估
+X-SRC:ann_873843241131
+END:VEVENT
+BEGIN:VEVENT
+UID:study-study_tests-56-20261016
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261016
+DTEND;VALUE=DATE:20261016
+SUMMARY:TEST: There will be a test for chapter 1 on the following week (16 Oct)\nCheers.
+DESCRIPTION:From sheet_csv: Announcement: \nThere will be a test for chapter 1 on the following week (16 Oct)\nCheers.
+X-SRC:ann_888682312522
+END:VEVENT
+BEGIN:VEVENT
+UID:study-study_tests-57-20260928
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20260928
+DTEND;VALUE=DATE:20260928
+SUMMARY:TEST: 本星期請閱讀《阿Q正傳》，下星期會簡單評估(不是本星期五)，原定本星期的默書亦會…
+DESCRIPTION:From sheet_csv: From: "Tze On CHU (Classroom)" <no-reply@classroom.google.com>\nSubject: New announcement: "本星期請閱讀《阿Q正傳》，下星期會簡單評估(不是本星期五)，原定本星期的默書亦會…"\n\n\nNotification 
+X-SRC:gmail_1a0e657b56ea6e12
+END:VEVENT
+BEGIN:VEVENT
+UID:study-study_tests-58-20261002
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261002
+DTEND;VALUE=DATE:20261002
+SUMMARY:TEST: 本星期請閱讀《阿Q正傳》，下星期會簡單評估(不是本星期五)，原定本星期的默書亦會改為下星期。  《阿Q正傳》 https://z
+DESCRIPTION:Recovered from queue
+X-SRC:queue_recovery
+END:VEVENT
+BEGIN:VEVENT
+UID:study-study_tests-59-20261015
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261015
+DTEND;VALUE=DATE:20261015
+SUMMARY:TEST: Dear 3E\,\n\nThis week\, we continued…
+DESCRIPTION:From sheet_csv: From: "Jeffrey Ka Lap NG (Classroom)" <no-reply@classroom.google.com>\nSubject: New announcement: "Dear 3E\,\n\nThis week\, we continued…"\n\n\nNotification  | From sheet_csv: Announcement: Dear 3E\,\n\nThis week\, we continued Chapter 2 by diving into Simple Interest and Compound Interest.\n(Note on variables: P = Principal\, A = | From sheet_csv: From: "Jeffrey Ka Lap NG (Classroom)" <no-reply@classroom.google.com>\nSubject: New announcement: "Dear 3E\,\nThis week\, we wrapped up…"\n\n\nNotification
+X-SRC:gmail_1a0db3b44a826a63
+END:VEVENT
+BEGIN:VEVENT
+UID:study-study_tests-60-20260928
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20260928
+DTEND;VALUE=DATE:20260928
+SUMMARY:TEST: Invitation to join the computer-aided design (CAD) course
+DESCRIPTION:From sheet_csv: From: Haoxiang HU <211073@std.stpaulscollege.edu.hk>\nSubject: Invitation to join the computer-aided design (CAD) course\n\nDear fellow students\,\n\nI ho
+X-SRC:gmail_1a0cfa58801c022b
+END:VEVENT
+BEGIN:VEVENT
+UID:study-study_tests-61-20260925
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20260925
+DTEND;VALUE=DATE:20260925
+SUMMARY:TEST: Relief features
+DESCRIPTION:From sheet_csv: From: "Wing Hin YU (Classroom)" <no-reply@classroom.google.com>\nSubject: New assignment: "Relief features"\n\n\nNotification settings  \n<https://accoun
+X-SRC:gmail_1a0cc04048b8ee76
+END:VEVENT
+BEGIN:VEVENT
+UID:study-study_tests-62-20260923
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20260923
+DTEND;VALUE=DATE:20260923
+SUMMARY:TEST: oncert Example for Concert Report:\n\nHK…
+DESCRIPTION:From sheet_csv: From: "Paul Siu Hang KOO (Classroom)" <no-reply@classroom.google.com>\nSubject: New announcement: "oncert Example for Concert Report:\n\nHK…"\n\n\nNotifi
+X-SRC:gmail_1a0cbb8452b75270
+END:VEVENT
+BEGIN:VEVENT
+UID:study-study_tests-63-20260924
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20260924
+DTEND;VALUE=DATE:20260924
+SUMMARY:TEST: oncert Example for Concert Report:  HK Phil: National Day Concert: Zitong Wang P...
+DESCRIPTION:From study_scan_queue (source=sheet_csv): Announcement: oncert Example for Concert Report:\n\nHK Phil: National Day Concert: Zitong Wang Plays Prokofiev\, Date: 2026/09/24\nHong Kong Sinfonietta —
+X-SRC:scan_queue_149528
+END:VEVENT
+BEGIN:VEVENT
+UID:study-study_tests-64-20260923
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20260923
+DTEND;VALUE=DATE:20260923
+SUMMARY:TEST: Territory-wide Inter-school National Security Knowledge Challenge (2026/27)\n\nDea...
+DESCRIPTION:From sheet_csv: Announcement: Territory-wide Inter-school National Security Knowledge Challenge (2026/27)\n\nDear boys\,\n\nYou are cordially invited to complete the capti
+X-SRC:ann_886495036521
+END:VEVENT
+BEGIN:VEVENT
+UID:study-study_tests-65-20260921
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20260921
+DTEND;VALUE=DATE:20260921
+SUMMARY:TEST: Data File for Test Paper 1
+DESCRIPTION:From sheet_csv: From: "Candace MOU (Classroom)" <no-reply@classroom.google.com>\nSubject: New announcement: "Data File for Test Paper 1"\n\n\nNotification settings  \n<h
+X-SRC:gmail_1a0c164c47abc2b3
+END:VEVENT
+BEGIN:VEVENT
+UID:study-study_tests-66-20261015
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261015
+DTEND;VALUE=DATE:20261015
+SUMMARY:TEST: Dear 3E\,\nThis week\, we wrapped up Chapter 1 and officially kicked off Chapter 2:...
+DESCRIPTION:From sheet_csv: Announcement: Dear 3E\,\nThis week\, we wrapped up Chapter 1 and officially kicked off Chapter 2: More about Percentage.\nWeekly Highlights:\nTranslating W
+X-SRC:ann_873206335652
+END:VEVENT
+BEGIN:VEVENT
+UID:study-study_tests-67-20260918
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20260918
+DTEND;VALUE=DATE:20260918
+SUMMARY:TEST: Hello 3E! For Monday's single lesson…
+DESCRIPTION:From sheet_csv: From: "Candace MOU (Classroom)" <no-reply@classroom.google.com>\nSubject: New announcement: "Hello 3E! For Monday's single lesson…"\n\n\nNotification set
+X-SRC:gmail_1a0b26d8dfc7f981
+END:VEVENT
+BEGIN:VEVENT
+UID:study-study_tests-68-20260921
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20260921
+DTEND;VALUE=DATE:20260921
+SUMMARY:TEST: Hello 3E! For Monday's single lesson (Period 1)\, please bring your Performance P...
+DESCRIPTION:From sheet_csv: Announcement: Hello 3E! For Monday's single lesson (Period 1)\, please bring your Performance Plus Listening book. We will use the Data File for Test P
+X-SRC:ann_885829206477
+END:VEVENT
+BEGIN:VEVENT
+UID:study-study_tests-69-20260917
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20260917
+DTEND;VALUE=DATE:20260917
+SUMMARY:TEST: 中國歷史測驗一\n日期: 2026年10月15日星期四\n範圍: P.4-P.39(更新至p.29軍閥政治）\n選擇題、資料題（關於袁世凱的事蹟)
+DESCRIPTION:From sheet_csv: Announcement: 中國歷史測驗一\n日期: 2026年10月15日星期四\n範圍: P.4-P.39(更新至p.29軍閥政治）\n選擇題、資料題（關於袁世凱的事蹟)
+X-SRC:ann_885305300972
+END:VEVENT
+BEGIN:VEVENT
+UID:study-study_tests-70-20270320
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270320
+SUMMARY:TEST: 1st Term:\nSinging Exam (start from the 9th November\, 2026)\nConcert Report (1st D...
+DESCRIPTION:From sheet_csv: Announcement: 1st Term:\nSinging Exam (start from the 9th November\, 2026)\nConcert Report (1st December 2026)\nWorksheets\n2nd Term:\nInstrumental Exam (st
+X-SRC:ann_878000845365
+END:VEVENT
+BEGIN:VEVENT
+UID:study-study_tests-71-20260910
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20260910
+DTEND;VALUE=DATE:20260910
+SUMMARY:TEST: 地圖測驗及交地圖工作紙 -- \n2026年9月10日星期四
+DESCRIPTION:From sheet_csv: Announcement: 地圖測驗及交地圖工作紙 -- \n2026年9月10日星期四
+X-SRC:ann_869405951632
+END:VEVENT
+BEGIN:VEVENT
+UID:study-study_tests-72-20261015
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261015
+DTEND;VALUE=DATE:20261015
+SUMMARY:TEST: 中國歷史測驗一 日期: 2026年10月15日星期四 範圍: P.4-P.39…
+DESCRIPTION:From Gmail: \nNotification settings  \n<https://accounts.google.com/AccountChooser?continue=https://classroom.google.com/s?email%3D241013@std.stpaulscollege.edu.h
+X-SRC:gmail_52688
+END:VEVENT
+BEGIN:VEVENT
+UID:study-study_tests-73-20260918
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20260918
+DTEND;VALUE=DATE:20260918
+SUMMARY:TEST: New Modules and Screening Test - HKU Multidimensional Mathematic
+DESCRIPTION:From queue recovery
+X-SRC:queue_recovery
+END:VEVENT
+BEGIN:VEVENT
+UID:study-study_tests-74-20260919
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20260919
+DTEND;VALUE=DATE:20260919
+SUMMARY:TEST: Answers to Chapter Tests
+DESCRIPTION:From Gmail: \nNotification settings  \n<https://accounts.google.com/AccountChooser?continue=https://classroom.google.com/s?email%3D241013@std.stpaulscollege.edu.h
+X-SRC:gmail_839177
+END:VEVENT
+BEGIN:VEVENT
+UID:study-study_tests-75-20261009
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261009
+DTEND;VALUE=DATE:20261009
+SUMMARY:TEST: Programming Team 2026-2027 Selection Test
+DESCRIPTION:From Gmail: Dear all\,\n\nThe Programming Team is currently initiating its first recruitment cycle to\nidentify and train capable students for upcoming inter-schoo
+X-SRC:gmail_504500
+END:VEVENT
+BEGIN:VEVENT
+UID:study-study_tests-76-20261002
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261002
+DTEND;VALUE=DATE:20261002
+SUMMARY:TEST: There will be a test for chapter 1 on…
+DESCRIPTION:From Gmail: \nNotification settings  \n<https://accounts.google.com/AccountChooser?continue=https://classroom.google.com/s?email%3D241013@std.stpaulscollege.edu.h
+X-SRC:gmail_536505
+END:VEVENT
+BEGIN:VEVENT
+UID:study-study_tests-77-20261012
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261012
+DTEND;VALUE=DATE:20261012
+SUMMARY:TEST: Singing Exam:  S5 Because He…
+DESCRIPTION:From Gmail: \nNotification settings  \n<https://accounts.google.com/AccountChooser?continue=https://classroom.google.com/s?email%3D241013@std.stpaulscollege.edu.h
+X-SRC:gmail_134672
+END:VEVENT
+BEGIN:VEVENT
+UID:study-study_tests-78-20261014
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261014
+DTEND;VALUE=DATE:20261014
+SUMMARY:TEST: 阿Q正傳 閱讀評估
+DESCRIPTION:From Gmail: \nNotification settings  \n<https://accounts.google.com/AccountChooser?continue=https://classroom.google.com/s?email%3D241013@std.stpaulscollege.edu.h
+X-SRC:gmail_188342
+END:VEVENT
+BEGIN:VEVENT
+UID:study-study_tests-79-20261015
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261015
+DTEND;VALUE=DATE:20261015
+SUMMARY:TEST: 2022 TSA 聆聽(分卷1)
+DESCRIPTION:From Gmail: \nNotification settings  \n<https://accounts.google.com/AccountChooser?continue=https://classroom.google.com/s?email%3D241013@std.stpaulscollege.edu.h
+X-SRC:gmail_141672
+END:VEVENT
+BEGIN:VEVENT
+UID:study-study_tests-80-20261023
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261023
+DTEND;VALUE=DATE:20261023
+SUMMARY:TEST: First Term Uniform Test Syllabus
+DESCRIPTION:From Gmail: \nNotification settings  \n<https://accounts.google.com/AccountChooser?continue=https://classroom.google.com/s?email%3D241013@std.stpaulscollege.edu.h
+X-SRC:gmail_652228
+END:VEVENT
+BEGIN:VEVENT
+UID:study-study_tests-81-20261030
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261030
+DTEND;VALUE=DATE:20261030
+SUMMARY:TEST: Test solutions
+DESCRIPTION:From Gmail: \nNotification settings  \n<https://accounts.google.com/AccountChooser?continue=https://classroom.google.com/s?email%3D241013@std.stpaulscollege.edu.h
+X-SRC:gmail_502077
+END:VEVENT
+BEGIN:VEVENT
+UID:study-study_tests-82-20261103
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261103
+DTEND;VALUE=DATE:20261103
+SUMMARY:TEST: Ch1-2 Test corr
+DESCRIPTION:From Gmail: \nNotification settings  \n<https://accounts.google.com/AccountChooser?continue=https://classroom.google.com/s?email%3D241013@std.stpaulscollege.edu.h
+X-SRC:gmail_164203
+END:VEVENT
+BEGIN:VEVENT
+UID:study-study_tests-83-20261103
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261103
+DTEND;VALUE=DATE:20261103
+SUMMARY:TEST: Good work: Module 3.1 Revision Test
+DESCRIPTION:From Gmail: \nNotification settings  \n<https://accounts.google.com/AccountChooser?continue=https://classroom.google.com/s?email%3D241013@std.stpaulscollege.edu.h
+X-SRC:gmail_10492
+END:VEVENT
+BEGIN:VEVENT
+UID:study-study_tests-84-20261110
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261110
+SUMMARY:TEST: 記得本星期完成 e 悅讀，下星期評估  胡燕青 《蝦子香》散文集：…
+DESCRIPTION:From Gmail: \nNotification settings  \n<https://accounts.google.com/AccountChooser?continue=https://classroom.google.com/s?email%3D241013@std.stpaulscollege.edu.h
+X-SRC:gmail_353434
+END:VEVENT
+BEGIN:VEVENT
+UID:study-study_tests-85-20261204
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261204
+SUMMARY:TEST: Uniform Test  Date: 4 Dec 2026 (Fri)…
+DESCRIPTION:From Gmail: \nNotification settings  \n<https://accounts.google.com/AccountChooser?continue=https://classroom.google.com/s?email%3D241013@std.stpaulscollege.edu.h
+X-SRC:gmail_158975
+END:VEVENT
+BEGIN:VEVENT
+UID:study-study_tests-86-20261026
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261026
+DTEND;VALUE=DATE:20261026
+SUMMARY:TEST: Singing Exam:  S5 Because He Lives (Verse 1-2) S6 I asked the Lo
+DESCRIPTION:Recovered from queue
+X-SRC:queue_recovery
+END:VEVENT
+BEGIN:VEVENT
+UID:study-study_tests-87-20261124
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261124
+SUMMARY:TEST: Ch2 Chemistry Test (rescheduled to 24 Nov due to Sports Day)
+DESCRIPTION:Ch2 test rescheduled from original date to 24 Nov because of Sports Day on 17 Nov. Source: Gmail announcement from Nov 2.
+X-SRC:gmail_ch2_test_rescheduled
+END:VEVENT
+BEGIN:VEVENT
+UID:study-study_tests-88-20260905
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20260905
+DTEND;VALUE=DATE:20260905
+SUMMARY:TEST: Mathematics Team 2026-2027 Selection Test
+DESCRIPTION:From Gmail rescan: Hello I am from 1D 20 Hayden Lui\, I want to do the form for the maths team\ntoday but it said unavailable\,but the deline is 7th of sep on or before\,ca
+X-SRC:gmail_rescan_756556
+END:VEVENT
+BEGIN:VEVENT
+UID:study-study_tests-89-20260907
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20260907
+DTEND;VALUE=DATE:20260907
+SUMMARY:TEST: 1st Term: Singing Exam (start from the…
+DESCRIPTION:From Gmail rescan: \nNotification settings  \n<https://accounts.google.com/AccountChooser?continue=https://classroom.google.com/s?email%3D241013@std.stpaulscollege.edu.h
+X-SRC:gmail_rescan_270388
+END:VEVENT
+BEGIN:VEVENT
+UID:study-study_tests-90-20261127
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261127
+SUMMARY:TEST: Chapter 4 Test - Quadrilaterals (Rescheduled)
+DESCRIPTION:Chapter 4 Test rescheduled to 27 November (Thursday). Source: Gmail announcement from Jeffrey Ka Lap NG (Classroom)\, 3E Math\, posted 14 Nov 2026.
+X-SRC:gmail_latest_announcement_ch4test
+END:VEVENT
+BEGIN:VEVENT
+UID:study-study_tests-91-20261009
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261009
+DTEND;VALUE=DATE:20261009
+SUMMARY:TEST: Master the English Language HKDSE with SCMP's Mock Exam – Limited Early Bird Off...
+DESCRIPTION:From Gmail full rescan: View in browser https://subscriptionstudentandgrowth.cmail20.com/t/t-e-ydjdidtt-irttltbth-q/\n\nDear Student\,\n\nIt's time to get exam ready with the 
+X-SRC:gmail_full_rescan_939419
+END:VEVENT
+BEGIN:VEVENT
+UID:study-study_tests-92-20261208
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261208
+SUMMARY:TEST: 第一課習慣用語小測 (第11-12頁)
+DESCRIPTION:Prepare for tomorrow's quiz on Lesson 1 idioms (pages 11-12) — review the vocabulary and usage patterns tonight. | Review the idioms on pages 11‑12 tonight — the quiz tomorrow covers Lesson 1 and will affect your term score. | Review the idioms on pages 11-12 of Lesson 1 tonight — the quiz tomorrow covers these phrases and counts toward your grade.
+X-SRC:gmail_1a24f6aefb920c90
+END:VEVENT
+END:VCALENDAR
