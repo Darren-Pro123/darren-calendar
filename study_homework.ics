@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:study-homework-2026-11-02
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261102
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -21,7 +21,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-value-fruit-sketching-2026-11-01
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261101
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -34,7 +34,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Revise
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-call-for-stories-campus-corner-2026-11-09
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261109
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -50,7 +50,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. 📍 Goog
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-2026-11-01
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261101
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -63,7 +63,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Bring
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-math-hw5-2026-11-01
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261101
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -75,7 +75,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Submit
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-learning-reflection-form-2026-11-01
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261101
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -94,7 +94,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Ms. Mo
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-learning-reflection-2026-10-30
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261030
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -109,7 +109,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-2026-10-30
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261030
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -125,7 +125,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Read t
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-3e-math-hw5-2026-10-30
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261030
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -138,7 +138,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Submit
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-math-hw5-2026-10-31
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261031
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -150,7 +150,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Submit
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-unit-1-learning-reflection-2026-11-02
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261102
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -164,7 +164,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. 📍 Goog
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-chinese-essay-completion-2026-10-30
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261030
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -178,7 +178,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Contin
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-campus-photo-2026-11-05
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART:20261105T023000
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -192,7 +192,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. ⏰ 02:3
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-8-26-27-2026-10-30
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261030
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -204,7 +204,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Contin
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-english-grammar-book-units-7-11-2026-10-29
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261029
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -218,7 +218,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Bring
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-english-reading-comprehension-c-2026-10-29
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261029
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -236,7 +236,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Submit
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-chinese-in-class-essay-preparat-2026-10-29
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261029
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -249,7 +249,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Prepar
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-geography-group-2-project-plot-2026-10-27
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261027
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -264,7 +264,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Collab
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-chemistry-quiz-1-correction-2026-10-28
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261028
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -280,7 +280,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-ih-ces-portfolio-submission-2026-11-06
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261106
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -298,7 +298,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Prepar
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-bring-data-file-for-listening-p-2026-10-27
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261027
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -310,7 +310,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Bring
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-3e-geography-group-progress-upd-2026-10-26
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261026
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -323,7 +323,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Submit
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-2026-10-26
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261026
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -338,7 +338,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Revise
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-integrated-humanities-history-g-2026-10-26
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261026
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -354,7 +354,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-stream-team-tee-order-form-paym-2026-10-30
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261030
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -367,7 +367,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. 📍 5F F
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-3e-chemistry-ch1-2-test-correct-2026-10-21
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261021
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -382,7 +382,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-geography-worksheet-2-2026-10-26
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261026
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -396,7 +396,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. 📍 Subm
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-english-bring-listening-practic-2026-10-20
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261020
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -410,7 +410,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Bring
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-geography-term-work-google-eart-2026-10-17
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261017
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -424,7 +424,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Submit
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-2026-10-16
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261016
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -441,7 +441,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Read '
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-p5-6-2026-10-16
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261016
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -459,7 +459,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-2026-27-2027-01-04
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20270104
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -474,7 +474,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Submit
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-ih-ces-module-3-1-worksheet-2-2026-10-16
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261016
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -488,7 +488,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Review
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-8-26-27-2026-10-16
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261016
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -501,7 +501,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Memori
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-english-writing-booklet-for-fin-2026-10-16
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261016
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -514,7 +514,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. 📍 Clas
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-english-reading-comprehension-1-2026-10-16
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261016
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -530,7 +530,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-english-gratitude-cards-2026-10-16
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261016
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -544,7 +544,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. 📍 Ms.
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-python-notes-chapter-4-assignme-2026-10-15
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART:20261015T043500
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -557,7 +557,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. ⏰ 04:3
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-3e-va-photo-composition-2026-10-15
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261015
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -572,7 +572,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Coordi
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-2022-tsa-1-2026-10-15
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261015
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -584,7 +584,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-module-3-1-ws-2-2026-10-15
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261015
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -596,7 +596,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Submit
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-geography-worksheet-1-2026-10-20
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261020
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -609,7 +609,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-q-2026-10-14
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART:20261014T132700
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -621,7 +621,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. ⏰ 13:2
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-100-2026-10-14
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261014
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -633,7 +633,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Submit
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-english-grammar-booklet-pg-13-1-2026-10-16
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261016
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -647,7 +647,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-grammar-booklet-pp-13-14-phrasa-2026-10-14
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261014
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -660,7 +660,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-chemistry-exercise-3-correction-2026-10-14
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261014
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -675,7 +675,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-music-first-term-concert-report-2026-12-01
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261201
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -691,7 +691,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Attend
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-exercise-2-corr-2026-10-13
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART:20261013T140800
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -703,7 +703,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. ⏰ 14:0
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-chinese-recite-poem-2026-10-13
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261013
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -715,7 +715,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Practi
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-chinese-calligraphy-practice-p5-2026-10-13
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261013
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -727,7 +727,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-practice-thinking-perspective-c-2026-10-13
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261013
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -740,7 +740,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-english-grammar-booklet-pages-1-2026-10-14
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261014
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -753,7 +753,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-stream-team-open-day-helper-sig-2026-10-21
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261021
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -766,7 +766,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Fill i
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-stream-team-competition-partici-2026-10-13
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261013
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -779,7 +779,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Log ea
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-scmp-subscription-cheque-submis-2026-10-13
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261013
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -798,7 +798,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Submit
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-chemistry-exercise-2-correction-2026-10-12
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261012
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -814,7 +814,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Revise
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-geography-let-s-practise-p-91-2026-10-12
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261012
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -831,7 +831,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-2026-10-14
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART:20261014T083000
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -845,7 +845,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. ⏰ 08:3
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-chinese-history-may-fourth-move-2026-10-28
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261028
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -859,7 +859,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Read t
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-bring-listening-booklet-to-clas-2026-10-13
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261013
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -872,7 +872,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Bring
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-2022-tsa-1-2026-10-12
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261012
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -884,7 +884,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-8-2026-10-12
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261012
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -898,7 +898,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Memori
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-q-2026-10-09
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261009
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -911,7 +911,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Open t
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-ih-ces-module-3-1-ws-2-submissi-2026-10-09
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261009
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -926,7 +926,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Submit
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-ih-ces-textbook-p-37-38-complet-2026-10-12
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261012
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -938,7 +938,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Finish
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-ih-ces-module-3-1-ws-2-2026-10-09
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261009
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -951,7 +951,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Check
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-module-3-1-ws-2-textbook-pp-37--2026-10-12
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261012
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -964,7 +964,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-writing-booklet-checkpoint-prep-2026-10-09
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261009
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -979,7 +979,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. 📍 3E E
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-calligraphy-workbook-pages-1-4-2026-10-09
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261009
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -992,7 +992,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-memorize-chusai-by-wang-changli-2026-10-09
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261009
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1005,7 +1005,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Memori
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-value-fruit-sketching-2026-10-15
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261015
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1020,7 +1020,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-python-notes-chapter-3-assignme-2026-10-08
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261008
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1035,7 +1035,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-2-2026-10-08
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261008
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1048,7 +1048,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Read t
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-3e-90-2026-10-08
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261008
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1065,7 +1065,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-1-4-2026-10-09
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261009
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1077,7 +1077,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-2026-10-08
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261008
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1089,7 +1089,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Memori
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-submit-unit-notes-2026-10-08
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261008
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1101,7 +1101,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Hand i
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-memorize-chusai-poem-2026-10-07
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261007
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1113,7 +1113,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Memori
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-online-challenge-image-submissi-2026-10-07
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART:20261007T180000
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1126,7 +1126,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. ⏰ 18:0
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-2026-27-stream-team-green-space-2027-03-31
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART:20270331T180000
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1140,7 +1140,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. ⏰ 18:0
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-3e-geography-let-s-practise-p-8-2026-10-06
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261006
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1155,7 +1155,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-2026-2026-10-12
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261012
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1170,7 +1170,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Fill i
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-3e-picnic-day-grouping-2026-10-07
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART:20261007T155900
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1185,7 +1185,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. ⏰ 15:5
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-geography-let-s-practise-p-89-2026-10-07
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART:20261007T004500
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1198,7 +1198,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. ⏰ 00:4
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-moral-and-civic-education-refle-2026-10-31
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261031
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1214,7 +1214,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-chemistry-exercise-2-corr-2026-10-06
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261006
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1229,7 +1229,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-bring-ih-ces-textbook-2026-10-06
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261006
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1241,7 +1241,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Pack y
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-photo-composition-2026-10-05
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261005
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1254,7 +1254,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Collab
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-english-grammar-book-grammar-bo-2026-10-05
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261005
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1268,7 +1268,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Pack y
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-chapter-1-test-parent-signature-2026-10-03
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261003
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1281,7 +1281,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Get yo
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-chapter-2-self-study-challengin-2026-10-03
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261003
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1294,7 +1294,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-26-27-3e-math-get-parent-signat-2026-10-02
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261002
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1308,7 +1308,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Ask yo
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-chinese-1-2026-09-30
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20260930
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1321,7 +1321,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Check
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-geography-relief-features-2026-09-25
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20260925
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1340,7 +1340,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Submit
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-geography-let-s-practise-p-87-2026-09-30
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20260930
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1355,7 +1355,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-1-2026-09-30
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20260930
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1368,7 +1368,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Read t
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-jcgoai-surveys-sv-7wgyclrtwktl2-2026-09-29
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20260929
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1382,7 +1382,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-geography-group-formation-2026-09-30
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20260930
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1394,7 +1394,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Form y
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-programming-team-application-fo-2026-10-09
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261009
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1407,7 +1407,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. 📍 Goog
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-geography-relief-features-assig-2026-09-28
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20260928
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1420,7 +1420,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Email
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-ih-ces-module-3-1-worksheet-1-2026-09-28
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20260928
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1433,7 +1433,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-geography-term-work-group-proje-2026-09-28
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20260928
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1451,7 +1451,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Read t
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-f-3-english-lead-paragraph-writ-2026-09-29
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20260929
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1469,7 +1469,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-f-3-english-presentation-prepar-2026-09-29
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20260929
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1486,7 +1486,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Prepar
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-8-26-27-q-2026-09-28
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20260928
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1497,7 +1497,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. 請在本�
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-math-supp-ex-2a-2b-2c-2026-09-26
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20260926
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1509,7 +1509,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-math-supp-ex-2a-q18-ex-2b-q8-16-2026-09-26
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20260926
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1523,7 +1523,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-stem-e-competition-registration-2026-10-09
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261009
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1535,7 +1535,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Fill o
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-geography-relief-features-assig-2026-09-25
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20260925
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1549,7 +1549,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Find e
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-territory-wide-inter-school-nat-2026-10-07
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261007
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1564,7 +1564,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. 📍 Goog
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-exercise-1-corr-2026-09-23
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART:20260923T000000
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1577,7 +1577,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. ⏰ 00:0
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-biology-chapter-2-worksheet-2026-09-22
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20260922
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1589,7 +1589,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-students-association-official-a-2026-09-25
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART:20260925T235900
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1603,7 +1603,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. ⏰ 23:5
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-python-notes-chapter-3-assignme-2026-09-21
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20260921
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1615,7 +1615,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-chinese-short-writing-in-class-2026-09-21
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20260921
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1628,7 +1628,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. 📍 Clas
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-2026-09-21
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20260921
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1643,7 +1643,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Bring
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-physics-notes-for-homework-2026-09-19
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20260919
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1656,7 +1656,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Check
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-physics-homework-2026-09-18
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20260918
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1671,7 +1671,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Reques
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-reply-for-hku-m-programme-modul-2026-09-30
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20260930
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1684,7 +1684,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Reply
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-reply-for-hku-m-programme-2026-09-30
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20260930
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1696,7 +1696,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Reply
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-physics-homework-submission-2026-10-02
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261002
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1710,7 +1710,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Submit
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-let-s-practise-p-83-2026-09-18
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART:20260918T133000
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1725,7 +1725,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. ⏰ 13:3
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-ces-module-3-1-worksheet-2026-09-21
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20260921
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1738,7 +1738,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-english-performance-plus-listen-2026-09-21
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20260921
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1757,7 +1757,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Bring
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-2026-09-18
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20260918
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1770,7 +1770,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-2026-09-17
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20260917
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1782,7 +1782,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Memori
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-3e-geography-let-s-practise-p-8-2026-09-16
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20260916
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1797,7 +1797,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-2026-2027-3e-english-review-tex-2026-09-15
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20260915
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1810,7 +1810,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Review
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-8-26-27-2026-09-14
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20260914
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1823,7 +1823,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Recite
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-supp-ex-1c-q30-32-ex-1d-q20-23-2026-09-11
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20260911
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1836,7 +1836,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-f-2-f-3-summer-holiday-assignme-2026-09-04
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART:20260904T155900
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1849,7 +1849,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. ⏰ 15:5
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-2026-09-10
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20260910
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1861,7 +1861,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Submit
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-3e-va-content-drawing-check-2026-10-08
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261008
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1873,7 +1873,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Prepar
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-spc-instrumental-music-informat-2026-09-02
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20260902
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1886,7 +1886,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Submit
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-2026-27-internal-registration-2026-12-15
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261215
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1899,7 +1899,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Regist
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-ole-team-executive-committee-ap-2026-10-20
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART:20261020T235900
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1913,7 +1913,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. ⏰ 23:5
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-chapter-2-test-parent-signature-2026-10-17
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261017
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1926,7 +1926,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Get yo
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-8-26-27-2026-11-02
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261102
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1938,7 +1938,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Pack y
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-8-26-27-p-4-2026-09-09
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20260909
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1953,7 +1953,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-ict-a-python-notes-chapter-2-as-2026-09-08
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20260908
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1968,7 +1968,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-f3gp8-pth-2627-2026-09-08
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20260908
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1981,7 +1981,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Prepar
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-integrated-humanities-welcome-t-2026-09-04
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20260904
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1995,7 +1995,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Write
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-3e-math-summer-exercise-2026-09-07
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20260907
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2011,7 +2011,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-3e-math-review-common-mistakes-2026-09-04
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20260904
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2024,7 +2024,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Review
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-2026-09-04
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20260904
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2036,7 +2036,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Read a
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-3e-music-worksheets-1st-term-2026-09-07
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20260907
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2048,7 +2048,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-3e-music-concert-report-2nd-ter-2027-04-25
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20270425
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2060,7 +2060,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Prepar
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-3e-music-worksheets-2nd-term-2026-09-07
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20260907
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2072,7 +2072,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Finish
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-preview-unit-notes-page-3-2026-09-07
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20260907
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2085,7 +2085,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Previe
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-2026-2027-instrumental-class-ap-2026-09-06
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20260906
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2099,7 +2099,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Fill o
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-2026-09-08
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20260908
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2112,7 +2112,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Prepar
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-8-3-2026-09-07
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20260907
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2125,7 +2125,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Previe
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-dear-3e-please-be-reminded-to-b-2026-10-30
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261030
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2138,7 +2138,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. From s
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-dear-3e-please-be-reminded-to-b-2026-11-02
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261102
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2152,7 +2152,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. From s
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-1-2-ipad-2026-11-02
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261102
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2167,7 +2167,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. From s
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-campus-photo-2026-10-29
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261029
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2180,7 +2180,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. From s
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-dear-3e-just-a-reminder-that-we-2026-10-28
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261028
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2193,7 +2193,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. From s
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-dear-3e-just-a-reminder-that-we-2026-10-29
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261029
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2207,7 +2207,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. From s
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-submission-of-ih-ces-portfolios-2026-10-27
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261027
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2220,7 +2220,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. From s
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-dear-3e-today-i-gave-you-an-ass-2026-10-26
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261026
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2234,7 +2234,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. From s
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-dear-3e-today-i-gave-you-an-ass-2026-10-20
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261020
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2248,7 +2248,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. From s
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-important-update-since-you-have-2026-10-13
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261013
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2261,7 +2261,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. From s
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-first-term-concert-report-2026-10-13
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261013
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2274,7 +2274,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. From s
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-important-update-since-you-have-2026-10-16
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261016
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2288,7 +2288,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. From s
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-added-a-private-comment-on-exer-2026-10-12
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261012
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2301,7 +2301,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. From s
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-dear-3e-i-have-returned-the-mar-2026-10-09
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261009
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2314,7 +2314,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. From s
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-due-tomorrow-90-2026-10-08
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261008
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2329,7 +2329,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. From s
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-oct-2627-reflections-2026-10-26
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261026
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2342,7 +2342,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. From s
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-dear-3e-for-the-submission-box--2026-09-25
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20260925
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2356,7 +2356,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. From s
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-dear-3e-for-the-assignment-box--2026-09-23
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20260923
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2372,7 +2372,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. From s
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-territory-wide-inter-school-nat-2026-09-23
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20260923
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2385,7 +2385,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. From s
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-call-for-stories-campus-corner-2026-09-20
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20260920
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2398,7 +2398,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. From s
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-sept-2627-reflections-2026-09-30
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20260930
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2411,7 +2411,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. From s
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-dear-3e-this-week-we-reviewed-i-2026-09-07
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20260907
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2425,7 +2425,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. From s
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-90-2026-09-17
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20260917
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2438,7 +2438,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. From G
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-1-2026-09-17
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20260917
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2451,7 +2451,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. From G
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-exercise-1-corr-2026-09-29
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20260929
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2464,7 +2464,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. From G
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-exercise-3-correction-2026-10-31
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261031
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2477,7 +2477,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. From G
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-quiz-1-corr-2026-11-03
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261103
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2490,7 +2490,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. From G
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-1-2-2026-11-03
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261103
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2503,7 +2503,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. From G
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-ex-4-corr-2026-11-03
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261103
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2516,7 +2516,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. From G
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-grammar-book-unit-1-6-revision-2026-11-04
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261104
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2529,7 +2529,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. From G
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-python-notes-chapter-5-assignme-2026-11-05
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261105
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2542,7 +2542,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. From G
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-term-work-2026-11-06
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261106
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2555,7 +2555,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. From G
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-edpuzzle-updated-outbound-rural-2026-11-06
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261106
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2568,7 +2568,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. From G
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-edpuzzle-updated-outbound-rural-2026-11-13
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261113
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2581,7 +2581,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. From G
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-unit-2-text-2-oxford-textbook-2026-11-06
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261106
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2594,7 +2594,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. From G
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-nov-2627-reflections-2026-11-26
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261126
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2607,7 +2607,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. From G
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-1-p3-38-3-8-2026-11-11
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261111
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2620,7 +2620,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. From G
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-first-term-work-2026-11-11
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261111
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2633,7 +2633,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. From G
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-submission-of-portfolio-2026-11-12
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261112
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2646,7 +2646,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. From G
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-f-3-exp-wb-2026-09-04
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20260904
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2659,7 +2659,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. From G
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-acrylic-sheet-2026-09-10
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20260910
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2672,7 +2672,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. From G
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-hw7-previous-exam-questions-cha-2026-11-16
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261116
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2686,7 +2686,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. HW7: P
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-hw6-supp-ex-4a-q22-4b-q25-4c-q1-2026-11-10
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261110
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2699,7 +2699,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. From G
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-1-p3-38-1-2026-11-16
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261116
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2712,7 +2712,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. From G
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-geography-worksheet-4-2026-12-11
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261211
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2729,7 +2729,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. 📍 Subm
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-f3-speaking-presentation-2026-12-08
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261208
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2743,7 +2743,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Prepar
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-ih-ces-top-ten-news-election-vo-2026-12-08
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261208
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2760,7 +2760,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Visit
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-ih-ces-top-ten-news-election-2026-12-07
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261207
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2773,7 +2773,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Check
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-physics-hw2-2026-12-09
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261209
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2790,7 +2790,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. 📍 shel
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-module-3-2-ws-1-2026-12-08
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261208
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2804,7 +2804,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Review
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-hong-kong-innohealth-cup-2027-p-2026-12-16
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261216
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2826,7 +2826,7 @@ ATTACH:https://hkumed-ugadmissions.hku.hk/whats-on/
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-ch2-test-corr-sign-2026-12-09
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261209
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2843,7 +2843,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Review
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-campus-drawing-work-and-sketchb-2026-12-10
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261210
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2858,7 +2858,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Submit
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-campus-drawing-work-and-sketchb-2026-12-09
-DTSTAMP:20261209T124228
+DTSTAMP:20261209T133135
 DTSTART;VALUE=DATE:20261209
 CATEGORIES:Homework
 COLOR:#4285F4
