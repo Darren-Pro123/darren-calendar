@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:study-homework-2026-11-02
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261102
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -21,7 +21,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-value-fruit-sketching-2026-11-01
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261101
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -34,7 +34,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Revise
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-call-for-stories-campus-corner-2026-11-09
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261109
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -50,7 +50,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. 📍 Goog
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-2026-11-01
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261101
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -63,7 +63,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Bring
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-math-hw5-2026-11-01
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261101
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -75,7 +75,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Submit
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-learning-reflection-form-2026-11-01
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261101
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -94,7 +94,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Ms. Mo
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-learning-reflection-2026-10-30
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261030
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -109,7 +109,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-2026-10-30
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261030
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -125,7 +125,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Read t
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-3e-math-hw5-2026-10-30
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261030
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -138,7 +138,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Submit
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-math-hw5-2026-10-31
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261031
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -150,7 +150,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Submit
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-unit-1-learning-reflection-2026-11-02
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261102
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -164,7 +164,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. 📍 Goog
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-chinese-essay-completion-2026-10-30
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261030
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -178,7 +178,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Contin
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-campus-photo-2026-11-05
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART:20261105T023000
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -192,7 +192,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. ⏰ 02:3
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-8-26-27-2026-10-30
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261030
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -204,7 +204,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Contin
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-english-grammar-book-units-7-11-2026-10-29
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261029
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -218,7 +218,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Bring
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-english-reading-comprehension-c-2026-10-29
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261029
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -236,7 +236,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Submit
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-chinese-in-class-essay-preparat-2026-10-29
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261029
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -249,7 +249,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Prepar
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-geography-group-2-project-plot-2026-10-27
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261027
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -264,7 +264,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Collab
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-chemistry-quiz-1-correction-2026-10-28
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261028
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -280,7 +280,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-ih-ces-portfolio-submission-2026-11-06
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261106
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -298,7 +298,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Prepar
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-bring-data-file-for-listening-p-2026-10-27
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261027
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -310,7 +310,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Bring
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-3e-geography-group-progress-upd-2026-10-26
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261026
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -323,7 +323,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Submit
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-2026-10-26
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261026
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -338,7 +338,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Revise
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-integrated-humanities-history-g-2026-10-26
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261026
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -354,7 +354,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-stream-team-tee-order-form-paym-2026-10-30
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261030
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -367,7 +367,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. 📍 5F F
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-3e-chemistry-ch1-2-test-correct-2026-10-21
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261021
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -382,7 +382,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-geography-worksheet-2-2026-10-26
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261026
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -396,7 +396,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. 📍 Subm
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-english-bring-listening-practic-2026-10-20
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261020
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -410,7 +410,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Bring
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-geography-term-work-google-eart-2026-10-17
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261017
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -424,7 +424,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Submit
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-2026-10-16
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261016
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -441,7 +441,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Read '
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-p5-6-2026-10-16
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261016
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -459,7 +459,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-2026-27-2027-01-04
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20270104
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -474,7 +474,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Submit
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-ih-ces-module-3-1-worksheet-2-2026-10-16
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261016
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -488,7 +488,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Review
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-8-26-27-2026-10-16
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261016
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -501,7 +501,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Memori
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-english-writing-booklet-for-fin-2026-10-16
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261016
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -510,11 +510,14 @@ SUMMARY:📃 HOMEWORK: English - Writing Booklet for Final Writing @ Classro
  om
 DESCRIPTION:Don't leave this to the last minute — chip away early. 📍 Clas
  sroom Pack your Writing Booklet for tomorrow's final writing session — i
- t's needed for the in-class assessment.  (from Darren's Study Pipeline)
+ t's needed for the in-class assessment. | Complete Dear 3E\,   I have re
+ turned the marked Writing Booklets to you and also included a copy of Re
+ ading Co for 2026-2027 3E English. Submit on time to avoid penalties.  (
+ from Darren's Study Pipeline)
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-english-reading-comprehension-1-2026-10-16
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261016
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -530,7 +533,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-english-gratitude-cards-2026-10-16
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261016
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -544,7 +547,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. 📍 Ms.
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-python-notes-chapter-4-assignme-2026-10-15
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART:20261015T043500
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -553,11 +556,13 @@ SUMMARY:📃 HOMEWORK: Python Notes - Chapter 4: Assignment
 DESCRIPTION:Don't leave this to the last minute — chip away early. ⏰ 04:3
  5 Complete the Python Notes Chapter 4 assignment using the provided temp
  late and submit by 15 Oct 04:35 HKT — this covers assignment statements 
- and counts toward your ICT grade.  (from Darren's Study Pipeline)
+ and counts toward your ICT grade. | Complete Python Notes - Chapter 4: A
+ ssignment for 🖥️ 3E ICT-A (2026-27). Submit on time to avoid penalties. 
+  (from Darren's Study Pipeline)
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-3e-va-photo-composition-2026-10-15
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261015
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -572,7 +577,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Coordi
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-2022-tsa-1-2026-10-15
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261015
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -584,7 +589,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-module-3-1-ws-2-2026-10-15
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261015
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -596,7 +601,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Submit
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-geography-worksheet-1-2026-10-20
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261020
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -609,7 +614,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-q-2026-10-14
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART:20261014T132700
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -621,7 +626,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. ⏰ 13:2
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-100-2026-10-14
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261014
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -633,7 +638,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Submit
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-english-grammar-booklet-pg-13-1-2026-10-16
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261016
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -647,7 +652,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-grammar-booklet-pp-13-14-phrasa-2026-10-14
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261014
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -660,7 +665,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-chemistry-exercise-3-correction-2026-10-14
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261014
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -671,11 +676,12 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
  ober 14 — this reinforces the key concepts from the recent chemistry les
  son. | Finish the Exercise 3 correction and upload it to Google Classroo
  m by 00:30 on 14 Oct — this correction will be reviewed for your upcomin
- g test.  (from Darren's Study Pipeline)
+ g test. | Complete Exercise 3 correction for 2026-27 3E Chemistry. Submi
+ t on time to avoid penalties.  (from Darren's Study Pipeline)
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-music-first-term-concert-report-2026-12-01
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261201
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -687,11 +693,12 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Attend
  ram booklet\, then submit the digital copy on Google Classroom by 1 Dece
  mber — late submissions lose marks. | Write your Concert Report due 1 De
  cember — attend the concert\, take notes\, and submit via Classroom befo
- re the deadline.  (from Darren's Study Pipeline)
+ re the deadline. | Complete First Term Concert Report for 2627 3E Music.
+  Submit on time to avoid penalties.  (from Darren's Study Pipeline)
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-exercise-2-corr-2026-10-13
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART:20261013T140800
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -703,7 +710,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. ⏰ 14:0
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-chinese-recite-poem-2026-10-13
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261013
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -715,7 +722,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Practi
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-chinese-calligraphy-practice-p5-2026-10-13
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261013
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -727,7 +734,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-practice-thinking-perspective-c-2026-10-13
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261013
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -740,7 +747,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-english-grammar-booklet-pages-1-2026-10-14
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261014
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -753,7 +760,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-stream-team-open-day-helper-sig-2026-10-21
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261021
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -766,7 +773,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Fill i
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-stream-team-competition-partici-2026-10-13
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261013
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -779,7 +786,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Log ea
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-scmp-subscription-cheque-submis-2026-10-13
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261013
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -798,7 +805,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Submit
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-chemistry-exercise-2-correction-2026-10-12
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261012
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -814,7 +821,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Revise
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-geography-let-s-practise-p-91-2026-10-12
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261012
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -831,7 +838,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-2026-10-14
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART:20261014T083000
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -845,7 +852,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. ⏰ 08:3
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-chinese-history-may-fourth-move-2026-10-28
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261028
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -859,7 +866,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Read t
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-bring-listening-booklet-to-clas-2026-10-13
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261013
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -872,7 +879,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Bring
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-2022-tsa-1-2026-10-12
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261012
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -884,7 +891,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-8-2026-10-12
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261012
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -898,7 +905,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Memori
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-q-2026-10-09
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261009
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -911,7 +918,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Open t
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-ih-ces-module-3-1-ws-2-submissi-2026-10-09
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261009
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -926,7 +933,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Submit
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-ih-ces-textbook-p-37-38-complet-2026-10-12
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261012
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -938,7 +945,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Finish
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-ih-ces-module-3-1-ws-2-2026-10-09
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261009
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -951,7 +958,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Check
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-module-3-1-ws-2-textbook-pp-37--2026-10-12
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261012
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -964,7 +971,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-writing-booklet-checkpoint-prep-2026-10-09
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261009
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -979,7 +986,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. 📍 3E E
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-calligraphy-workbook-pages-1-4-2026-10-09
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261009
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -992,7 +999,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-memorize-chusai-by-wang-changli-2026-10-09
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261009
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1005,7 +1012,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Memori
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-value-fruit-sketching-2026-10-15
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261015
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1016,11 +1023,12 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
  signment counts toward your term grade and develops observational drawin
  g skills. | Choose one fruit from the reference photos and create a sket
  ch in Procreate — submit your work by 15 Oct 02:50 to fulfill the Value 
- drawing requirement.  (from Darren's Study Pipeline)
+ drawing requirement. | Complete Value: Fruit Sketching for 3E VA 26-27. 
+ Submit on time to avoid penalties.  (from Darren's Study Pipeline)
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-python-notes-chapter-3-assignme-2026-10-08
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261008
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1035,7 +1043,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-2-2026-10-08
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261008
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1048,7 +1056,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Read t
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-3e-90-2026-10-08
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261008
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1065,7 +1073,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-1-4-2026-10-09
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261009
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1077,7 +1085,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-2026-10-08
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261008
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1089,7 +1097,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Memori
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-submit-unit-notes-2026-10-08
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261008
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1101,7 +1109,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Hand i
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-memorize-chusai-poem-2026-10-07
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261007
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1113,7 +1121,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Memori
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-online-challenge-image-submissi-2026-10-07
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART:20261007T180000
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1126,7 +1134,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. ⏰ 18:0
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-2026-27-stream-team-green-space-2027-03-31
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART:20270331T180000
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1140,7 +1148,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. ⏰ 18:0
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-3e-geography-let-s-practise-p-8-2026-10-06
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261006
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1155,7 +1163,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-2026-2026-10-12
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261012
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1170,7 +1178,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Fill i
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-3e-picnic-day-grouping-2026-10-07
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART:20261007T155900
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1181,11 +1189,13 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. ⏰ 15:5
  Drive by 3:59 PM on 7 Oct — the teacher needs the groups finalized for t
  he outing. | From sheet_csv: From: "Pui Shan Sandy HSU (Classroom)" <no-
  reply@classroom.google.com> Subject: New assignment: "3E Picnic Day Grou
- ping"   Notification settings   <  (from Darren's Study Pipeline)
+ ping"   Notification settings   < | Complete 3E Picnic Day Grouping for 
+ 3E 中國歷史 (2026-2027). Submit on time to avoid penalties.  (from Darren's 
+ Study Pipeline)
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-geography-let-s-practise-p-89-2026-10-07
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART:20261007T004500
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1193,12 +1203,14 @@ X-APPLE-CALENDAR-COLOR:#4285F4
 SUMMARY:📃 HOMEWORK: Geography - Let’s practise p.89
 DESCRIPTION:Don't leave this to the last minute — chip away early. ⏰ 00:4
  5 Complete the practice on page 89 tonight — it reinforces the map skill
- s covered in class and is due by 00:45 HKT tomorrow.  (from Darren's Stu
- dy Pipeline)
+ s covered in class and is due by 00:45 HKT tomorrow. | Complete Let’s pr
+ actise p.89 for 2026-2027 3E Geography. Submit on time to avoid penaltie
+ s. | Complete Let’s practise P.87 for 2026-2027 3E Geography. Submit on 
+ time to avoid penalties.  (from Darren's Study Pipeline)
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-moral-and-civic-education-refle-2026-10-31
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261031
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1209,12 +1221,13 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
  lassroom by October 31 — this assignment counts toward your Moral and Ci
  vic Education grade. | Complete the reflection assignment by October 31 
  — submit your responses via the Google Form and review the readings in t
- he Drive folder to prepare for class discussion.  (from Darren's Study P
- ipeline)
+ he Drive folder to prepare for class discussion. | Complete (Oct 2627) R
+ eflections for (F3) Moral and Civic Education. Submit on time to avoid p
+ enalties.  (from Darren's Study Pipeline)
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-chemistry-exercise-2-corr-2026-10-06
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261006
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1224,12 +1237,13 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
  te Exercise 2 corrections and submit via Google Classroom by October 6 —
   this assignment reinforces key chemistry concepts covered in class. | C
  omplete the Exercise 2 corrections and submit them on Google Classroom b
- y 00:30 on 2026-10-06 — this work contributes to your term assessment.  
- (from Darren's Study Pipeline)
+ y 00:30 on 2026-10-06 — this work contributes to your term assessment. |
+  Complete Exercise 2 corr for 2026-27 3E Chemistry. Submit on time to av
+ oid penalties.  (from Darren's Study Pipeline)
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-bring-ih-ces-textbook-2026-10-06
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261006
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1241,7 +1255,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Pack y
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-photo-composition-2026-10-05
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261005
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1254,7 +1268,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Collab
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-english-grammar-book-grammar-bo-2026-10-05
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261005
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1268,7 +1282,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Pack y
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-chapter-1-test-parent-signature-2026-10-03
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261003
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1281,7 +1295,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Get yo
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-chapter-2-self-study-challengin-2026-10-03
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261003
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1294,7 +1308,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-26-27-3e-math-get-parent-signat-2026-10-02
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261002
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1308,7 +1322,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Ask yo
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-chinese-1-2026-09-30
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20260930
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1321,7 +1335,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Check
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-geography-relief-features-2026-09-25
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20260925
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1340,7 +1354,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Submit
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-geography-let-s-practise-p-87-2026-09-30
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20260930
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1355,7 +1369,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-1-2026-09-30
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260930
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1368,7 +1382,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Read t
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-jcgoai-surveys-sv-7wgyclrtwktl2-2026-09-29
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260929
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1382,7 +1396,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-geography-group-formation-2026-09-30
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260930
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1394,7 +1408,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Form y
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-programming-team-application-fo-2026-10-09
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261009
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1407,7 +1421,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. 📍 Goog
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-geography-relief-features-assig-2026-09-28
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260928
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1420,7 +1434,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Email
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-ih-ces-module-3-1-worksheet-1-2026-09-28
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260928
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1433,7 +1447,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-geography-term-work-group-proje-2026-09-28
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260928
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1451,7 +1465,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Read t
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-f-3-english-lead-paragraph-writ-2026-09-29
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260929
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1469,7 +1483,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-f-3-english-presentation-prepar-2026-09-29
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260929
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1486,7 +1500,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Prepar
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-8-26-27-q-2026-09-28
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260928
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1497,7 +1511,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. 請在本�
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-math-supp-ex-2a-2b-2c-2026-09-26
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260926
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1509,7 +1523,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-math-supp-ex-2a-q18-ex-2b-q8-16-2026-09-26
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260926
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1523,7 +1537,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-stem-e-competition-registration-2026-10-09
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261009
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1535,7 +1549,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Fill o
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-geography-relief-features-assig-2026-09-25
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260925
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1549,7 +1563,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Find e
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-territory-wide-inter-school-nat-2026-10-07
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261007
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1560,11 +1574,13 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. 📍 Goog
  le Classroom Complete the 20 MCQs on the National Security Knowledge Cha
  llenge website\, take a screenshot of your results\, and upload it to Go
  ogle Classroom by October 7 — this inter-school activity counts toward y
- our IH-CES course participation.  (from Darren's Study Pipeline)
+ our IH-CES course participation. | Complete Territory-wide Inter-school 
+ National Security Knowledge Challenge (2026/27) for 2026-2027 3E IH-CES.
+  Submit on time to avoid penalties.  (from Darren's Study Pipeline)
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-exercise-1-corr-2026-09-23
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART:20260923T000000
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1572,12 +1588,13 @@ X-APPLE-CALENDAR-COLOR:#4285F4
 SUMMARY:📃 HOMEWORK: Exercise 1 corr
 DESCRIPTION:Don't leave this to the last minute — chip away early. ⏰ 00:0
  0 Upload the corrected Exercise 1 PDF to the class platform by 23 Sep — 
- the teacher will review it before the next chemistry lab.  (from Darren'
- s Study Pipeline)
+ the teacher will review it before the next chemistry lab. | Complete Exe
+ rcise 1 corr for 2026-27 3E Chemistry. Submit on time to avoid penalties
+ .  (from Darren's Study Pipeline)
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-biology-chapter-2-worksheet-2026-09-22
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260922
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1589,7 +1606,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-students-association-official-a-2026-09-25
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART:20260925T235900
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1603,7 +1620,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. ⏰ 23:5
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-python-notes-chapter-3-assignme-2026-09-21
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260921
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1615,7 +1632,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-chinese-short-writing-in-class-2026-09-21
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260921
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1628,7 +1645,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. 📍 Clas
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-2026-09-21
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260921
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1643,7 +1660,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Bring
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-physics-notes-for-homework-2026-09-19
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260919
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1656,7 +1673,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Check
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-physics-homework-2026-09-18
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260918
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1671,7 +1688,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Reques
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-reply-for-hku-m-programme-modul-2026-09-30
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260930
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1684,7 +1701,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Reply
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-reply-for-hku-m-programme-2026-09-30
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260930
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1696,7 +1713,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Reply
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-physics-homework-submission-2026-10-02
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261002
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1710,7 +1727,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Submit
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-let-s-practise-p-83-2026-09-18
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART:20260918T133000
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1725,7 +1742,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. ⏰ 13:3
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-ces-module-3-1-worksheet-2026-09-21
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260921
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1738,7 +1755,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-english-performance-plus-listen-2026-09-21
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260921
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1757,7 +1774,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Bring
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-2026-09-18
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260918
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1770,7 +1787,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-2026-09-17
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260917
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1782,7 +1799,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Memori
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-3e-geography-let-s-practise-p-8-2026-09-16
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260916
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1797,7 +1814,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-2026-2027-3e-english-review-tex-2026-09-15
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260915
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1810,7 +1827,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Review
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-8-26-27-2026-09-14
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260914
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1823,7 +1840,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Recite
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-supp-ex-1c-q30-32-ex-1d-q20-23-2026-09-11
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260911
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1836,7 +1853,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-f-2-f-3-summer-holiday-assignme-2026-09-04
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART:20260904T155900
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1849,7 +1866,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. ⏰ 15:5
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-2026-09-10
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260910
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1861,7 +1878,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Submit
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-3e-va-content-drawing-check-2026-10-08
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261008
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1873,7 +1890,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Prepar
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-spc-instrumental-music-informat-2026-09-02
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260902
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1886,7 +1903,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Submit
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-2026-27-internal-registration-2026-12-15
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261215
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1899,7 +1916,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Regist
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-ole-team-executive-committee-ap-2026-10-20
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART:20261020T235900
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1913,7 +1930,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. ⏰ 23:5
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-chapter-2-test-parent-signature-2026-10-17
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261017
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1926,7 +1943,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Get yo
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-8-26-27-2026-11-02
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261102
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1938,7 +1955,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Pack y
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-8-26-27-p-4-2026-09-09
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260909
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1953,7 +1970,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-ict-a-python-notes-chapter-2-as-2026-09-08
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260908
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1968,7 +1985,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-f3gp8-pth-2627-2026-09-08
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260908
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1981,7 +1998,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Prepar
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-integrated-humanities-welcome-t-2026-09-04
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260904
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -1995,7 +2012,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Write
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-3e-math-summer-exercise-2026-09-07
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260907
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2011,7 +2028,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-3e-math-review-common-mistakes-2026-09-04
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260904
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2024,7 +2041,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Review
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-2026-09-04
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260904
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2036,7 +2053,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Read a
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-3e-music-worksheets-1st-term-2026-09-07
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260907
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2048,7 +2065,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-3e-music-concert-report-2nd-ter-2027-04-25
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20270425
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2060,7 +2077,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Prepar
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-3e-music-worksheets-2nd-term-2026-09-07
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260907
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2072,7 +2089,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Finish
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-preview-unit-notes-page-3-2026-09-07
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260907
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2085,7 +2102,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Previe
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-2026-2027-instrumental-class-ap-2026-09-06
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260906
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2099,7 +2116,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Fill o
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-2026-09-08
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260908
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2112,7 +2129,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Prepar
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-8-3-2026-09-07
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260907
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2125,7 +2142,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Previe
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-dear-3e-please-be-reminded-to-b-2026-10-30
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261030
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2138,7 +2155,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. From s
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-dear-3e-please-be-reminded-to-b-2026-11-02
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261102
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2152,7 +2169,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. From s
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-1-2-ipad-2026-11-02
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261102
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2167,7 +2184,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. From s
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-campus-photo-2026-10-29
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261029
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2180,7 +2197,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. From s
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-dear-3e-just-a-reminder-that-we-2026-10-28
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261028
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2193,7 +2210,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. From s
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-dear-3e-just-a-reminder-that-we-2026-10-29
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261029
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2207,7 +2224,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. From s
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-submission-of-ih-ces-portfolios-2026-10-27
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261027
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2220,7 +2237,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. From s
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-dear-3e-today-i-gave-you-an-ass-2026-10-26
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261026
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2234,7 +2251,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. From s
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-dear-3e-today-i-gave-you-an-ass-2026-10-20
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261020
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2248,7 +2265,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. From s
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-important-update-since-you-have-2026-10-13
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261013
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2261,7 +2278,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. From s
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-first-term-concert-report-2026-10-13
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261013
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2274,7 +2291,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. From s
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-important-update-since-you-have-2026-10-16
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261016
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2288,7 +2305,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. From s
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-added-a-private-comment-on-exer-2026-10-12
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261012
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2301,7 +2318,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. From s
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-dear-3e-i-have-returned-the-mar-2026-10-09
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261009
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2314,7 +2331,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. From s
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-due-tomorrow-90-2026-10-08
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261008
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2329,7 +2346,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. From s
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-oct-2627-reflections-2026-10-26
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261026
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2342,7 +2359,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. From s
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-dear-3e-for-the-submission-box--2026-09-25
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260925
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2356,7 +2373,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. From s
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-dear-3e-for-the-assignment-box--2026-09-23
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260923
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2372,7 +2389,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. From s
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-territory-wide-inter-school-nat-2026-09-23
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260923
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2385,7 +2402,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. From s
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-call-for-stories-campus-corner-2026-09-20
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260920
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2398,7 +2415,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. From s
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-sept-2627-reflections-2026-09-30
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260930
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2411,7 +2428,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. From s
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-dear-3e-this-week-we-reviewed-i-2026-09-07
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260907
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2425,7 +2442,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. From s
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-90-2026-09-17
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260917
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2438,7 +2455,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. From G
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-1-2026-09-17
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260917
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2451,7 +2468,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. From G
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-exercise-1-corr-2026-09-29
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260929
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2464,7 +2481,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. From G
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-exercise-3-correction-2026-10-31
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261031
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2477,7 +2494,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. From G
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-quiz-1-corr-2026-11-03
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261103
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2490,7 +2507,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. From G
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-1-2-2026-11-03
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261103
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2503,7 +2520,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. From G
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-ex-4-corr-2026-11-03
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261103
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2516,7 +2533,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. From G
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-grammar-book-unit-1-6-revision-2026-11-04
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261104
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2529,7 +2546,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. From G
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-python-notes-chapter-5-assignme-2026-11-05
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261105
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2538,11 +2555,13 @@ SUMMARY:📃 HOMEWORK: Python Notes - Chapter 5: Assignment
 DESCRIPTION:Don't leave this to the last minute — chip away early. From G
  mail:  Notification settings   <https://accounts.google.com/AccountChoos
  er?continue=https://classroom.google.com/s?email%3D241013@std.stpaulscol
- lege.edu.h  (from Darren's Study Pipeline)
+ lege.edu.h | Complete Python Notes - Chapter 5: Assignment for 🖥️ 3E ICT
+ -A (2026-27). Submit on time to avoid penalties.  (from Darren's Study P
+ ipeline)
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-term-work-2026-11-06
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261106
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2551,11 +2570,12 @@ SUMMARY:📃 HOMEWORK: Term Work
 DESCRIPTION:Don't leave this to the last minute — chip away early. From G
  mail:  Notification settings   <https://accounts.google.com/AccountChoos
  er?continue=https://classroom.google.com/s?email%3D241013@std.stpaulscol
- lege.edu.h  (from Darren's Study Pipeline)
+ lege.edu.h | Complete Term Work for 2026-2027 3E Geography. Submit on ti
+ me to avoid penalties.  (from Darren's Study Pipeline)
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-edpuzzle-updated-outbound-rural-2026-11-06
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261106
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2568,7 +2588,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. From G
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-edpuzzle-updated-outbound-rural-2026-11-13
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261113
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2577,11 +2597,15 @@ SUMMARY:📃 HOMEWORK: Edpuzzle - Updated (Outbound) Rural…
 DESCRIPTION:Don't leave this to the last minute — chip away early. From G
  mail:  Notification settings   <https://accounts.google.com/AccountChoos
  er?continue=https://classroom.google.com/s?email%3D241013@std.stpaulscol
- lege.edu.h  (from Darren's Study Pipeline)
+ lege.edu.h | Complete New assignment: "Edpuzzle - Updated (Outbound) Rur
+ al…" for Hiu Yee\, Joyce CHAN (Classroom). Submit on time to avoid penal
+ ties. | Complete Edpuzzle - Updated (Outbound) Rural migrant workers in 
+ China for 2026-2027 3E IH-CES. Submit on time to avoid penalties.  (from
+  Darren's Study Pipeline)
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-unit-2-text-2-oxford-textbook-2026-11-06
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261106
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2594,7 +2618,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. From G
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-nov-2627-reflections-2026-11-26
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261126
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2607,7 +2631,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. From G
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-1-p3-38-3-8-2026-11-11
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261111
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2620,7 +2644,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. From G
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-first-term-work-2026-11-11
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261111
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2633,7 +2657,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. From G
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-submission-of-portfolio-2026-11-12
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261112
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2646,7 +2670,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. From G
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-f-3-exp-wb-2026-09-04
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260904
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2655,11 +2679,12 @@ SUMMARY:📃 HOMEWORK: F.3 Exp WB
 DESCRIPTION:Don't leave this to the last minute — chip away early. From G
  mail rescan:  Notification settings   <https://accounts.google.com/Accou
  ntChooser?continue=https://classroom.google.com/s?email%3D241013@std.stp
- aulscollege.edu.h  (from Darren's Study Pipeline)
+ aulscollege.edu.h | Complete F.3 Exp WB Ordering for 2026-27 3E Chemistr
+ y. Submit on time to avoid penalties.  (from Darren's Study Pipeline)
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-acrylic-sheet-2026-09-10
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260910
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2672,7 +2697,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. From G
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-hw7-previous-exam-questions-cha-2026-11-16
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261116
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2686,7 +2711,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. HW7: P
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-hw6-supp-ex-4a-q22-4b-q25-4c-q1-2026-11-10
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261110
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2699,7 +2724,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. From G
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-1-p3-38-1-2026-11-16
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261116
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2712,7 +2737,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. From G
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-geography-worksheet-4-2026-12-11
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261211
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2729,7 +2754,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. 📍 Subm
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-f3-speaking-presentation-2026-12-08
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261208
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2739,11 +2764,13 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Prepar
  e your presentation for F3 Speaking class tomorrow — it's due Dec 8 and 
  counts towards your speaking grade. | Prepare and deliver your speaking 
  presentation for F3 Speaking class by December 8 — this assignment count
- s towards your speaking assessment.  (from Darren's Study Pipeline)
+ s towards your speaking assessment. | Complete Presentation for F3 Speak
+ ing 2026-2027. Submit on time to avoid penalties.  (from Darren's Study 
+ Pipeline)
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-ih-ces-top-ten-news-election-vo-2026-12-08
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261208
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2760,7 +2787,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Visit
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-ih-ces-top-ten-news-election-2026-12-07
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261207
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2773,7 +2800,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Check
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-physics-hw2-2026-12-09
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261209
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2795,7 +2822,7 @@ ATTACH:https://drive.google.com/file/d/1SMEmo3tOmwd-Do616sGeyKOU8fc51YtD/
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-module-3-2-ws-1-2026-12-08
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261208
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2809,7 +2836,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Review
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-hong-kong-innohealth-cup-2027-p-2026-12-16
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261216
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2831,7 +2858,7 @@ ATTACH:https://hkumed-ugadmissions.hku.hk/whats-on/
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-ch2-test-corr-sign-2026-12-09
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261209
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2848,7 +2875,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Review
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-campus-drawing-work-and-sketchb-2026-12-10
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261210
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2863,7 +2890,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Submit
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-campus-drawing-work-and-sketchb-2026-12-09
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261209
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2876,7 +2903,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Submit
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-catalyst-5-worksheet-article-se-2026-12-09
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261209
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2893,7 +2920,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Review
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-chinese-composition-a-person-wh-2026-12-10
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261210
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2907,7 +2934,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Write
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-chinese-composition-revision-re-2026-12-10
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261210
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2922,7 +2949,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Revise
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-ih-ces-screenshot-of-top-ten-ne-2026-12-11
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261211
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2930,12 +2957,16 @@ X-APPLE-CALENDAR-COLOR:#4285F4
 SUMMARY:📃 HOMEWORK: IH-CES - Screenshot of Top Ten News Election
 DESCRIPTION:Don't leave this to the last minute — chip away early. Upload
   your Top Ten News Election screenshot to Google Classroom by tomorrow —
-  this IH-CES assignment counts toward your grade.  (from Darren's Study 
- Pipeline)
+  this IH-CES assignment counts toward your grade. | Complete New assignm
+ ent: "Screenshot of Top Ten News Election" for Hiu Yee\, Joyce CHAN (Cla
+ ssroom). Submit on time to avoid penalties. | Complete Dear boys\, We wi
+ ll do the top ten news election in class today. Best regards\, Ms. Chan 
+ for 2026-2027 3E IH-CES. Submit on time to avoid penalties.  (from Darre
+ n's Study Pipeline)
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-ict-python-notes-end-of-notes-e-2026-12-16
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261216
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2948,17 +2979,19 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
   — this assignment reinforces key programming concepts covered in the no
  tes. | Complete the Python Notes end-of-notes exercises on Google Forms 
  by 16 Dec 15:59 — this reinforces your understanding of Python basics be
- fore the next topic.  Attached: 📎 Python Notes - End of Notes Exercises:
-  https://docs.google.com/forms/d/e/1FAIpQLSejWkkBA27lovhUMi0Rq1iJWoglksQ
- RHETWDOGcJwypdEsofw/viewform?hr_submission=ChkIyIv_v8sUEhAI8oSE_qAaEgcIv
- s_LjcIZEAE  (from Darren's Study Pipeline)
+ fore the next topic. | Complete Python Notes - End of Notes Exercises fo
+ r 🖥️ 3E ICT-A (2026-27). Submit on time to avoid penalties.  Attached: 📎
+  Python Notes - End of Notes Exercises: https://docs.google.com/forms/d/
+ e/1FAIpQLSejWkkBA27lovhUMi0Rq1iJWoglksQRHETWDOGcJwypdEsofw/viewform?hr_s
+ ubmission=ChkIyIv_v8sUEhAI8oSE_qAaEgcIvs_LjcIZEAE  (from Darren's Study 
+ Pipeline)
 ATTACH:https://docs.google.com/forms/d/e/1FAIpQLSejWkkBA27lovhUMi0Rq1iJWo
  glksQRHETWDOGcJwypdEsofw/viewform?hr_submission=ChkIyIv_v8sUEhAI8oSE_qAa
  EgcIvs_LjcIZEAE
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-physics-hw3-lens-2026-12-16
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261216
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2971,15 +3004,16 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
  assroom by 3:59 PM on 16 December — it covers Chapter 3 and counts towar
  d your term grade. | Complete HW3 Lens on optics by December 16 — this a
  ssignment covers lens formulas and ray diagrams essential for the upcomi
- ng test.  Attached: 📎 2026-27_F3_Phy_Optics_HW_Ch3.pdf: https://drive.go
- ogle.com/file/d/1lCO2eYY4i_4nYj5OHzIF4DzA28v2VV6h/view?usp=drive_web  (f
- rom Darren's Study Pipeline)
+ ng test. | Complete HW3 Lens for 3E Physics 2026-2027. Submit on time to
+  avoid penalties.  Attached: 📎 2026-27_F3_Phy_Optics_HW_Ch3.pdf: https:/
+ /drive.google.com/file/d/1lCO2eYY4i_4nYj5OHzIF4DzA28v2VV6h/view?usp=driv
+ e_web  (from Darren's Study Pipeline)
 ATTACH:https://drive.google.com/file/d/1lCO2eYY4i_4nYj5OHzIF4DzA28v2VV6h/
  view?usp=drive_web
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-3e-physics-classwork-term-1-2026-12-11
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261211
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -2992,7 +3026,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Print
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-3e-chemistry-ex-6-corr-2026-12-16
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261216
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -3007,7 +3041,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-chemistry-ch5-corrections-signa-2026-12-15
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261215
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -3019,11 +3053,12 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
   | Complete Chapter 5 corrections and get them signed by Dec 15 — this a
  ssignment counts towards your chemistry grade. | Finish the Chapter 5 co
  rrections and have them signed by 15 Dec — the teacher will review them 
- for your lab assessment.  (from Darren's Study Pipeline)
+ for your lab assessment. | Complete Ch5 corr+sign for 2026-27 3E Chemist
+ ry. Submit on time to avoid penalties.  (from Darren's Study Pipeline)
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-2026-27-3e-chemistry-ex-6-corr-2026-12-15
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART:20261215T003000
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -3036,7 +3071,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. ⏰ 00:3
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-python-notes-chapter-5-assignme-2026-12-11
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261211
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -3050,7 +3085,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Review
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-chemistry-check-ch6-textbook-fo-2026-12-14
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261214
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -3066,7 +3101,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Check
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-3e-physics-retest-sign-up-for-c-2026-12-15
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261215
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -3079,7 +3114,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Reply
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-geography-ws5-2026-12-15
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261215
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -3096,7 +3131,7 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. 📍 Marc
 END:VEVENT
 BEGIN:VEVENT
 UID:study-homework-f3-speaking-presentation-2026-11-29
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261129
 CATEGORIES:Homework
 COLOR:#4285F4
@@ -3106,5 +3141,1142 @@ DESCRIPTION:Don't leave this to the last minute — chip away early. Check
  Google Classroom for the Presentation assignment details and start prepa
  ring your speaking presentation — this will be assessed for your F3 Spea
  king course.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-homework-chin-hin-kwok-classroom-graded--2026-12-19
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20261219
+CATEGORIES:Homework
+COLOR:#4285F4
+X-APPLE-CALENDAR-COLOR:#4285F4
+SUMMARY:📃 HOMEWORK: Chin Hin KWOK (Classroom) - Graded: "Python Notes - C
+ hapter 6: Assignment"
+DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
+ te Graded: "Python Notes - Chapter 6: Assignment" for Chin Hin KWOK (Cla
+ ssroom). Submit on time to avoid penalties. | Complete Added a private c
+ omment on: "Python Notes - Chapter 6: Assignment" for Chin Hin KWOK (Cla
+ ssroom). Submit on time to avoid penalties.  (from Darren's Study Pipeli
+ ne)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-homework-2026-2027-3e-geography-dear-3e--2026-12-19
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20261219
+CATEGORIES:Homework
+COLOR:#4285F4
+X-APPLE-CALENDAR-COLOR:#4285F4
+SUMMARY:📃 HOMEWORK: 2026-2027 3E Geography - Dear 3E\,   Please be remind
+ ed to finish WS5 by 15 Dec (Tue) and submit it to Marcus the subject rep
+ r
+DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
+ te Dear 3E\,   Please be reminded to finish WS5 by 15 Dec (Tue) and subm
+ it it to Marcus the subject repr for 2026-2027 3E Geography. Submit on t
+ ime to avoid penalties.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-homework-lai-yi-kwok-classroom-new-assig-2026-12-18
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20261218
+CATEGORIES:Homework
+COLOR:#4285F4
+X-APPLE-CALENDAR-COLOR:#4285F4
+SUMMARY:📃 HOMEWORK: Lai Yi KWOK (Classroom) - New assignment: "Ch5 corr+s
+ ign"
+DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
+ te New assignment: "Ch5 corr+sign" for Lai Yi KWOK (Classroom). Submit o
+ n time to avoid penalties. | Complete New assignment: "Ex 6 corr" for La
+ i Yi KWOK (Classroom). Submit on time to avoid penalties.  (from Darren'
+ s Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-homework-chin-hin-kwok-classroom-graded--2026-12-18
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20261218
+CATEGORIES:Homework
+COLOR:#4285F4
+X-APPLE-CALENDAR-COLOR:#4285F4
+SUMMARY:📃 HOMEWORK: Chin Hin KWOK (Classroom) - Graded: "Python Notes - E
+ nd of Notes Exercises"
+DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
+ te Graded: "Python Notes - End of Notes Exercises" for Chin Hin KWOK (Cl
+ assroom). Submit on time to avoid penalties.  (from Darren's Study Pipel
+ ine)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-homework-2026-2027-3e-geography-dear-for-2026-12-18
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20261218
+CATEGORIES:Homework
+COLOR:#4285F4
+X-APPLE-CALENDAR-COLOR:#4285F4
+SUMMARY:📃 HOMEWORK: 2026-2027 3E Geography - Dear Form 3 boys\,   I don't
+  understand why often some of you would tell me that you lost your WS. Y
+ o
+DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
+ te Dear Form 3 boys\,   I don't understand why often some of you would t
+ ell me that you lost your WS. Yo for 2026-2027 3E Geography. Submit on t
+ ime to avoid penalties.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-homework-chin-hin-kwok-classroom-graded--2026-12-17
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20261217
+CATEGORIES:Homework
+COLOR:#4285F4
+X-APPLE-CALENDAR-COLOR:#4285F4
+SUMMARY:📃 HOMEWORK: Chin Hin KWOK (Classroom) - Graded: "Python Notes - C
+ hapter 4: Assignment"
+DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
+ te Graded: "Python Notes - Chapter 4: Assignment" for Chin Hin KWOK (Cla
+ ssroom). Submit on time to avoid penalties. | Complete New assignment: "
+ Python Notes - End of Notes Exercises" for Chin Hin KWOK (Classroom). Su
+ bmit on time to avoid penalties.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-homework-2026-2027-3e-ih-ces-dear-boys-p-2026-12-17
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20261217
+CATEGORIES:Homework
+COLOR:#4285F4
+X-APPLE-CALENDAR-COLOR:#4285F4
+SUMMARY:📃 HOMEWORK: 2026-2027 3E IH-CES - Dear boys\, Please be reminded 
+ to bring your printed news article and a stapler for tomorrow's Cataly
+DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
+ te Dear boys\, Please be reminded to bring your printed news article and
+  a stapler for tomorrow's Cataly for 2026-2027 3E IH-CES. Submit on time
+  to avoid penalties.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-homework-wing-hin-yu-classroom-new-annou-2026-12-16
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20261216
+CATEGORIES:Homework
+COLOR:#4285F4
+X-APPLE-CALENDAR-COLOR:#4285F4
+SUMMARY:📃 HOMEWORK: Wing Hin YU (Classroom) - New announcement: "Dear 3E\
+ ,   Today I gave you an…"
+DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
+ te New announcement: "Dear 3E\,   Today I gave you an…" for Wing Hin YU 
+ (Classroom). Submit on time to avoid penalties.  (from Darren's Study Pi
+ peline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-homework-2026-2027-3e-geography-dear-3e--2026-12-16
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20261216
+CATEGORIES:Homework
+COLOR:#4285F4
+X-APPLE-CALENDAR-COLOR:#4285F4
+SUMMARY:📃 HOMEWORK: 2026-2027 3E Geography - Dear 3E\,   Today I gave you
+  an assignment Worksheet 5. Please be reminded to finish it by 15 Dec (T
+ u
+DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
+ te Dear 3E\,   Today I gave you an assignment Worksheet 5. Please be rem
+ inded to finish it by 15 Dec (Tu for 2026-2027 3E Geography. Submit on t
+ ime to avoid penalties.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-homework-hiu-yee-joyce-chan-classroom-ne-2026-12-15
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20261215
+CATEGORIES:Homework
+COLOR:#4285F4
+X-APPLE-CALENDAR-COLOR:#4285F4
+SUMMARY:📃 HOMEWORK: Hiu Yee\, Joyce CHAN (Classroom) - New announcement: 
+ "Dear students\, For the Top Ten News…"
+DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
+ te New announcement: "Dear students\, For the Top Ten News…" for Hiu Yee
+ \, Joyce CHAN (Classroom). Submit on time to avoid penalties.  (from Dar
+ ren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-homework-katrina-berthold-classroom-due--2026-12-14
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20261214
+CATEGORIES:Homework
+COLOR:#4285F4
+X-APPLE-CALENDAR-COLOR:#4285F4
+SUMMARY:📃 HOMEWORK: Katrina BERTHOLD (Classroom) - Due tomorrow: "Present
+ ation"
+DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
+ te Due tomorrow: "Presentation" for Katrina BERTHOLD (Classroom). Submit
+  on time to avoid penalties.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-homework-wing-hin-yu-classroom-new-annou-2026-12-14
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20261214
+CATEGORIES:Homework
+COLOR:#4285F4
+X-APPLE-CALENDAR-COLOR:#4285F4
+SUMMARY:📃 HOMEWORK: Wing Hin YU (Classroom) - New announcement: "Dear 3E\
+ ,   Today I gave you an…"
+DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
+ te New announcement: "Dear 3E\,   Today I gave you an…" for Wing Hin YU 
+ (Classroom). Submit on time to avoid penalties.  (from Darren's Study Pi
+ peline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-homework-2026-2027-3e-geography-dear-3e--2026-12-14
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20261214
+CATEGORIES:Homework
+COLOR:#4285F4
+X-APPLE-CALENDAR-COLOR:#4285F4
+SUMMARY:📃 HOMEWORK: 2026-2027 3E Geography - Dear 3E\,   Today I gave you
+  an assignment Worksheet 4. Please be reminded to finish it by 11 Dec (F
+ r
+DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
+ te Dear 3E\,   Today I gave you an assignment Worksheet 4. Please be rem
+ inded to finish it by 11 Dec (Fr for 2026-2027 3E Geography. Submit on t
+ ime to avoid penalties.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-homework-candace-mou-classroom-new-annou-2026-12-12
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20261212
+CATEGORIES:Homework
+COLOR:#4285F4
+X-APPLE-CALENDAR-COLOR:#4285F4
+SUMMARY:📃 HOMEWORK: Candace MOU (Classroom) - New announcement: "Dear cla
+ ss\,   Please be reminded to…"
+DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
+ te New announcement: "Dear class\,   Please be reminded to…" for Candace
+  MOU (Classroom). Submit on time to avoid penalties.  (from Darren's Stu
+ dy Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-homework-2026-2027-3e-english-dear-class-2026-12-12
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20261212
+CATEGORIES:Homework
+COLOR:#4285F4
+X-APPLE-CALENDAR-COLOR:#4285F4
+SUMMARY:📃 HOMEWORK: 2026-2027 3E English - Dear class\,   Please be remin
+ ded to bring your Listening Books and DATA FILES on Monday\, together wi
+DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
+ te Dear class\,   Please be reminded to bring your Listening Books and D
+ ATA FILES on Monday\, together wi for 2026-2027 3E English. Submit on ti
+ me to avoid penalties.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-homework-release-of-s-a-inaugural-season-2026-12-11
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20261211
+CATEGORIES:Homework
+COLOR:#4285F4
+X-APPLE-CALENDAR-COLOR:#4285F4
+SUMMARY:📃 HOMEWORK: Release of S.A. Inaugural Seasonal Newsletter
+DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
+ te Release of S.A. Inaugural Seasonal Newsletter for . Submit on time to
+  avoid penalties.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-homework-hiu-yee-joyce-chan-classroom-ne-2026-12-11
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20261211
+CATEGORIES:Homework
+COLOR:#4285F4
+X-APPLE-CALENDAR-COLOR:#4285F4
+SUMMARY:📃 HOMEWORK: Hiu Yee\, Joyce CHAN (Classroom) - New announcement: 
+ "Dear boys\, We will do the top ten news…"
+DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
+ te New announcement: "Dear boys\, We will do the top ten news…" for Hiu 
+ Yee\, Joyce CHAN (Classroom). Submit on time to avoid penalties.  (from 
+ Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-homework-moral-and-civic-education-spc-c-2026-12-10
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20261210
+CATEGORIES:Homework
+COLOR:#4285F4
+X-APPLE-CALENDAR-COLOR:#4285F4
+SUMMARY:📃 HOMEWORK: Moral and Civic Education SPC (Classroom) - New annou
+ ncement: " The SPC Reflective Reader & Character…"
+DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
+ te New announcement: " The SPC Reflective Reader & Character…" for Moral
+  and Civic Education SPC (Classroom). Submit on time to avoid penalties.
+  | Complete New assignment: "(Dec 2627) Reflections " for Moral and Civi
+ c Education SPC (Classroom). Submit on time to avoid penalties. | Comple
+ te The SPC Reflective Reader & Character Award (2026/2027)  Joint review
+  & nomination: At the end of th for (F3) Moral and Civic Education. Subm
+ it on time to avoid penalties.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-homework-2026-2027-3e-ih-ces-screenshot--2026-12-10
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20261210
+CATEGORIES:Homework
+COLOR:#4285F4
+X-APPLE-CALENDAR-COLOR:#4285F4
+SUMMARY:📃 HOMEWORK: 2026-2027 3E IH-CES - Screenshot of Top Ten News Elec
+ tion
+DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
+ te Screenshot of Top Ten News Election for 2026-2027 3E IH-CES. Submit o
+ n time to avoid penalties.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-homework-f3-moral-and-civic-education-de-2026-12-31
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20261231
+CATEGORIES:Homework
+COLOR:#4285F4
+X-APPLE-CALENDAR-COLOR:#4285F4
+SUMMARY:📃 HOMEWORK: (F3) Moral and Civic Education - (Dec 2627) Reflectio
+ ns
+DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
+ te (Dec 2627) Reflections for (F3) Moral and Civic Education. Submit on 
+ time to avoid penalties.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-homework-lai-yi-kwok-classroom-new-assig-2026-12-08
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20261208
+CATEGORIES:Homework
+COLOR:#4285F4
+X-APPLE-CALENDAR-COLOR:#4285F4
+SUMMARY:📃 HOMEWORK: Lai Yi KWOK (Classroom) - New assignment: "Ex5 corr"
+DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
+ te New assignment: "Ex5 corr" for Lai Yi KWOK (Classroom). Submit on tim
+ e to avoid penalties.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-homework-andrea-wong-classroom-new-mater-2026-12-08
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20261208
+CATEGORIES:Homework
+COLOR:#4285F4
+X-APPLE-CALENDAR-COLOR:#4285F4
+SUMMARY:📃 HOMEWORK: Andrea WONG (Classroom) - New material: "Extra practi
+ ce questions - Lenses…"
+DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
+ te New material: "Extra practice questions - Lenses…" for Andrea WONG (C
+ lassroom). Submit on time to avoid penalties.  (from Darren's Study Pipe
+ line)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-homework-hiu-yee-joyce-chan-classroom-ne-2026-12-07
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20261207
+CATEGORIES:Homework
+COLOR:#4285F4
+X-APPLE-CALENDAR-COLOR:#4285F4
+SUMMARY:📃 HOMEWORK: Hiu Yee\, Joyce CHAN (Classroom) - New announcement: 
+ "Dear students\,  To enhance your…"
+DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
+ te New announcement: "Dear students\,  To enhance your…" for Hiu Yee\, J
+ oyce CHAN (Classroom). Submit on time to avoid penalties.  (from Darren'
+ s Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-homework-katrina-berthold-classroom-new--2026-12-06
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20261206
+CATEGORIES:Homework
+COLOR:#4285F4
+X-APPLE-CALENDAR-COLOR:#4285F4
+SUMMARY:📃 HOMEWORK: Katrina BERTHOLD (Classroom) - New assignment: "Prese
+ ntation"
+DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
+ te New assignment: "Presentation" for Katrina BERTHOLD (Classroom). Subm
+ it on time to avoid penalties.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-homework-f3-speaking-2026-2027-presentat-2026-12-13
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20261213
+CATEGORIES:Homework
+COLOR:#4285F4
+X-APPLE-CALENDAR-COLOR:#4285F4
+SUMMARY:📃 HOMEWORK: F3 Speaking 2026-2027 - Presentation
+DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
+ te Presentation for F3 Speaking 2026-2027. Submit on time to avoid penal
+ ties.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-homework-2026-2027-form-3-integrated-hum-2026-12-06
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20261206
+CATEGORIES:Homework
+COLOR:#4285F4
+X-APPLE-CALENDAR-COLOR:#4285F4
+SUMMARY:📃 HOMEWORK: 2026-2027 Form 3 Integrated Humanities - Dear student
+ s\,  To enhance your awareness about current affairs\, you are invited t
+ o join the Hok Yau
+DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
+ te Dear students\,  To enhance your awareness about current affairs\, yo
+ u are invited to join the Hok Yau for 2026-2027 Form 3 Integrated Humani
+ ties. Submit on time to avoid penalties.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-homework-andrea-wong-classroom-new-annou-2026-12-04
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20261204
+CATEGORIES:Homework
+COLOR:#4285F4
+X-APPLE-CALENDAR-COLOR:#4285F4
+SUMMARY:📃 HOMEWORK: Andrea WONG (Classroom) - New announcement: "Dear all
+ \, Please get a HW worksheet on…"
+DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
+ te New announcement: "Dear all\, Please get a HW worksheet on…" for Andr
+ ea WONG (Classroom). Submit on time to avoid penalties.  (from Darren's 
+ Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-homework-kwai-yuet-wong-classroom-new-ma-2026-12-04
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20261204
+CATEGORIES:Homework
+COLOR:#4285F4
+X-APPLE-CALENDAR-COLOR:#4285F4
+SUMMARY:📃 HOMEWORK: Kwai Yuet WONG (Classroom) - New material: "Assignmen
+ t 2-Analysis"
+DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
+ te New material: "Assignment 2-Analysis" for Kwai Yuet WONG (Classroom).
+  Submit on time to avoid penalties.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-homework-3e-physics-2026-2027-dear-all-p-2026-12-04
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20261204
+CATEGORIES:Homework
+COLOR:#4285F4
+X-APPLE-CALENDAR-COLOR:#4285F4
+SUMMARY:📃 HOMEWORK: 3E Physics 2026-2027 - Dear all\, Please get a HW wor
+ ksheet on the teacher's desk on Monday. It will be collected on Friday
+DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
+ te Dear all\, Please get a HW worksheet on the teacher's desk on Monday.
+  It will be collected on Friday for 3E Physics 2026-2027. Submit on time
+  to avoid penalties.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-homework-2026-27-3e-chemistry-ex5-corr-2026-12-03
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20261203
+CATEGORIES:Homework
+COLOR:#4285F4
+X-APPLE-CALENDAR-COLOR:#4285F4
+SUMMARY:📃 HOMEWORK: 2026-27 3E Chemistry - Ex5 corr
+DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
+ te Ex5 corr for 2026-27 3E Chemistry. Submit on time to avoid penalties.
+   (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-homework-kwai-yuet-wong-classroom-new-as-2026-12-03
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20261203
+CATEGORIES:Homework
+COLOR:#4285F4
+X-APPLE-CALENDAR-COLOR:#4285F4
+SUMMARY:📃 HOMEWORK: Kwai Yuet WONG (Classroom) - New assignment: "School-
+ Based Religious Activities…"
+DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
+ te New assignment: "School-Based Religious Activities…" for Kwai Yuet WO
+ NG (Classroom). Submit on time to avoid penalties. | Complete School-Bas
+ ed Religious Activities Reflection for 3E Religious Studies. Submit on t
+ ime to avoid penalties.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-homework-katrina-berthold-classroom-new--2026-12-02
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20261202
+CATEGORIES:Homework
+COLOR:#4285F4
+X-APPLE-CALENDAR-COLOR:#4285F4
+SUMMARY:📃 HOMEWORK: Katrina BERTHOLD (Classroom) - New assignment: "Prese
+ ntation"
+DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
+ te New assignment: "Presentation" for Katrina BERTHOLD (Classroom). Subm
+ it on time to avoid penalties.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-homework-wing-hin-yu-classroom-new-annou-2026-12-02
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20261202
+CATEGORIES:Homework
+COLOR:#4285F4
+X-APPLE-CALENDAR-COLOR:#4285F4
+SUMMARY:📃 HOMEWORK: Wing Hin YU (Classroom) - New announcement: "Dear 3E\
+ ,   You can send me email if you…"
+DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
+ te New announcement: "Dear 3E\,   You can send me email if you…" for Win
+ g Hin YU (Classroom). Submit on time to avoid penalties.  (from Darren's
+  Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-homework-2026-2027-3e-geography-dear-3e--2026-12-02
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20261202
+CATEGORIES:Homework
+COLOR:#4285F4
+X-APPLE-CALENDAR-COLOR:#4285F4
+SUMMARY:📃 HOMEWORK: 2026-2027 3E Geography - Dear 3E\,   You can send me 
+ email if you have any question about WS2.   Yours\,  WHY
+DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
+ te Dear 3E\,   You can send me email if you have any question about WS2.
+    Yours\,  WHY for 2026-2027 3E Geography. Submit on time to avoid pena
+ lties.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-homework-chin-hin-kwok-classroom-new-ass-2026-12-01
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20261201
+CATEGORIES:Homework
+COLOR:#4285F4
+X-APPLE-CALENDAR-COLOR:#4285F4
+SUMMARY:📃 HOMEWORK: Chin Hin KWOK (Classroom) - New assignment: "Python N
+ otes - Chapter 6: Assignment"
+DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
+ te New assignment: "Python Notes - Chapter 6: Assignment" for Chin Hin K
+ WOK (Classroom). Submit on time to avoid penalties. | Complete Python No
+ tes - Chapter 6: Assignment for 🖥️ 3E ICT-A (2026-27). Submit on time to
+  avoid penalties.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-homework-candace-mou-classroom-graded-pr-2026-11-30
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20261130
+CATEGORIES:Homework
+COLOR:#4285F4
+X-APPLE-CALENDAR-COLOR:#4285F4
+SUMMARY:📃 HOMEWORK: Candace MOU (Classroom) - Graded: "Pre-Writing Practi
+ ce Worksheet"
+DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
+ te Graded: "Pre-Writing Practice Worksheet" for Candace MOU (Classroom).
+  Submit on time to avoid penalties.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-homework-candace-mou-classroom-new-assig-2026-11-27
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20261127
+CATEGORIES:Homework
+COLOR:#4285F4
+X-APPLE-CALENDAR-COLOR:#4285F4
+SUMMARY:📃 HOMEWORK: Candace MOU (Classroom) - New assignment: "Pre-Writin
+ g Practice Worksheet"
+DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
+ te New assignment: "Pre-Writing Practice Worksheet" for Candace MOU (Cla
+ ssroom). Submit on time to avoid penalties.  (from Darren's Study Pipeli
+ ne)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-homework-kwai-yuet-wong-classroom-new-an-2026-11-27
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20261127
+CATEGORIES:Homework
+COLOR:#4285F4
+X-APPLE-CALENDAR-COLOR:#4285F4
+SUMMARY:📃 HOMEWORK: Kwai Yuet WONG (Classroom) - New announcement: "Submi
+ ssion of Assignment 2: 24/11…"
+DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
+ te New announcement: "Submission of Assignment 2: 24/11…" for Kwai Yuet 
+ WONG (Classroom). Submit on time to avoid penalties.  (from Darren's Stu
+ dy Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-homework-3e-religious-studies-submission-2026-11-27
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20261127
+CATEGORIES:Homework
+COLOR:#4285F4
+X-APPLE-CALENDAR-COLOR:#4285F4
+SUMMARY:📃 HOMEWORK: 3E Religious Studies - Submission of Assignment 2: 24
+ /11 (Tue)  Late submission: -10% of score per day
+DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
+ te Submission of Assignment 2: 24/11 (Tue)  Late submission: -10% of sco
+ re per day for 3E Religious Studies. Submit on time to avoid penalties. 
+  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-homework-2026-2027-3e-english-pre-writin-2026-11-20
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20261120
+CATEGORIES:Homework
+COLOR:#4285F4
+X-APPLE-CALENDAR-COLOR:#4285F4
+SUMMARY:📃 HOMEWORK: 2026-2027 3E English - Pre-Writing Practice Worksheet
+DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
+ te Pre-Writing Practice Worksheet for 2026-2027 3E English. Submit on ti
+ me to avoid penalties.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-homework-candace-mou-classroom-new-annou-2026-11-25
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20261125
+CATEGORIES:Homework
+COLOR:#4285F4
+X-APPLE-CALENDAR-COLOR:#4285F4
+SUMMARY:📃 HOMEWORK: Candace MOU (Classroom) - New announcement: "Dear 3E\
+ ,  For our lesson tomorrow\,…"
+DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
+ te New announcement: "Dear 3E\,  For our lesson tomorrow\,…" for Candace
+  MOU (Classroom). Submit on time to avoid penalties.  (from Darren's Stu
+ dy Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-homework-2026-2027-3e-english-dear-3e-fo-2026-11-25
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20261125
+CATEGORIES:Homework
+COLOR:#4285F4
+X-APPLE-CALENDAR-COLOR:#4285F4
+SUMMARY:📃 HOMEWORK: 2026-2027 3E English - Dear 3E\,  For our lesson tomo
+ rrow\, please bring your Grammar Book for answer-checking (make sure you
+DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
+ te Dear 3E\,  For our lesson tomorrow\, please bring your Grammar Book f
+ or answer-checking (make sure you for 2026-2027 3E English. Submit on ti
+ me to avoid penalties.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-homework-wing-hin-yu-classroom-new-annou-2026-11-19
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20261119
+CATEGORIES:Homework
+COLOR:#4285F4
+X-APPLE-CALENDAR-COLOR:#4285F4
+SUMMARY:📃 HOMEWORK: Wing Hin YU (Classroom) - New announcement: "Dear 3E\
+ ,    A warm reminder: next…"
+DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
+ te New announcement: "Dear 3E\,    A warm reminder: next…" for Wing Hin 
+ YU (Classroom). Submit on time to avoid penalties.  (from Darren's Study
+  Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-homework-hiu-yee-joyce-chan-classroom-ne-2026-11-19
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20261119
+CATEGORIES:Homework
+COLOR:#4285F4
+X-APPLE-CALENDAR-COLOR:#4285F4
+SUMMARY:📃 HOMEWORK: Hiu Yee\, Joyce CHAN (Classroom) - New assignment: "S
+ ubmission of portfolio"
+DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
+ te New assignment: "Submission of portfolio" for Hiu Yee\, Joyce CHAN (C
+ lassroom). Submit on time to avoid penalties.  (from Darren's Study Pipe
+ line)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-homework-2026-2027-3e-geography-dear-3e--2026-11-19
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20261119
+CATEGORIES:Homework
+COLOR:#4285F4
+X-APPLE-CALENDAR-COLOR:#4285F4
+SUMMARY:📃 HOMEWORK: 2026-2027 3E Geography - Dear 3E\,    A warm reminder
+ : next lesson (Mon) is the deadline for Worksheet 3.   It counts into cl
+ a
+DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
+ te Dear 3E\,    A warm reminder: next lesson (Mon) is the deadline for W
+ orksheet 3.   It counts into cla for 2026-2027 3E Geography. Submit on t
+ ime to avoid penalties.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-homework-2026-2027-3e-ih-ces-submission--2026-11-19
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20261119
+CATEGORIES:Homework
+COLOR:#4285F4
+X-APPLE-CALENDAR-COLOR:#4285F4
+SUMMARY:📃 HOMEWORK: 2026-2027 3E IH-CES - Submission of portfolio
+DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
+ te Submission of portfolio for 2026-2027 3E IH-CES. Submit on time to av
+ oid penalties.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-homework-wai-sze-wong-classroom-new-assi-2026-11-18
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20261118
+CATEGORIES:Homework
+COLOR:#4285F4
+X-APPLE-CALENDAR-COLOR:#4285F4
+SUMMARY:📃 HOMEWORK: Wai Sze WONG (Classroom) - New assignment: "First Ter
+ m Work"
+DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
+ te New assignment: "First Term Work" for Wai Sze WONG (Classroom). Submi
+ t on time to avoid penalties.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-homework-2026-2027-3e-integrated-humanit-2026-12-11
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20261211
+CATEGORIES:Homework
+COLOR:#4285F4
+X-APPLE-CALENDAR-COLOR:#4285F4
+SUMMARY:📃 HOMEWORK: 2026-2027 3E Integrated Humanities - First Term Work
+DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
+ te First Term Work for 2026-2027 3E Integrated Humanities. Submit on tim
+ e to avoid penalties.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-homework-candace-mou-classroom-new-annou-2026-11-15
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20261115
+CATEGORIES:Homework
+COLOR:#4285F4
+X-APPLE-CALENDAR-COLOR:#4285F4
+SUMMARY:📃 HOMEWORK: Candace MOU (Classroom) - New announcement: "Dear 3E\
+ ,   Hope you are enjoying the…"
+DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
+ te New announcement: "Dear 3E\,   Hope you are enjoying the…" for Candac
+ e MOU (Classroom). Submit on time to avoid penalties.  (from Darren's St
+ udy Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-homework-2026-2027-3e-english-dear-3e-ho-2026-11-14
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20261114
+CATEGORIES:Homework
+COLOR:#4285F4
+X-APPLE-CALENDAR-COLOR:#4285F4
+SUMMARY:📃 HOMEWORK: 2026-2027 3E English - Dear 3E\,   Hope you are enjoy
+ ing the weekend! Just a brief reminder for you to bring your Grammar Bo
+DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
+ te Dear 3E\,   Hope you are enjoying the weekend! Just a brief reminder 
+ for you to bring your Grammar Bo for 2026-2027 3E English. Submit on tim
+ e to avoid penalties.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-homework-moral-and-civic-education-spc-c-2026-11-13
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20261113
+CATEGORIES:Homework
+COLOR:#4285F4
+X-APPLE-CALENDAR-COLOR:#4285F4
+SUMMARY:📃 HOMEWORK: Moral and Civic Education SPC (Classroom) - New assig
+ nment: "(Nov 2627) Reflections"
+DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
+ te New assignment: "(Nov 2627) Reflections" for Moral and Civic Educatio
+ n SPC (Classroom). Submit on time to avoid penalties.  (from Darren's St
+ udy Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-homework-candace-mou-classroom-new-annou-2026-11-13
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20261113
+CATEGORIES:Homework
+COLOR:#4285F4
+X-APPLE-CALENDAR-COLOR:#4285F4
+SUMMARY:📃 HOMEWORK: Candace MOU (Classroom) - New announcement: "Dear 3E\
+ ,   Please be reminded to bring…"
+DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
+ te New announcement: "Dear 3E\,   Please be reminded to bring…" for Cand
+ ace MOU (Classroom). Submit on time to avoid penalties.  (from Darren's 
+ Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-homework-candace-mou-classroom-new-assig-2026-11-13
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20261113
+CATEGORIES:Homework
+COLOR:#4285F4
+X-APPLE-CALENDAR-COLOR:#4285F4
+SUMMARY:📃 HOMEWORK: Candace MOU (Classroom) - New assignment: "Unit 2 - T
+ ext 2 (Oxford Textbook)…"
+DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
+ te New assignment: "Unit 2 - Text 2 (Oxford Textbook)…" for Candace MOU 
+ (Classroom). Submit on time to avoid penalties.  (from Darren's Study Pi
+ peline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-homework-wing-hin-yu-classroom-due-tomor-2026-11-13
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20261113
+CATEGORIES:Homework
+COLOR:#4285F4
+X-APPLE-CALENDAR-COLOR:#4285F4
+SUMMARY:📃 HOMEWORK: Wing Hin YU (Classroom) - Due tomorrow: "Term Work"
+DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
+ te Due tomorrow: "Term Work" for Wing Hin YU (Classroom). Submit on time
+  to avoid penalties.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-homework-2026-2027-3e-english-unit-2-tex-2026-11-13
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20261113
+CATEGORIES:Homework
+COLOR:#4285F4
+X-APPLE-CALENDAR-COLOR:#4285F4
+SUMMARY:📃 HOMEWORK: 2026-2027 3E English - Unit 2 - Text 2 (Oxford Textbo
+ ok) Vocabulary Worksheet
+DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
+ te Unit 2 - Text 2 (Oxford Textbook) Vocabulary Worksheet for 2026-2027 
+ 3E English. Submit on time to avoid penalties.  (from Darren's Study Pip
+ eline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-homework-2026-2027-3e-english-dear-3e-pl-2026-11-13
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20261113
+CATEGORIES:Homework
+COLOR:#4285F4
+X-APPLE-CALENDAR-COLOR:#4285F4
+SUMMARY:📃 HOMEWORK: 2026-2027 3E English - Dear 3E\,   Please be reminded
+  to bring your Grammar Book and Oxford Textbook to class on Monday\, as
+DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
+ te Dear 3E\,   Please be reminded to bring your Grammar Book and Oxford 
+ Textbook to class on Monday\, as for 2026-2027 3E English. Submit on tim
+ e to avoid penalties.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-homework-f3-moral-and-civic-education-no-2026-11-30
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20261130
+CATEGORIES:Homework
+COLOR:#4285F4
+X-APPLE-CALENDAR-COLOR:#4285F4
+SUMMARY:📃 HOMEWORK: (F3) Moral and Civic Education - (Nov 2627) Reflectio
+ ns
+DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
+ te (Nov 2627) Reflections for (F3) Moral and Civic Education. Submit on 
+ time to avoid penalties.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-homework-wing-hin-yu-classroom-new-assig-2026-11-12
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20261112
+CATEGORIES:Homework
+COLOR:#4285F4
+X-APPLE-CALENDAR-COLOR:#4285F4
+SUMMARY:📃 HOMEWORK: Wing Hin YU (Classroom) - New assignment: "Term Work"
+DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
+ te New assignment: "Term Work" for Wing Hin YU (Classroom). Submit on ti
+ me to avoid penalties.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-homework-chin-hin-kwok-classroom-new-ass-2026-11-12
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20261112
+CATEGORIES:Homework
+COLOR:#4285F4
+X-APPLE-CALENDAR-COLOR:#4285F4
+SUMMARY:📃 HOMEWORK: Chin Hin KWOK (Classroom) - New assignment: "Python N
+ otes - Chapter 5: Assignment"
+DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
+ te New assignment: "Python Notes - Chapter 5: Assignment" for Chin Hin K
+ WOK (Classroom). Submit on time to avoid penalties.  (from Darren's Stud
+ y Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-homework-candace-mou-classroom-new-annou-2026-11-11
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20261111
+CATEGORIES:Homework
+COLOR:#4285F4
+X-APPLE-CALENDAR-COLOR:#4285F4
+SUMMARY:📃 HOMEWORK: Candace MOU (Classroom) - New announcement: "Dear 3E\
+ ,   The Answer Keys to today’s…"
+DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
+ te New announcement: "Dear 3E\,   The Answer Keys to today’s…" for Canda
+ ce MOU (Classroom). Submit on time to avoid penalties.  (from Darren's S
+ tudy Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-homework-lai-yi-kwok-classroom-new-assig-2026-11-10
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20261110
+CATEGORIES:Homework
+COLOR:#4285F4
+X-APPLE-CALENDAR-COLOR:#4285F4
+SUMMARY:📃 HOMEWORK: Lai Yi KWOK (Classroom) - New assignment: "Ex 4 corr"
+DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
+ te New assignment: "Ex 4 corr" for Lai Yi KWOK (Classroom). Submit on ti
+ me to avoid penalties.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-homework-8-26-27-2026-11-09
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20261109
+CATEGORIES:Homework
+COLOR:#4285F4
+X-APPLE-CALENDAR-COLOR:#4285F4
+SUMMARY:📃 HOMEWORK: 中三 中文 第8組 26-27 - 劉紹銘《吃馬鈴薯的日子》閱後評估
+DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
+ te 劉紹銘《吃馬鈴薯的日子》閱後評估 for 中三 中文 第8組 26-27. Submit on time to avoid penalti
+ es.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-homework-2026-27-3e-chemistry-ex-4-corr-2027-10-06
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20271006
+CATEGORIES:Homework
+COLOR:#4285F4
+X-APPLE-CALENDAR-COLOR:#4285F4
+SUMMARY:📃 HOMEWORK: 2026-27 3E Chemistry - Ex 4 corr
+DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
+ te Ex 4 corr for 2026-27 3E Chemistry. Submit on time to avoid penalties
+ .  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-homework-2026-2027-3e-ih-ces-submission--2026-11-03
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20261103
+CATEGORIES:Homework
+COLOR:#4285F4
+X-APPLE-CALENDAR-COLOR:#4285F4
+SUMMARY:📃 HOMEWORK: 2026-2027 3E IH-CES - Submission of IH-CES portfolios
+ :  Please note that the IH-CES portfolios will be collected on 6 Nov
+DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
+ te Submission of IH-CES portfolios:  Please note that the IH-CES portfol
+ ios will be collected on 6 Nov for 2026-2027 3E IH-CES. Submit on time t
+ o avoid penalties.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-homework-2026-2027-3e-ih-ces-module-3-1--2026-10-22
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20261022
+CATEGORIES:Homework
+COLOR:#4285F4
+X-APPLE-CALENDAR-COLOR:#4285F4
+SUMMARY:📃 HOMEWORK: 2026-2027 3E IH-CES - Module 3.1 WS 2: Still missing:
+  26
+DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
+ te Module 3.1 WS 2: Still missing: 26 for 2026-2027 3E IH-CES. Submit on
+  time to avoid penalties.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-homework-3e-religious-studies-practice-t-2026-10-20
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20261020
+CATEGORIES:Homework
+COLOR:#4285F4
+X-APPLE-CALENDAR-COLOR:#4285F4
+SUMMARY:📃 HOMEWORK: 3E Religious Studies - Practice: Thinking perspective
+  (c)
+DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
+ te Practice: Thinking perspective (c) for 3E Religious Studies. Submit o
+ n time to avoid penalties.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-homework-2026-2027-form-3e-biology-chapt-2026-10-20
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20261020
+CATEGORIES:Homework
+COLOR:#4285F4
+X-APPLE-CALENDAR-COLOR:#4285F4
+SUMMARY:📃 HOMEWORK: 2026-2027 Form 3E Biology - Chapter 4: Enzymes and me
+ tabolism
+DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
+ te Chapter 4: Enzymes and metabolism for 2026-2027 Form 3E Biology. Subm
+ it on time to avoid penalties.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-homework-2026-27-stream-team-as-we-prepa-2026-10-20
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20261020
+CATEGORIES:Homework
+COLOR:#4285F4
+X-APPLE-CALENDAR-COLOR:#4285F4
+SUMMARY:📃 HOMEWORK: 2026-27 STREAM Team - As we prepare for our school's 
+ 175th Anniversary Open Day and the upcoming competitions\, we are open
+DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
+ te As we prepare for our school's 175th Anniversary Open Day and the upc
+ oming competitions\, we are open for 2026-27 STREAM Team. Submit on time
+  to avoid penalties.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-homework-2026-2027-3e-geography-let-s-pr-2026-10-19
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20261019
+CATEGORIES:Homework
+COLOR:#4285F4
+X-APPLE-CALENDAR-COLOR:#4285F4
+SUMMARY:📃 HOMEWORK: 2026-2027 3E Geography - Let’s practise p.91
+DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
+ te Let’s practise p.91 for 2026-2027 3E Geography. Submit on time to avo
+ id penalties.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-homework-8-26-27-2022-tsa-1-2026-10-19
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20261019
+CATEGORIES:Homework
+COLOR:#4285F4
+X-APPLE-CALENDAR-COLOR:#4285F4
+SUMMARY:📃 HOMEWORK: 中三 中文 第8組 26-27 - 2022 TSA 聆聽(分卷1)
+DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
+ te 2022 TSA 聆聽(分卷1) for 中三 中文 第8組 26-27. Submit on time to avoid penalti
+ es.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-homework-3e-va-26-27-campus-photo-2026-11-06
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20261106
+CATEGORIES:Homework
+COLOR:#4285F4
+X-APPLE-CALENDAR-COLOR:#4285F4
+SUMMARY:📃 HOMEWORK: 3E VA 26-27 - Campus Photo
+DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
+ te Campus Photo for 3E VA 26-27. Submit on time to avoid penalties.  (fr
+ om Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-homework-2026-2027-3e-ih-ces-submitted-w-2026-10-16
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20261016
+CATEGORIES:Homework
+COLOR:#4285F4
+X-APPLE-CALENDAR-COLOR:#4285F4
+SUMMARY:📃 HOMEWORK: 2026-2027 3E IH-CES - Submitted work Module 3.1 WS 2:
+  1\, 3\, 4\, 5\, 15\, 19\, 22\, 23\, 24\, 31\, 32\, 33\, 34\, 35
+DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
+ te Submitted work Module 3.1 WS 2: 1\, 3\, 4\, 5\, 15\, 19\, 22\, 23\, 2
+ 4\, 31\, 32\, 33\, 34\, 35 for 2026-2027 3E IH-CES. Submit on time to av
+ oid penalties.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-homework-2026-2027-3e-english-dear-3e-pl-2026-10-15
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20261015
+CATEGORIES:Homework
+COLOR:#4285F4
+X-APPLE-CALENDAR-COLOR:#4285F4
+SUMMARY:📃 HOMEWORK: 2026-2027 3E English - Dear 3E\,   Please be reminded
+  to bring your Writing Booklet to class tomorrow\, as we will complete a
+DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
+ te Dear 3E\,   Please be reminded to bring your Writing Booklet to class
+  tomorrow\, as we will complete a for 2026-2027 3E English. Submit on ti
+ me to avoid penalties.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-homework-8-26-27-q-2026-10-15
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20261015
+CATEGORIES:Homework
+COLOR:#4285F4
+X-APPLE-CALENDAR-COLOR:#4285F4
+SUMMARY:📃 HOMEWORK: 中三 中文 第8組 26-27 - 阿Q正傳 閱讀評估
+DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
+ te 阿Q正傳 閱讀評估 for 中三 中文 第8組 26-27. Submit on time to avoid penalties.  (f
+ rom Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-homework-3e-va-26-27-photo-composition-2026-10-12
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20261012
+CATEGORIES:Homework
+COLOR:#4285F4
+X-APPLE-CALENDAR-COLOR:#4285F4
+SUMMARY:📃 HOMEWORK: 3E VA 26-27 - Photo Composition
+DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
+ te Photo Composition for 3E VA 26-27. Submit on time to avoid penalties.
+   (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-homework-f-3-26-27-english-dear-students-2026-10-07
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20261007
+CATEGORIES:Homework
+COLOR:#4285F4
+X-APPLE-CALENDAR-COLOR:#4285F4
+SUMMARY:📃 HOMEWORK: F.3 26-27 English - Dear Students\,  Are you interest
+ ed in scriptwriting\, film production\, directing or acting? If so\, yo
+DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
+ te Dear Students\,  Are you interested in scriptwriting\, film productio
+ n\, directing or acting? If so\, yo for F.3 26-27 English. Submit on tim
+ e to avoid penalties.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-homework-2026-2027-form-3e-biology-chapt-2026-09-29
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20260929
+CATEGORIES:Homework
+COLOR:#4285F4
+X-APPLE-CALENDAR-COLOR:#4285F4
+SUMMARY:📃 HOMEWORK: 2026-2027 Form 3E Biology - Chapter 2: The cell as th
+ e basic unit of life
+DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
+ te Chapter 2: The cell as the basic unit of life for 2026-2027 Form 3E B
+ iology. Submit on time to avoid penalties.  (from Darren's Study Pipelin
+ e)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-homework-3e-ict-a-2026-27-python-notes-c-2026-09-28
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20260928
+CATEGORIES:Homework
+COLOR:#4285F4
+X-APPLE-CALENDAR-COLOR:#4285F4
+SUMMARY:📃 HOMEWORK: 🖥️ 3E ICT-A (2026-27) - Python Notes - Chapter 3: Ass
+ ignment
+DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
+ te Python Notes - Chapter 3: Assignment for 🖥️ 3E ICT-A (2026-27). Submi
+ t on time to avoid penalties.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-homework-2026-2027-3e-ih-ces-today-s-hw--2026-09-25
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20260925
+CATEGORIES:Homework
+COLOR:#4285F4
+X-APPLE-CALENDAR-COLOR:#4285F4
+SUMMARY:📃 HOMEWORK: 2026-2027 3E IH-CES - Today’s hw  18/9  CES module 3.
+ 1 worksheet hand in next Monday 21/9
+DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
+ te Today’s hw  18/9  CES module 3.1 worksheet hand in next Monday 21/9 f
+ or 2026-2027 3E IH-CES. Submit on time to avoid penalties.  (from Darren
+ 's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-homework-2026-2027-3e-geography-let-s-pr-2026-09-23
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20260923
+CATEGORIES:Homework
+COLOR:#4285F4
+X-APPLE-CALENDAR-COLOR:#4285F4
+SUMMARY:📃 HOMEWORK: 2026-2027 3E Geography - Let’s practise p.83
+DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
+ te Let’s practise p.83 for 2026-2027 3E Geography. Submit on time to avo
+ id penalties.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-homework-3e-2026-2027-90-2026-10-08
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20261008
+CATEGORIES:Homework
+COLOR:#4285F4
+X-APPLE-CALENDAR-COLOR:#4285F4
+SUMMARY:📃 HOMEWORK: 3E 中國歷史 (2026-2027) - 中國工農紅軍長征勝利90周年_問答比賽
+DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
+ te 中國工農紅軍長征勝利90周年_問答比賽 for 3E 中國歷史 (2026-2027). Submit on time to avoid 
+ penalties.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-homework-2026-2027-form-3e-biology-chapt-2026-09-21
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20260921
+CATEGORIES:Homework
+COLOR:#4285F4
+X-APPLE-CALENDAR-COLOR:#4285F4
+SUMMARY:📃 HOMEWORK: 2026-2027 Form 3E Biology - Chapter 1: Introducing bi
+ ology
+DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
+ te Chapter 1: Introducing biology for 2026-2027 Form 3E Biology. Submit 
+ on time to avoid penalties.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-homework-3e-va-26-27-acrylic-sheet-2026-09-17
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20260917
+CATEGORIES:Homework
+COLOR:#4285F4
+X-APPLE-CALENDAR-COLOR:#4285F4
+SUMMARY:📃 HOMEWORK: 3E VA 26-27 - Acrylic sheet
+DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
+ te Acrylic sheet for 3E VA 26-27. Submit on time to avoid penalties.  (f
+ rom Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-homework-2026-2027-3e-english-f-2-f-3-su-2026-09-04
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20260904
+CATEGORIES:Homework
+COLOR:#4285F4
+X-APPLE-CALENDAR-COLOR:#4285F4
+SUMMARY:📃 HOMEWORK: 2026-2027 3E English - F.2-F.3 Summer Holiday Assignm
+ ent PPT Submission
+DESCRIPTION:Don't leave this to the last minute — chip away early. Comple
+ te F.2-F.3 Summer Holiday Assignment PPT Submission for 2026-2027 3E Eng
+ lish. Submit on time to avoid penalties.  (from Darren's Study Pipeline)
 END:VEVENT
 END:VCALENDAR
