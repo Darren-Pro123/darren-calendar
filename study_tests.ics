@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:study-test-2026-11-02
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T173807
 DTSTART;VALUE=DATE:20261102
 CATEGORIES:Test
 COLOR:#EA4335
@@ -25,7 +25,7 @@ DESCRIPTION:Time to prep — here's what you've got. Bring your iPad tomorr
 END:VEVENT
 BEGIN:VEVENT
 UID:study-test-math-chapter-3-test-2026-11-05
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T173807
 DTSTART;VALUE=DATE:20261105
 CATEGORIES:Test
 COLOR:#EA4335
@@ -45,7 +45,7 @@ DESCRIPTION:Time to prep — here's what you've got. Review Chapter 3 facto
 END:VEVENT
 BEGIN:VEVENT
 UID:study-test-chinese-extracurricular-reading-ass-2026-11-02
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T173807
 DTSTART;VALUE=DATE:20261102
 CATEGORIES:Test
 COLOR:#EA4335
@@ -58,7 +58,7 @@ DESCRIPTION:Time to prep — here's what you've got. Prepare for the extrac
 END:VEVENT
 BEGIN:VEVENT
 UID:study-test-8-26-27-2026-11-02
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T173807
 DTSTART;VALUE=DATE:20261102
 CATEGORIES:Test
 COLOR:#EA4335
@@ -70,7 +70,7 @@ DESCRIPTION:Time to prep — here's what you've got. Prepare for the extrac
 END:VEVENT
 BEGIN:VEVENT
 UID:study-test-2026-10-29
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T173807
 DTSTART;VALUE=DATE:20261029
 CATEGORIES:Test
 COLOR:#EA4335
@@ -81,7 +81,7 @@ DESCRIPTION:Time to prep — here's what you've got. 今晚準備好草稿 — �
 END:VEVENT
 BEGIN:VEVENT
 UID:study-test-2026-10-30
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T173807
 DTSTART;VALUE=DATE:20261030
 CATEGORIES:Test
 COLOR:#EA4335
@@ -92,7 +92,7 @@ DESCRIPTION:Time to prep — here's what you've got. 星期五前閱讀劉紹銘
 END:VEVENT
 BEGIN:VEVENT
 UID:study-test-chinese-extracurricular-reading-qui-2026-10-30
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T173807
 DTSTART;VALUE=DATE:20261030
 CATEGORIES:Test
 COLOR:#EA4335
@@ -105,7 +105,7 @@ DESCRIPTION:Time to prep — here's what you've got. Review the story 《吃馬�
 END:VEVENT
 BEGIN:VEVENT
 UID:study-test-english-listening-paper-2026-10-27
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T173807
 DTSTART;VALUE=DATE:20261027
 CATEGORIES:Test
 COLOR:#EA4335
@@ -119,7 +119,7 @@ DESCRIPTION:Time to prep — here's what you've got. Bring your Data File t
 END:VEVENT
 BEGIN:VEVENT
 UID:study-test-first-term-uniform-test-2026-11-05
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T173807
 DTSTART;VALUE=DATE:20261105
 CATEGORIES:Test
 COLOR:#EA4335
@@ -132,7 +132,7 @@ DESCRIPTION:Time to prep — here's what you've got. Read the uploaded syll
 END:VEVENT
 BEGIN:VEVENT
 UID:study-test-2026-10-20
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T173807
 DTSTART;VALUE=DATE:20261020
 CATEGORIES:Test
 COLOR:#EA4335
@@ -156,7 +156,7 @@ DESCRIPTION:Time to prep — here's what you've got. Prepare for the Chines
 END:VEVENT
 BEGIN:VEVENT
 UID:study-test-8-26-27-2026-10-27
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T173807
 DTSTART;VALUE=DATE:20261027
 CATEGORIES:Test
 COLOR:#EA4335
@@ -170,7 +170,7 @@ DESCRIPTION:Time to prep — here's what you've got. Prepare for the quiz o
 END:VEVENT
 BEGIN:VEVENT
 UID:study-test-final-writing-bring-writing-booklet-2026-10-16
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T173807
 DTSTART;VALUE=DATE:20261016
 CATEGORIES:Test
 COLOR:#EA4335
@@ -182,7 +182,7 @@ DESCRIPTION:Time to prep — here's what you've got. Pack your Writing Book
 END:VEVENT
 BEGIN:VEVENT
 UID:study-test-chinese-reading-assessment-on-2026-10-19
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T173807
 DTSTART;VALUE=DATE:20261019
 CATEGORIES:Test
 COLOR:#EA4335
@@ -195,7 +195,7 @@ DESCRIPTION:Time to prep — here's what you've got. Complete reading '吃馬鈴
 END:VEVENT
 BEGIN:VEVENT
 UID:study-test-8-2026-10-19
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T173807
 DTSTART;VALUE=DATE:20261019
 CATEGORIES:Test
 COLOR:#EA4335
@@ -208,7 +208,7 @@ DESCRIPTION:Time to prep — here's what you've got. Complete reading 《吃馬�
 END:VEVENT
 BEGIN:VEVENT
 UID:study-test-singing-exam-hymn-selection-s5-beca-2026-10-26
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T173807
 DTSTART;VALUE=DATE:20261026
 CATEGORIES:Test
 COLOR:#EA4335
@@ -225,7 +225,7 @@ DESCRIPTION:Time to prep — here's what you've got. Prepare your chosen hy
 END:VEVENT
 BEGIN:VEVENT
 UID:study-test-3e-music-singing-exam-choose-1-hymn-2026-10-26
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T173807
 DTSTART;VALUE=DATE:20261026
 CATEGORIES:Test
 COLOR:#EA4335
@@ -237,7 +237,7 @@ DESCRIPTION:Time to prep — here's what you've got. Practice your chosen h
 END:VEVENT
 BEGIN:VEVENT
 UID:study-test-3e-math-chapter-2-test-2026-10-15
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T173807
 DTSTART;VALUE=DATE:20261015
 CATEGORIES:Test
 COLOR:#EA4335
@@ -260,7 +260,7 @@ DESCRIPTION:Time to prep — here's what you've got. Review Chapter 2 facto
 END:VEVENT
 BEGIN:VEVENT
 UID:study-test-ah-q-reading-assessment-2026-10-09
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T173807
 DTSTART;VALUE=DATE:20261009
 CATEGORIES:Test
 COLOR:#EA4335
@@ -273,7 +273,7 @@ DESCRIPTION:Time to prep — here's what you've got. Prepare for the closed
 END:VEVENT
 BEGIN:VEVENT
 UID:study-test-q-2026-10-08
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T173807
 DTSTART;VALUE=DATE:20261008
 CATEGORIES:Test
 COLOR:#EA4335
@@ -292,7 +292,7 @@ DESCRIPTION:Time to prep — here's what you've got. Complete the 阿Q正傳 rea
 END:VEVENT
 BEGIN:VEVENT
 UID:study-test-q-2026-10-09
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T173807
 DTSTART;VALUE=DATE:20261009
 CATEGORIES:Test
 COLOR:#EA4335
@@ -310,7 +310,7 @@ DESCRIPTION:Time to prep — here's what you've got. Prepare for the closed
 END:VEVENT
 BEGIN:VEVENT
 UID:study-test-ih-ces-revision-test-2026-10-30
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T173807
 DTSTART;VALUE=DATE:20261030
 CATEGORIES:Test
 COLOR:#EA4335
@@ -323,7 +323,7 @@ DESCRIPTION:Time to prep — here's what you've got. Study for the IH-CES r
 END:VEVENT
 BEGIN:VEVENT
 UID:study-test-ih-ces-revision-test-module-3-1-2026-10-30
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T173807
 DTSTART;VALUE=DATE:20261030
 CATEGORIES:Test
 COLOR:#EA4335
@@ -336,7 +336,7 @@ DESCRIPTION:Time to prep — here's what you've got. Study Module 3.1 learn
 END:VEVENT
 BEGIN:VEVENT
 UID:study-test-physics-chapter-1-test-2026-10-16
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T173807
 DTSTART;VALUE=DATE:20261016
 CATEGORIES:Test
 COLOR:#EA4335
@@ -350,7 +350,7 @@ DESCRIPTION:Time to prep — here's what you've got. Review Chapter 1 conce
 END:VEVENT
 BEGIN:VEVENT
 UID:study-test-m-programme-screening-test-2026-10-17
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T173807
 DTSTART:20261017T140000
 CATEGORIES:Test
 COLOR:#EA4335
@@ -366,7 +366,7 @@ DESCRIPTION:Time to prep — here's what you've got. ⏰ 14:00 Attend the M³
 END:VEVENT
 BEGIN:VEVENT
 UID:study-test-programming-team-selection-test-2026-10-12
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T173807
 DTSTART:20261012T154500
 CATEGORIES:Test
 COLOR:#EA4335
@@ -379,7 +379,7 @@ DESCRIPTION:Time to prep — here's what you've got. ⏰ 15:45 · 📍 CR1 and C
 END:VEVENT
 BEGIN:VEVENT
 UID:study-test-chinese-q-assessment-2026-10-05
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T173807
 DTSTART;VALUE=DATE:20261005
 CATEGORIES:Test
 COLOR:#EA4335
@@ -391,7 +391,7 @@ DESCRIPTION:Time to prep — here's what you've got. Read 'The True Story o
 END:VEVENT
 BEGIN:VEVENT
 UID:study-test-8-26-27-q-2026-09-28
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T173807
 DTSTART;VALUE=DATE:20260928
 CATEGORIES:Test
 COLOR:#EA4335
@@ -402,7 +402,7 @@ DESCRIPTION:Time to prep — here's what you've got. 下星期將進行《阿Q�
 END:VEVENT
 BEGIN:VEVENT
 UID:study-test-3e-p-4-p-39-2026-10-15
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T173807
 DTSTART;VALUE=DATE:20261015
 CATEGORIES:Test
 COLOR:#EA4335
@@ -415,7 +415,7 @@ DESCRIPTION:Time to prep — here's what you've got. Review pages 4 to 39 f
 END:VEVENT
 BEGIN:VEVENT
 UID:study-test-chapter-1-test-2026-09-17
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T173807
 DTSTART;VALUE=DATE:20260917
 CATEGORIES:Test
 COLOR:#EA4335
@@ -431,7 +431,7 @@ DESCRIPTION:Time to prep — here's what you've got. Prepare for the Chapte
 END:VEVENT
 BEGIN:VEVENT
 UID:study-test-2026-09-10
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T173807
 DTSTART;VALUE=DATE:20260910
 CATEGORIES:Test
 COLOR:#EA4335
@@ -443,7 +443,7 @@ DESCRIPTION:Time to prep — here's what you've got. Prepare for the map qu
 END:VEVENT
 BEGIN:VEVENT
 UID:study-test-english-final-writing-2026-10-16
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T173807
 DTSTART;VALUE=DATE:20261016
 CATEGORIES:Test
 COLOR:#EA4335
@@ -455,7 +455,7 @@ DESCRIPTION:Time to prep — here's what you've got. Bring your Writing Boo
 END:VEVENT
 BEGIN:VEVENT
 UID:study-test-chinese-in-class-composition-2026-10-29
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T173807
 DTSTART;VALUE=DATE:20261029
 CATEGORIES:Test
 COLOR:#EA4335
@@ -468,7 +468,7 @@ DESCRIPTION:Time to prep — here's what you've got. Prepare your compositi
 END:VEVENT
 BEGIN:VEVENT
 UID:study-test-2026-09-07
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T173807
 DTSTART;VALUE=DATE:20260907
 CATEGORIES:Test
 COLOR:#EA4335
@@ -490,7 +490,7 @@ DESCRIPTION:Time to prep — here's what you've got. Prepare for the readin
 END:VEVENT
 BEGIN:VEVENT
 UID:study-test-3e-music-singing-exam-2026-11-09
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T173807
 DTSTART;VALUE=DATE:20261109
 CATEGORIES:Test
 COLOR:#EA4335
@@ -502,7 +502,7 @@ DESCRIPTION:Time to prep — here's what you've got. Prepare for your Singi
 END:VEVENT
 BEGIN:VEVENT
 UID:study-test-3e-music-instrumental-exam-2027-03-02
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T173807
 DTSTART;VALUE=DATE:20270302
 CATEGORIES:Test
 COLOR:#EA4335
@@ -514,7 +514,7 @@ DESCRIPTION:Time to prep — here's what you've got. Rehearse your instrume
 END:VEVENT
 BEGIN:VEVENT
 UID:study-test-3e-music-written-exam-2026-09-07
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T173807
 DTSTART;VALUE=DATE:20260907
 CATEGORIES:Test
 COLOR:#EA4335
@@ -526,7 +526,7 @@ DESCRIPTION:Time to prep — here's what you've got. Review all theory topi
 END:VEVENT
 BEGIN:VEVENT
 UID:study-test-1-2-ipad-2026-11-01
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T173807
 DTSTART;VALUE=DATE:20261101
 CATEGORIES:Test
 COLOR:#EA4335
@@ -541,7 +541,7 @@ DESCRIPTION:Time to prep — here's what you've got. From sheet_csv: From:
 END:VEVENT
 BEGIN:VEVENT
 UID:study-test-dear-3e-this-week-marked-the-end-of-2026-11-05
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T173807
 DTSTART;VALUE=DATE:20261105
 CATEGORIES:Test
 COLOR:#EA4335
@@ -556,7 +556,7 @@ DESCRIPTION:Time to prep — here's what you've got. From sheet_csv: From:
 END:VEVENT
 BEGIN:VEVENT
 UID:study-test-1-2026-10-28
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T173807
 DTSTART;VALUE=DATE:20261028
 CATEGORIES:Test
 COLOR:#EA4335
@@ -569,7 +569,7 @@ DESCRIPTION:Time to prep — here's what you've got. From sheet_csv: From:
 END:VEVENT
 BEGIN:VEVENT
 UID:study-test-1-2-2026-10-26
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T173807
 DTSTART;VALUE=DATE:20261026
 CATEGORIES:Test
 COLOR:#EA4335
@@ -582,7 +582,7 @@ DESCRIPTION:Time to prep — here's what you've got. From sheet_csv: From:
 END:VEVENT
 BEGIN:VEVENT
 UID:study-test-ch1-2-test-corr-2026-10-21
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T173807
 DTSTART;VALUE=DATE:20261021
 CATEGORIES:Test
 COLOR:#EA4335
@@ -590,12 +590,14 @@ X-APPLE-CALENDAR-COLOR:#EA4335
 SUMMARY:📝 TEST: Ch1-2 Test corr
 DESCRIPTION:Time to prep — here's what you've got. From sheet_csv: From: 
  "Lai Yi KWOK (Classroom)" <no-reply@classroom.google.com> Subject: New a
- ssignment: "Ch1-2 Test corr"   Notification settings   <https://accoun  
- (from Darren's Study Pipeline)
+ ssignment: "Ch1-2 Test corr"   Notification settings   <https://accoun |
+  Prepare for Ch1-2 Test corr in 2026-27 3E Chemistry. Review notes and p
+ ractice problems — this counts toward your grade.  (from Darren's Study 
+ Pipeline)
 END:VEVENT
 BEGIN:VEVENT
 UID:study-test-2026-10-19
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T173807
 DTSTART;VALUE=DATE:20261019
 CATEGORIES:Test
 COLOR:#EA4335
@@ -610,7 +612,7 @@ DESCRIPTION:Time to prep — here's what you've got. From sheet_csv: From:
 END:VEVENT
 BEGIN:VEVENT
 UID:study-test-1-2026-10-16
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T173807
 DTSTART;VALUE=DATE:20261016
 CATEGORIES:Test
 COLOR:#EA4335
@@ -625,7 +627,7 @@ DESCRIPTION:Time to prep — here's what you've got. From sheet_csv: From:
 END:VEVENT
 BEGIN:VEVENT
 UID:study-test-e-2026-10-13
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T173807
 DTSTART;VALUE=DATE:20261013
 CATEGORIES:Test
 COLOR:#EA4335
@@ -638,7 +640,7 @@ DESCRIPTION:Time to prep — here's what you've got. From sheet_csv: From:
 END:VEVENT
 BEGIN:VEVENT
 UID:study-test-dear-3e-please-bring-your-writing-2026-10-13
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T173807
 DTSTART;VALUE=DATE:20261013
 CATEGORIES:Test
 COLOR:#EA4335
@@ -651,7 +653,7 @@ DESCRIPTION:Time to prep — here's what you've got. From sheet_csv: From:
 END:VEVENT
 BEGIN:VEVENT
 UID:study-test-1-ipad-2-3-p5-6-4-2026-10-13
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T173807
 DTSTART;VALUE=DATE:20261013
 CATEGORIES:Test
 COLOR:#EA4335
@@ -663,7 +665,7 @@ DESCRIPTION:Time to prep — here's what you've got. From sheet_csv: Announ
 END:VEVENT
 BEGIN:VEVENT
 UID:study-test-dear-3e-please-bring-your-writing-b-2026-10-14
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T173807
 DTSTART;VALUE=DATE:20261014
 CATEGORIES:Test
 COLOR:#EA4335
@@ -677,7 +679,7 @@ DESCRIPTION:Time to prep — here's what you've got. From sheet_csv: Announ
 END:VEVENT
 BEGIN:VEVENT
 UID:study-test-10-2026-10-14
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T173807
 DTSTART;VALUE=DATE:20261014
 CATEGORIES:Test
 COLOR:#EA4335
@@ -694,7 +696,7 @@ DESCRIPTION:Time to prep — here's what you've got. From sheet_csv: Announ
 END:VEVENT
 BEGIN:VEVENT
 UID:study-test-singing-exam-s5-because-he-lives-ve-2026-10-26
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T173807
 DTSTART;VALUE=DATE:20261026
 CATEGORIES:Test
 COLOR:#EA4335
@@ -708,7 +710,7 @@ DESCRIPTION:Time to prep — here's what you've got. From sheet_csv: Announ
 END:VEVENT
 BEGIN:VEVENT
 UID:study-test-1-ipad-2-3-2026-10-07
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T173807
 DTSTART;VALUE=DATE:20261007
 CATEGORIES:Test
 COLOR:#EA4335
@@ -721,7 +723,7 @@ DESCRIPTION:Time to prep — here's what you've got. From sheet_csv: From:
 END:VEVENT
 BEGIN:VEVENT
 UID:study-test-1-p1-2-2-2026-10-06
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T173807
 DTSTART;VALUE=DATE:20261006
 CATEGORIES:Test
 COLOR:#EA4335
@@ -734,7 +736,7 @@ DESCRIPTION:Time to prep — here's what you've got. From sheet_csv: From:
 END:VEVENT
 BEGIN:VEVENT
 UID:study-test-dear-boys-i-would-like-to-schedule--2026-10-06
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T173807
 DTSTART;VALUE=DATE:20261006
 CATEGORIES:Test
 COLOR:#EA4335
@@ -747,7 +749,7 @@ DESCRIPTION:Time to prep — here's what you've got. From sheet_csv: From:
 END:VEVENT
 BEGIN:VEVENT
 UID:study-test-1-p1-2-2-q-2026-10-07
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T173807
 DTSTART;VALUE=DATE:20261007
 CATEGORIES:Test
 COLOR:#EA4335
@@ -759,7 +761,7 @@ DESCRIPTION:Time to prep — here's what you've got. From sheet_csv: Announ
 END:VEVENT
 BEGIN:VEVENT
 UID:study-test-there-will-be-a-test-for-chapter-1--2026-10-16
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T173807
 DTSTART;VALUE=DATE:20261016
 CATEGORIES:Test
 COLOR:#EA4335
@@ -772,7 +774,7 @@ DESCRIPTION:Time to prep — here's what you've got. From sheet_csv: Announ
 END:VEVENT
 BEGIN:VEVENT
 UID:study-test-q-2026-09-28
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T173807
 DTSTART;VALUE=DATE:20260928
 CATEGORIES:Test
 COLOR:#EA4335
@@ -785,7 +787,7 @@ DESCRIPTION:Time to prep — here's what you've got. From sheet_csv: From:
 END:VEVENT
 BEGIN:VEVENT
 UID:study-test-q-q-https-z-2026-10-02
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T173807
 DTSTART;VALUE=DATE:20261002
 CATEGORIES:Test
 COLOR:#EA4335
@@ -797,7 +799,7 @@ DESCRIPTION:Time to prep — here's what you've got. Recovered from queue
 END:VEVENT
 BEGIN:VEVENT
 UID:study-test-dear-3e-this-week-we-continued-2026-10-15
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T173807
 DTSTART;VALUE=DATE:20261015
 CATEGORIES:Test
 COLOR:#EA4335
@@ -815,7 +817,7 @@ DESCRIPTION:Time to prep — here's what you've got. From sheet_csv: From:
 END:VEVENT
 BEGIN:VEVENT
 UID:study-test-invitation-to-join-the-computer-aid-2026-09-28
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T173807
 DTSTART;VALUE=DATE:20260928
 CATEGORIES:Test
 COLOR:#EA4335
@@ -828,7 +830,7 @@ DESCRIPTION:Time to prep — here's what you've got. From sheet_csv: From:
 END:VEVENT
 BEGIN:VEVENT
 UID:study-test-relief-features-2026-09-25
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T173807
 DTSTART;VALUE=DATE:20260925
 CATEGORIES:Test
 COLOR:#EA4335
@@ -836,12 +838,14 @@ X-APPLE-CALENDAR-COLOR:#EA4335
 SUMMARY:📝 TEST: Relief features
 DESCRIPTION:Time to prep — here's what you've got. From sheet_csv: From: 
  "Wing Hin YU (Classroom)" <no-reply@classroom.google.com> Subject: New a
- ssignment: "Relief features"   Notification settings   <https://accoun  
- (from Darren's Study Pipeline)
+ ssignment: "Relief features"   Notification settings   <https://accoun |
+  Prepare for Relief features in 2026-2027 3E Geography. Review notes and
+  practice problems — this counts toward your grade.  (from Darren's Stud
+ y Pipeline)
 END:VEVENT
 BEGIN:VEVENT
 UID:study-test-oncert-example-for-concert-report-h-2026-09-23
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T173807
 DTSTART;VALUE=DATE:20260923
 CATEGORIES:Test
 COLOR:#EA4335
@@ -854,7 +858,7 @@ DESCRIPTION:Time to prep — here's what you've got. From sheet_csv: From:
 END:VEVENT
 BEGIN:VEVENT
 UID:study-test-oncert-example-for-concert-report-h-2026-09-24
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T173807
 DTSTART;VALUE=DATE:20260924
 CATEGORIES:Test
 COLOR:#EA4335
@@ -868,7 +872,7 @@ DESCRIPTION:Time to prep — here's what you've got. From study_scan_queue
 END:VEVENT
 BEGIN:VEVENT
 UID:study-test-territory-wide-inter-school-nationa-2026-09-23
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T173807
 DTSTART;VALUE=DATE:20260923
 CATEGORIES:Test
 COLOR:#EA4335
@@ -882,7 +886,7 @@ DESCRIPTION:Time to prep — here's what you've got. From sheet_csv: Announ
 END:VEVENT
 BEGIN:VEVENT
 UID:study-test-data-file-for-test-paper-1-2026-09-21
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T173807
 DTSTART;VALUE=DATE:20260921
 CATEGORIES:Test
 COLOR:#EA4335
@@ -895,7 +899,7 @@ DESCRIPTION:Time to prep — here's what you've got. From sheet_csv: From:
 END:VEVENT
 BEGIN:VEVENT
 UID:study-test-dear-3e-this-week-we-wrapped-up-cha-2026-10-15
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T173807
 DTSTART;VALUE=DATE:20261015
 CATEGORIES:Test
 COLOR:#EA4335
@@ -909,7 +913,7 @@ DESCRIPTION:Time to prep — here's what you've got. From sheet_csv: Announ
 END:VEVENT
 BEGIN:VEVENT
 UID:study-test-hello-3e-for-monday-s-single-lesson-2026-09-18
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T173807
 DTSTART;VALUE=DATE:20260918
 CATEGORIES:Test
 COLOR:#EA4335
@@ -922,7 +926,7 @@ DESCRIPTION:Time to prep — here's what you've got. From sheet_csv: From:
 END:VEVENT
 BEGIN:VEVENT
 UID:study-test-hello-3e-for-monday-s-single-lesson-2026-09-21
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T173807
 DTSTART;VALUE=DATE:20260921
 CATEGORIES:Test
 COLOR:#EA4335
@@ -936,7 +940,7 @@ DESCRIPTION:Time to prep — here's what you've got. From sheet_csv: Announ
 END:VEVENT
 BEGIN:VEVENT
 UID:study-test-2026-10-15-p-4-p-39-p-29-2026-09-17
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T173807
 DTSTART;VALUE=DATE:20260917
 CATEGORIES:Test
 COLOR:#EA4335
@@ -949,7 +953,7 @@ DESCRIPTION:Time to prep — here's what you've got. From sheet_csv: Announ
 END:VEVENT
 BEGIN:VEVENT
 UID:study-test-1st-term-singing-exam-start-from-th-2027-03-20
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T173807
 DTSTART;VALUE=DATE:20270320
 CATEGORIES:Test
 COLOR:#EA4335
@@ -963,7 +967,7 @@ DESCRIPTION:Time to prep — here's what you've got. From sheet_csv: Announ
 END:VEVENT
 BEGIN:VEVENT
 UID:study-test-2026-9-10-2026-09-10
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T173807
 DTSTART;VALUE=DATE:20260910
 CATEGORIES:Test
 COLOR:#EA4335
@@ -974,7 +978,7 @@ DESCRIPTION:Time to prep — here's what you've got. From sheet_csv: Announ
 END:VEVENT
 BEGIN:VEVENT
 UID:study-test-2026-10-15-p-4-p-39-2026-10-15
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T173807
 DTSTART;VALUE=DATE:20261015
 CATEGORIES:Test
 COLOR:#EA4335
@@ -987,7 +991,7 @@ DESCRIPTION:Time to prep — here's what you've got. From Gmail:  Notificat
 END:VEVENT
 BEGIN:VEVENT
 UID:study-test-new-modules-and-screening-test-hku--2026-09-18
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T173807
 DTSTART;VALUE=DATE:20260918
 CATEGORIES:Test
 COLOR:#EA4335
@@ -999,7 +1003,7 @@ DESCRIPTION:Time to prep — here's what you've got. From queue recovery  (
 END:VEVENT
 BEGIN:VEVENT
 UID:study-test-answers-to-chapter-tests-2026-09-19
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T173807
 DTSTART;VALUE=DATE:20260919
 CATEGORIES:Test
 COLOR:#EA4335
@@ -1012,7 +1016,7 @@ DESCRIPTION:Time to prep — here's what you've got. From Gmail:  Notificat
 END:VEVENT
 BEGIN:VEVENT
 UID:study-test-programming-team-2026-2027-selectio-2026-10-09
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T173807
 DTSTART;VALUE=DATE:20261009
 CATEGORIES:Test
 COLOR:#EA4335
@@ -1020,12 +1024,15 @@ X-APPLE-CALENDAR-COLOR:#EA4335
 SUMMARY:📝 TEST: Programming Team 2026-2027 Selection Test
 DESCRIPTION:Time to prep — here's what you've got. From Gmail: Dear all\,
    The Programming Team is currently initiating its first recruitment cyc
- le to identify and train capable students for upcoming inter-schoo  (fro
- m Darren's Study Pipeline)
+ le to identify and train capable students for upcoming inter-schoo | Pre
+ pare for 職安健常識問答比賽2026  由職安局及勞工處合辦的「職安健常識問答比賽」致力以比賽形式，提升學生的職安健水平，將安全文化融入
+ 工作與日常生活中，營造社會重視職安健的風氣。  比賽重要日期： 網上簡介會 in 2026-27 STREAM Team. Review not
+ es and practice problems — this counts toward your grade.  (from Darren'
+ s Study Pipeline)
 END:VEVENT
 BEGIN:VEVENT
 UID:study-test-there-will-be-a-test-for-chapter-1--2026-10-02
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T173807
 DTSTART;VALUE=DATE:20261002
 CATEGORIES:Test
 COLOR:#EA4335
@@ -1038,7 +1045,7 @@ DESCRIPTION:Time to prep — here's what you've got. From Gmail:  Notificat
 END:VEVENT
 BEGIN:VEVENT
 UID:study-test-singing-exam-s5-because-he-2026-10-12
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T173807
 DTSTART;VALUE=DATE:20261012
 CATEGORIES:Test
 COLOR:#EA4335
@@ -1051,7 +1058,7 @@ DESCRIPTION:Time to prep — here's what you've got. From Gmail:  Notificat
 END:VEVENT
 BEGIN:VEVENT
 UID:study-test-q-2026-10-14
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T173807
 DTSTART;VALUE=DATE:20261014
 CATEGORIES:Test
 COLOR:#EA4335
@@ -1064,7 +1071,7 @@ DESCRIPTION:Time to prep — here's what you've got. From Gmail:  Notificat
 END:VEVENT
 BEGIN:VEVENT
 UID:study-test-2022-tsa-1-2026-10-15
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T173807
 DTSTART;VALUE=DATE:20261015
 CATEGORIES:Test
 COLOR:#EA4335
@@ -1077,7 +1084,7 @@ DESCRIPTION:Time to prep — here's what you've got. From Gmail:  Notificat
 END:VEVENT
 BEGIN:VEVENT
 UID:study-test-first-term-uniform-test-syllabus-2026-10-23
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T173807
 DTSTART;VALUE=DATE:20261023
 CATEGORIES:Test
 COLOR:#EA4335
@@ -1090,7 +1097,7 @@ DESCRIPTION:Time to prep — here's what you've got. From Gmail:  Notificat
 END:VEVENT
 BEGIN:VEVENT
 UID:study-test-test-solutions-2026-10-30
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T173807
 DTSTART;VALUE=DATE:20261030
 CATEGORIES:Test
 COLOR:#EA4335
@@ -1103,7 +1110,7 @@ DESCRIPTION:Time to prep — here's what you've got. From Gmail:  Notificat
 END:VEVENT
 BEGIN:VEVENT
 UID:study-test-ch1-2-test-corr-2026-11-03
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T173807
 DTSTART;VALUE=DATE:20261103
 CATEGORIES:Test
 COLOR:#EA4335
@@ -1116,7 +1123,7 @@ DESCRIPTION:Time to prep — here's what you've got. From Gmail:  Notificat
 END:VEVENT
 BEGIN:VEVENT
 UID:study-test-good-work-module-3-1-revision-test-2026-11-03
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T173807
 DTSTART;VALUE=DATE:20261103
 CATEGORIES:Test
 COLOR:#EA4335
@@ -1129,7 +1136,7 @@ DESCRIPTION:Time to prep — here's what you've got. From Gmail:  Notificat
 END:VEVENT
 BEGIN:VEVENT
 UID:study-test-e-2026-11-10
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T173807
 DTSTART;VALUE=DATE:20261110
 CATEGORIES:Test
 COLOR:#EA4335
@@ -1142,7 +1149,7 @@ DESCRIPTION:Time to prep — here's what you've got. From Gmail:  Notificat
 END:VEVENT
 BEGIN:VEVENT
 UID:study-test-uniform-test-date-4-dec-2026-fri-2026-12-04
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T173807
 DTSTART;VALUE=DATE:20261204
 CATEGORIES:Test
 COLOR:#EA4335
@@ -1155,7 +1162,7 @@ DESCRIPTION:Time to prep — here's what you've got. From Gmail:  Notificat
 END:VEVENT
 BEGIN:VEVENT
 UID:study-test-ch2-chemistry-test-rescheduled-to-2-2026-11-24
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T173807
 DTSTART;VALUE=DATE:20261124
 CATEGORIES:Test
 COLOR:#EA4335
@@ -1168,7 +1175,7 @@ DESCRIPTION:Time to prep — here's what you've got. Ch2 test rescheduled f
 END:VEVENT
 BEGIN:VEVENT
 UID:study-test-mathematics-team-2026-2027-selectio-2026-09-05
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T173807
 DTSTART;VALUE=DATE:20260905
 CATEGORIES:Test
 COLOR:#EA4335
@@ -1181,7 +1188,7 @@ DESCRIPTION:Time to prep — here's what you've got. From Gmail rescan: Hel
 END:VEVENT
 BEGIN:VEVENT
 UID:study-test-1st-term-singing-exam-start-from-th-2026-09-07
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T173807
 DTSTART;VALUE=DATE:20260907
 CATEGORIES:Test
 COLOR:#EA4335
@@ -1194,7 +1201,7 @@ DESCRIPTION:Time to prep — here's what you've got. From Gmail rescan:  No
 END:VEVENT
 BEGIN:VEVENT
 UID:study-test-chapter-4-test-quadrilaterals-resch-2026-11-27
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T173807
 DTSTART;VALUE=DATE:20261127
 CATEGORIES:Test
 COLOR:#EA4335
@@ -1207,7 +1214,7 @@ DESCRIPTION:Time to prep — here's what you've got. Chapter 4 Test resched
 END:VEVENT
 BEGIN:VEVENT
 UID:study-test-master-the-english-language-hkdse-w-2026-10-09
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T173807
 DTSTART;VALUE=DATE:20261009
 CATEGORIES:Test
 COLOR:#EA4335
@@ -1221,7 +1228,7 @@ DESCRIPTION:Time to prep — here's what you've got. From Gmail full rescan
 END:VEVENT
 BEGIN:VEVENT
 UID:study-test-11-12-2026-12-08
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T173807
 DTSTART;VALUE=DATE:20261208
 CATEGORIES:Test
 COLOR:#EA4335
@@ -1236,7 +1243,7 @@ DESCRIPTION:Time to prep — here's what you've got. Prepare for tomorrow's
 END:VEVENT
 BEGIN:VEVENT
 UID:study-test-f3-religious-studies-make-up-test-2026-12-15
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T173807
 DTSTART:20261215T130000
 CATEGORIES:Test
 COLOR:#EA4335
@@ -1253,7 +1260,7 @@ DESCRIPTION:Time to prep — here's what you've got. ⏰ 13:00 · 📍 7/F Geogr
 END:VEVENT
 BEGIN:VEVENT
 UID:study-test-english-final-assessment-2026-12-11
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T173807
 DTSTART;VALUE=DATE:20261211
 CATEGORIES:Test
 COLOR:#EA4335
@@ -1265,7 +1272,7 @@ DESCRIPTION:Time to prep — here's what you've got. Bring your Writing Boo
 END:VEVENT
 BEGIN:VEVENT
 UID:study-test-english-final-assessment-writing-bo-2026-12-11
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T173807
 DTSTART;VALUE=DATE:20261211
 CATEGORIES:Test
 COLOR:#EA4335
@@ -1274,5 +1281,910 @@ SUMMARY:📝 TEST: English Final Assessment - Writing Booklets
 DESCRIPTION:Time to prep — here's what you've got. Bring your Writing Boo
  klets to class tomorrow for the final English assessment — this counts t
  oward your term grade.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-test-2026-2027-3e-ih-ces-dear-boys-welco-2026-09-05
+DTSTAMP:20261214T173807
+DTSTART;VALUE=DATE:20260905
+CATEGORIES:Test
+COLOR:#EA4335
+X-APPLE-CALENDAR-COLOR:#EA4335
+SUMMARY:📝 TEST: 2026-2027 3E IH-CES - Dear boys\,  Welcome! This Google C
+ lassroom serves the purpose of delivering class information. Pleas
+DESCRIPTION:Time to prep — here's what you've got. Prepare for Dear boys\
+ ,  Welcome! This Google Classroom serves the purpose of delivering class
+  information. Pleas in 2026-2027 3E IH-CES. Review notes and practice pr
+ oblems — this counts toward your grade.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-test-3e-physics-2026-2027-dear-all-a-num-2026-12-14
+DTSTAMP:20261214T173807
+DTSTART;VALUE=DATE:20261214
+CATEGORIES:Test
+COLOR:#EA4335
+X-APPLE-CALENDAR-COLOR:#EA4335
+SUMMARY:📝 TEST: 3E Physics 2026-2027 - Dear all\, A number of you have fa
+ iled the c2 test. Please check your email and reply by Tuesday if y
+DESCRIPTION:Time to prep — here's what you've got. Prepare for Dear all\,
+  A number of you have failed the c2 test. Please check your email and re
+ ply by Tuesday if y in 3E Physics 2026-2027. Review notes and practice p
+ roblems — this counts toward your grade.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-test-lai-yi-kwok-classroom-new-assignmen-2026-12-11
+DTSTAMP:20261214T173807
+DTSTART;VALUE=DATE:20261211
+CATEGORIES:Test
+COLOR:#EA4335
+X-APPLE-CALENDAR-COLOR:#EA4335
+SUMMARY:📝 TEST: Lai Yi KWOK (Classroom) - New assignment: "Ch2 test corr+
+ sign"
+DESCRIPTION:Time to prep — here's what you've got. Prepare for New assign
+ ment: "Ch2 test corr+sign" in Lai Yi KWOK (Classroom). Review notes and 
+ practice problems — this counts toward your grade.  (from Darren's Study
+  Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-test-kwai-yuet-wong-classroom-new-announ-2026-12-11
+DTSTAMP:20261214T173807
+DTSTART;VALUE=DATE:20261211
+CATEGORIES:Test
+COLOR:#EA4335
+X-APPLE-CALENDAR-COLOR:#EA4335
+SUMMARY:📝 TEST: Kwai Yuet WONG (Classroom) - New announcement: "Dear stud
+ ents\,  Please find the details…"
+DESCRIPTION:Time to prep — here's what you've got. Prepare for New announ
+ cement: "Dear students\,  Please find the details…" in Kwai Yuet WONG (C
+ lassroom). Review notes and practice problems — this counts toward your 
+ grade.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-test-2026-27-3e-chemistry-ch2-test-corr--2026-12-09
+DTSTAMP:20261214T173807
+DTSTART;VALUE=DATE:20261209
+CATEGORIES:Test
+COLOR:#EA4335
+X-APPLE-CALENDAR-COLOR:#EA4335
+SUMMARY:📝 TEST: 2026-27 3E Chemistry - Ch2 test corr+sign
+DESCRIPTION:Time to prep — here's what you've got. Prepare for Ch2 test c
+ orr+sign in 2026-27 3E Chemistry. Review notes and practice problems — t
+ his counts toward your grade.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-test-jeffrey-ka-lap-ng-classroom-new-ann-2026-12-09
+DTSTAMP:20261214T173807
+DTSTART;VALUE=DATE:20261209
+CATEGORIES:Test
+COLOR:#EA4335
+X-APPLE-CALENDAR-COLOR:#EA4335
+SUMMARY:📝 TEST: Jeffrey Ka Lap NG (Classroom) - New announcement: "Dear 3
+ E\,   This week\, we continued…"
+DESCRIPTION:Time to prep — here's what you've got. Prepare for New announ
+ cement: "Dear 3E\,   This week\, we continued…" in Jeffrey Ka Lap NG (Cl
+ assroom). Review notes and practice problems — this counts toward your g
+ rade.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-test-re-2026-2027-mathematics-revision-c-2026-12-09
+DTSTAMP:20261214T173807
+DTSTART;VALUE=DATE:20261209
+CATEGORIES:Test
+COLOR:#EA4335
+X-APPLE-CALENDAR-COLOR:#EA4335
+SUMMARY:📝 TEST: Re: 2026-2027 Mathematics Revision Class
+DESCRIPTION:Time to prep — here's what you've got. Prepare for Re: 2026-2
+ 027 Mathematics Revision Class in . Review notes and practice problems —
+  this counts toward your grade.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-test-26-27-3e-math-dear-3e-this-week-we--2026-12-09
+DTSTAMP:20261214T173807
+DTSTART;VALUE=DATE:20261209
+CATEGORIES:Test
+COLOR:#EA4335
+X-APPLE-CALENDAR-COLOR:#EA4335
+SUMMARY:📝 TEST: 26-27 3E Math - Dear 3E\,   This week\, we continued Chap
+ ter 5: Coordinate Geometry and Equations of Straight Lines\, f
+DESCRIPTION:Time to prep — here's what you've got. Prepare for Dear 3E\, 
+   This week\, we continued Chapter 5: Coordinate Geometry and Equations 
+ of Straight Lines\, f in 26-27 3E Math. Review notes and practice proble
+ ms — this counts toward your grade.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-test-kwai-yuet-wong-classroom-new-announ-2026-12-08
+DTSTAMP:20261214T173807
+DTSTART;VALUE=DATE:20261208
+CATEGORIES:Test
+COLOR:#EA4335
+X-APPLE-CALENDAR-COLOR:#EA4335
+SUMMARY:📝 TEST: Kwai Yuet WONG (Classroom) - New announcement: "Dear stud
+ ents who were absent from the…"
+DESCRIPTION:Time to prep — here's what you've got. Prepare for New announ
+ cement: "Dear students who were absent from the…" in Kwai Yuet WONG (Cla
+ ssroom). Review notes and practice problems — this counts toward your gr
+ ade.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-test-social-enterprise-summit-ses-change-2026-12-08
+DTSTAMP:20261214T173807
+DTSTART;VALUE=DATE:20261208
+CATEGORIES:Test
+COLOR:#EA4335
+X-APPLE-CALENDAR-COLOR:#EA4335
+SUMMARY:📝 TEST: Social Enterprise Summit (SES) — Change for Impact 2026: 
+ "AI for All Good" Invitation
+DESCRIPTION:Time to prep — here's what you've got. Prepare for Social Ent
+ erprise Summit (SES) — Change for Impact 2026: "AI for All Good" Invitat
+ ion in . Review notes and practice problems — this counts toward your gr
+ ade.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-test-hiu-yee-joyce-chan-classroom-new-ma-2026-12-08
+DTSTAMP:20261214T173807
+DTSTART;VALUE=DATE:20261208
+CATEGORIES:Test
+COLOR:#EA4335
+X-APPLE-CALENDAR-COLOR:#EA4335
+SUMMARY:📝 TEST: Hiu Yee\, Joyce CHAN (Classroom) - New material: "Form 3 
+ IH Mid-year Exam Reminder"
+DESCRIPTION:Time to prep — here's what you've got. Prepare for New materi
+ al: "Form 3 IH Mid-year Exam Reminder" in Hiu Yee\, Joyce CHAN (Classroo
+ m). Review notes and practice problems — this counts toward your grade. 
+  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-test-3e-religious-studies-dear-students--2026-12-08
+DTSTAMP:20261214T173807
+DTSTART;VALUE=DATE:20261208
+CATEGORIES:Test
+COLOR:#EA4335
+X-APPLE-CALENDAR-COLOR:#EA4335
+SUMMARY:📝 TEST: 3E Religious Studies - Dear students who were absent from
+  the RS test last week\,  The RS department will arrange a make-up
+DESCRIPTION:Time to prep — here's what you've got. Prepare for Dear stude
+ nts who were absent from the RS test last week\,  The RS department will
+  arrange a make-up in 3E Religious Studies. Review notes and practice pr
+ oblems — this counts toward your grade.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-test-chin-hin-kwok-classroom-new-announc-2026-12-07
+DTSTAMP:20261214T173807
+DTSTART;VALUE=DATE:20261207
+CATEGORIES:Test
+COLOR:#EA4335
+X-APPLE-CALENDAR-COLOR:#EA4335
+SUMMARY:📝 TEST: Chin Hin KWOK (Classroom) - New announcement: "There will
+  be a short quiz on Python…"
+DESCRIPTION:Time to prep — here's what you've got. Prepare for New announ
+ cement: "There will be a short quiz on Python…" in Chin Hin KWOK (Classr
+ oom). Review notes and practice problems — this counts toward your grade
+ .  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-test-3e-ict-a-2026-27-there-will-be-a-sh-2026-12-07
+DTSTAMP:20261214T173807
+DTSTART;VALUE=DATE:20261207
+CATEGORIES:Test
+COLOR:#EA4335
+X-APPLE-CALENDAR-COLOR:#EA4335
+SUMMARY:📝 TEST: 🖥️ 3E ICT-A (2026-27) - There will be a short quiz on Pyt
+ hon during the final lesson in the first term\, i.e. on 17th Dec (Th
+DESCRIPTION:Time to prep — here's what you've got. Prepare for There will
+  be a short quiz on Python during the final lesson in the first term\, i
+ .e. on 17th Dec (Th in 🖥️ 3E ICT-A (2026-27). Review notes and practice 
+ problems — this counts toward your grade.  (from Darren's Study Pipeline
+ )
+END:VEVENT
+BEGIN:VEVENT
+UID:study-test-chin-hin-kwok-classroom-new-announc-2026-12-05
+DTSTAMP:20261214T173807
+DTSTART;VALUE=DATE:20261205
+CATEGORIES:Test
+COLOR:#EA4335
+X-APPLE-CALENDAR-COLOR:#EA4335
+SUMMARY:📝 TEST: Chin Hin KWOK (Classroom) - New announcement: "Ready to l
+ evel up your coding skills…"
+DESCRIPTION:Time to prep — here's what you've got. Prepare for New announ
+ cement: "Ready to level up your coding skills…" in Chin Hin KWOK (Classr
+ oom). Review notes and practice problems — this counts toward your grade
+ .  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-test-2026-2027-mathematics-revision-clas-2026-12-05
+DTSTAMP:20261214T173807
+DTSTART;VALUE=DATE:20261205
+CATEGORIES:Test
+COLOR:#EA4335
+X-APPLE-CALENDAR-COLOR:#EA4335
+SUMMARY:📝 TEST: 2026-2027 Mathematics Revision Class
+DESCRIPTION:Time to prep — here's what you've got. Prepare for 2026-2027 
+ Mathematics Revision Class in . Review notes and practice problems — thi
+ s counts toward your grade.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-test-3e-ict-a-2026-27-ready-to-level-up--2026-12-01
+DTSTAMP:20261214T173807
+DTSTART;VALUE=DATE:20261201
+CATEGORIES:Test
+COLOR:#EA4335
+X-APPLE-CALENDAR-COLOR:#EA4335
+SUMMARY:📝 TEST: 🖥️ 3E ICT-A (2026-27) - Ready to level up your coding ski
+ lls and represent our school on an international stage? ICE Challen
+DESCRIPTION:Time to prep — here's what you've got. Prepare for Ready to l
+ evel up your coding skills and represent our school on an international 
+ stage? ICE Challen in 🖥️ 3E ICT-A (2026-27). Review notes and practice p
+ roblems — this counts toward your grade.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-test-hiu-yee-joyce-chan-classroom-new-an-2026-12-03
+DTSTAMP:20261214T173807
+DTSTART;VALUE=DATE:20261203
+CATEGORIES:Test
+COLOR:#EA4335
+X-APPLE-CALENDAR-COLOR:#EA4335
+SUMMARY:📝 TEST: Hiu Yee\, Joyce CHAN (Classroom) - New announcement: "Dea
+ r all\,    To reinforce your…"
+DESCRIPTION:Time to prep — here's what you've got. Prepare for New announ
+ cement: "Dear all\,    To reinforce your…" in Hiu Yee\, Joyce CHAN (Clas
+ sroom). Review notes and practice problems — this counts toward your gra
+ de.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-test-candace-mou-classroom-new-assignmen-2026-12-02
+DTSTAMP:20261214T173807
+DTSTART;VALUE=DATE:20261202
+CATEGORIES:Test
+COLOR:#EA4335
+X-APPLE-CALENDAR-COLOR:#EA4335
+SUMMARY:📝 TEST: Candace MOU (Classroom) - New assignment: "Listening (Uni
+ t 2) Assessment Worksheet…"
+DESCRIPTION:Time to prep — here's what you've got. Prepare for New assign
+ ment: "Listening (Unit 2) Assessment Worksheet…" in Candace MOU (Classro
+ om). Review notes and practice problems — this counts toward your grade.
+   (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-test-2026-2027-form-3-integrated-humanit-2026-12-02
+DTSTAMP:20261214T173807
+DTSTART;VALUE=DATE:20261202
+CATEGORIES:Test
+COLOR:#EA4335
+X-APPLE-CALENDAR-COLOR:#EA4335
+SUMMARY:📝 TEST: 2026-2027 Form 3 Integrated Humanities - Dear all\,    To
+  reinforce your understanding of the Constitution and the Basic Law\, th
+ e Home and You
+DESCRIPTION:Time to prep — here's what you've got. Prepare for Dear all\,
+     To reinforce your understanding of the Constitution and the Basic La
+ w\, the Home and You in 2026-2027 Form 3 Integrated Humanities. Review n
+ otes and practice problems — this counts toward your grade.  (from Darre
+ n's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-test-jeffrey-ka-lap-ng-classroom-new-ann-2026-12-01
+DTSTAMP:20261214T173807
+DTSTART;VALUE=DATE:20261201
+CATEGORIES:Test
+COLOR:#EA4335
+X-APPLE-CALENDAR-COLOR:#EA4335
+SUMMARY:📝 TEST: Jeffrey Ka Lap NG (Classroom) - New announcement: "Dear 3
+ E\, This week\, we kicked off…"
+DESCRIPTION:Time to prep — here's what you've got. Prepare for New announ
+ cement: "Dear 3E\, This week\, we kicked off…" in Jeffrey Ka Lap NG (Cla
+ ssroom). Review notes and practice problems — this counts toward your gr
+ ade.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-test-2026-2027-3e-english-listening-unit-2026-12-01
+DTSTAMP:20261214T173807
+DTSTART;VALUE=DATE:20261201
+CATEGORIES:Test
+COLOR:#EA4335
+X-APPLE-CALENDAR-COLOR:#EA4335
+SUMMARY:📝 TEST: 2026-2027 3E English - Listening (Unit 2) Assessment Work
+ sheet Part B
+DESCRIPTION:Time to prep — here's what you've got. Prepare for Listening 
+ (Unit 2) Assessment Worksheet Part B in 2026-2027 3E English. Review not
+ es and practice problems — this counts toward your grade.  (from Darren'
+ s Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-test-26-27-3e-math-dear-3e-this-week-we--2026-11-30
+DTSTAMP:20261214T173807
+DTSTART;VALUE=DATE:20261130
+CATEGORIES:Test
+COLOR:#EA4335
+X-APPLE-CALENDAR-COLOR:#EA4335
+SUMMARY:📝 TEST: 26-27 3E Math - Dear 3E\, This week\, we kicked off Chapt
+ er 5: Coordinate Geometry and Equation of Straight Line—a maj
+DESCRIPTION:Time to prep — here's what you've got. Prepare for Dear 3E\, 
+ This week\, we kicked off Chapter 5: Coordinate Geometry and Equation of
+  Straight Line—a maj in 26-27 3E Math. Review notes and practice problem
+ s — this counts toward your grade.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-test-arshu-thapa-magar-classroom-new-ann-2026-11-27
+DTSTAMP:20261214T173807
+DTSTART;VALUE=DATE:20261127
+CATEGORIES:Test
+COLOR:#EA4335
+X-APPLE-CALENDAR-COLOR:#EA4335
+SUMMARY:📝 TEST: Arshu THAPA MAGAR (Classroom) - New announcement: "Dear S
+ tudents\,  Please note that in the…"
+DESCRIPTION:Time to prep — here's what you've got. Prepare for New announ
+ cement: "Dear Students\,  Please note that in the…" in Arshu THAPA MAGAR
+  (Classroom). Review notes and practice problems — this counts toward yo
+ ur grade.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-test-f-3-26-27-english-dear-students-ple-2026-11-27
+DTSTAMP:20261214T173807
+DTSTART;VALUE=DATE:20261127
+CATEGORIES:Test
+COLOR:#EA4335
+X-APPLE-CALENDAR-COLOR:#EA4335
+SUMMARY:📝 TEST: F.3 26-27 English - Dear Students\,  Please note that in 
+ the MYE Syllabus in the eNotice\, Phrasal Verbs U137 - 139\, 145 i
+DESCRIPTION:Time to prep — here's what you've got. Prepare for Dear Stude
+ nts\,  Please note that in the MYE Syllabus in the eNotice\, Phrasal Ver
+ bs U137 - 139\, 145 i in F.3 26-27 English. Review notes and practice pr
+ oblems — this counts toward your grade.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-test-librarian-quiz-2026-11-22
+DTSTAMP:20261214T173807
+DTSTART;VALUE=DATE:20261122
+CATEGORIES:Test
+COLOR:#EA4335
+X-APPLE-CALENDAR-COLOR:#EA4335
+SUMMARY:📝 TEST: Librarian quiz
+DESCRIPTION:Time to prep — here's what you've got. Prepare for Librarian 
+ quiz in . Review notes and practice problems — this counts toward your g
+ rade. | Prepare for Re: Librarian quiz in . Review notes and practice pr
+ oblems — this counts toward your grade.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-test-candace-mou-classroom-new-announcem-2026-11-17
+DTSTAMP:20261214T173807
+DTSTART;VALUE=DATE:20261117
+CATEGORIES:Test
+COLOR:#EA4335
+X-APPLE-CALENDAR-COLOR:#EA4335
+SUMMARY:📝 TEST: Candace MOU (Classroom) - New announcement: "Dear 3E\,  H
+ ope you are enjoying the…"
+DESCRIPTION:Time to prep — here's what you've got. Prepare for New announ
+ cement: "Dear 3E\,  Hope you are enjoying the…" in Candace MOU (Classroo
+ m). Review notes and practice problems — this counts toward your grade. 
+  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-test-jeffrey-ka-lap-ng-classroom-new-ann-2026-11-17
+DTSTAMP:20261214T173807
+DTSTART;VALUE=DATE:20261117
+CATEGORIES:Test
+COLOR:#EA4335
+X-APPLE-CALENDAR-COLOR:#EA4335
+SUMMARY:📝 TEST: Jeffrey Ka Lap NG (Classroom) - New announcement: "Dear 3
+ E\,   This week\, we are wrapping…"
+DESCRIPTION:Time to prep — here's what you've got. Prepare for New announ
+ cement: "Dear 3E\,   This week\, we are wrapping…" in Jeffrey Ka Lap NG 
+ (Classroom). Review notes and practice problems — this counts toward you
+ r grade.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-test-2026-2027-3e-english-dear-3e-hope-y-2026-11-17
+DTSTAMP:20261214T173807
+DTSTART;VALUE=DATE:20261117
+CATEGORIES:Test
+COLOR:#EA4335
+X-APPLE-CALENDAR-COLOR:#EA4335
+SUMMARY:📝 TEST: 2026-2027 3E English - Dear 3E\,  Hope you are enjoying t
+ he weekend!   Please remember to bring your Uniform Test correction
+DESCRIPTION:Time to prep — here's what you've got. Prepare for Dear 3E\, 
+  Hope you are enjoying the weekend!   Please remember to bring your Unif
+ orm Test correction in 2026-2027 3E English. Review notes and practice p
+ roblems — this counts toward your grade.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-test-26-27-3e-math-dear-3e-this-week-we--2026-11-16
+DTSTAMP:20261214T173807
+DTSTART;VALUE=DATE:20261116
+CATEGORIES:Test
+COLOR:#EA4335
+X-APPLE-CALENDAR-COLOR:#EA4335
+SUMMARY:📝 TEST: 26-27 3E Math - Dear 3E\,   This week\, we are wrapping u
+ p Chapter 4: Quadrilaterals by mastering the Intercept Theore
+DESCRIPTION:Time to prep — here's what you've got. Prepare for Dear 3E\, 
+   This week\, we are wrapping up Chapter 4: Quadrilaterals by mastering 
+ the Intercept Theore in 26-27 3E Math. Review notes and practice problem
+ s — this counts toward your grade.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-test-re-math-paper-c-question-2026-11-15
+DTSTAMP:20261214T173807
+DTSTART;VALUE=DATE:20261115
+CATEGORIES:Test
+COLOR:#EA4335
+X-APPLE-CALENDAR-COLOR:#EA4335
+SUMMARY:📝 TEST: Re: Math Paper C question
+DESCRIPTION:Time to prep — here's what you've got. Prepare for Re: Math P
+ aper C question in . Review notes and practice problems — this counts to
+ ward your grade.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-test-kwai-yuet-wong-classroom-new-announ-2026-11-15
+DTSTAMP:20261214T173807
+DTSTART;VALUE=DATE:20261115
+CATEGORIES:Test
+COLOR:#EA4335
+X-APPLE-CALENDAR-COLOR:#EA4335
+SUMMARY:📝 TEST: Kwai Yuet WONG (Classroom) - New announcement: "Uniform T
+ est  Date: 4 Dec 2026 (Fri)…"
+DESCRIPTION:Time to prep — here's what you've got. Prepare for New announ
+ cement: "Uniform Test  Date: 4 Dec 2026 (Fri)…" in Kwai Yuet WONG (Class
+ room). Review notes and practice problems — this counts toward your grad
+ e.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-test-lai-yi-kwok-classroom-new-announcem-2026-11-15
+DTSTAMP:20261214T173807
+DTSTART;VALUE=DATE:20261115
+CATEGORIES:Test
+COLOR:#EA4335
+X-APPLE-CALENDAR-COLOR:#EA4335
+SUMMARY:📝 TEST: Lai Yi KWOK (Classroom) - New announcement: "KidWind Comp
+ etition  Target: F.3 to F.5…"
+DESCRIPTION:Time to prep — here's what you've got. Prepare for New announ
+ cement: "KidWind Competition  Target: F.3 to F.5…" in Lai Yi KWOK (Class
+ room). Review notes and practice problems — this counts toward your grad
+ e.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-test-3e-religious-studies-uniform-test-d-2026-11-15
+DTSTAMP:20261214T173807
+DTSTART;VALUE=DATE:20261115
+CATEGORIES:Test
+COLOR:#EA4335
+X-APPLE-CALENDAR-COLOR:#EA4335
+SUMMARY:📝 TEST: 3E Religious Studies - Uniform Test  Date: 4 Dec 2026 (Fr
+ i) Syllabus: Matching\,  Thinking Perspectives (Reasons\, Values & L
+DESCRIPTION:Time to prep — here's what you've got. Prepare for Uniform Te
+ st  Date: 4 Dec 2026 (Fri) Syllabus: Matching\,  Thinking Perspectives (
+ Reasons\, Values & L in 3E Religious Studies. Review notes and practice 
+ problems — this counts toward your grade.  (from Darren's Study Pipeline
+ )
+END:VEVENT
+BEGIN:VEVENT
+UID:study-test-2026-27-stream-team-kidwind-competi-2026-11-15
+DTSTAMP:20261214T173807
+DTSTART;VALUE=DATE:20261115
+CATEGORIES:Test
+COLOR:#EA4335
+X-APPLE-CALENDAR-COLOR:#EA4335
+SUMMARY:📝 TEST: 2026-27 STREAM Team - KidWind Competition  Target: F.3 to
+  F.5 Teacher-in-charge: Fr. Shazz  Fr. Shazz would like to form a
+DESCRIPTION:Time to prep — here's what you've got. Prepare for KidWind Co
+ mpetition  Target: F.3 to F.5 Teacher-in-charge: Fr. Shazz  Fr. Shazz wo
+ uld like to form a in 2026-27 STREAM Team. Review notes and practice pro
+ blems — this counts toward your grade.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-test-candace-mou-classroom-new-announcem-2026-11-13
+DTSTAMP:20261214T173807
+DTSTART;VALUE=DATE:20261113
+CATEGORIES:Test
+COLOR:#EA4335
+X-APPLE-CALENDAR-COLOR:#EA4335
+SUMMARY:📝 TEST: Candace MOU (Classroom) - New announcement: "Dear class\,
+    Please note that the…"
+DESCRIPTION:Time to prep — here's what you've got. Prepare for New announ
+ cement: "Dear class\,   Please note that the…" in Candace MOU (Classroom
+ ). Review notes and practice problems — this counts toward your grade.  
+ (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-test-2026-2027-3e-english-dear-class-ple-2026-11-13
+DTSTAMP:20261214T173807
+DTSTART;VALUE=DATE:20261113
+CATEGORIES:Test
+COLOR:#EA4335
+X-APPLE-CALENDAR-COLOR:#EA4335
+SUMMARY:📝 TEST: 2026-2027 3E English - Dear class\,   Please note that th
+ e Uniform Test will be returned to you tomorrow. You are reminded t
+DESCRIPTION:Time to prep — here's what you've got. Prepare for Dear class
+ \,   Please note that the Uniform Test will be returned to you tomorrow.
+  You are reminded t in 2026-2027 3E English. Review notes and practice p
+ roblems — this counts toward your grade.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-test-jeffrey-ka-lap-ng-classroom-new-ann-2026-11-10
+DTSTAMP:20261214T173807
+DTSTART;VALUE=DATE:20261110
+CATEGORIES:Test
+COLOR:#EA4335
+X-APPLE-CALENDAR-COLOR:#EA4335
+SUMMARY:📝 TEST: Jeffrey Ka Lap NG (Classroom) - New announcement: "Dear 3
+ E\,  This week\, we continued…"
+DESCRIPTION:Time to prep — here's what you've got. Prepare for New announ
+ cement: "Dear 3E\,  This week\, we continued…" in Jeffrey Ka Lap NG (Cla
+ ssroom). Review notes and practice problems — this counts toward your gr
+ ade.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-test-26-27-3e-math-dear-3e-this-week-we--2026-11-09
+DTSTAMP:20261214T173807
+DTSTART;VALUE=DATE:20261109
+CATEGORIES:Test
+COLOR:#EA4335
+X-APPLE-CALENDAR-COLOR:#EA4335
+SUMMARY:📝 TEST: 26-27 3E Math - Dear 3E\,  This week\, we continued Chapt
+ er 4: Quadrilaterals\, focusing on techniques for proving para
+DESCRIPTION:Time to prep — here's what you've got. Prepare for Dear 3E\, 
+  This week\, we continued Chapter 4: Quadrilaterals\, focusing on techni
+ ques for proving para in 26-27 3E Math. Review notes and practice proble
+ ms — this counts toward your grade.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-test-candace-mou-classroom-new-assignmen-2026-11-07
+DTSTAMP:20261214T173807
+DTSTART;VALUE=DATE:20261107
+CATEGORIES:Test
+COLOR:#EA4335
+X-APPLE-CALENDAR-COLOR:#EA4335
+SUMMARY:📝 TEST: Candace MOU (Classroom) - New assignment: "Grammar Book (
+ Unit 1-6) Revision…"
+DESCRIPTION:Time to prep — here's what you've got. Prepare for New assign
+ ment: "Grammar Book (Unit 1-6) Revision…" in Candace MOU (Classroom). Re
+ view notes and practice problems — this counts toward your grade.  (from
+  Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-test-hiu-yee-joyce-chan-classroom-new-ma-2026-11-06
+DTSTAMP:20261214T173807
+DTSTART;VALUE=DATE:20261106
+CATEGORIES:Test
+COLOR:#EA4335
+X-APPLE-CALENDAR-COLOR:#EA4335
+SUMMARY:📝 TEST: Hiu Yee\, Joyce CHAN (Classroom) - New material: "Good wo
+ rk: Module 3.1 Revision Test"
+DESCRIPTION:Time to prep — here's what you've got. Prepare for New materi
+ al: "Good work: Module 3.1 Revision Test" in Hiu Yee\, Joyce CHAN (Class
+ room). Review notes and practice problems — this counts toward your grad
+ e.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-test-lai-yi-kwok-classroom-new-announcem-2026-11-06
+DTSTAMP:20261214T173807
+DTSTART;VALUE=DATE:20261106
+CATEGORIES:Test
+COLOR:#EA4335
+X-APPLE-CALENDAR-COLOR:#EA4335
+SUMMARY:📝 TEST: Lai Yi KWOK (Classroom) - New announcement: "As there wil
+ l be sports day on 17 Nov\,…"
+DESCRIPTION:Time to prep — here's what you've got. Prepare for New announ
+ cement: "As there will be sports day on 17 Nov\,…" in Lai Yi KWOK (Class
+ room). Review notes and practice problems — this counts toward your grad
+ e.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-test-lai-yi-kwok-classroom-graded-quiz-1-2026-11-06
+DTSTAMP:20261214T173807
+DTSTART;VALUE=DATE:20261106
+CATEGORIES:Test
+COLOR:#EA4335
+X-APPLE-CALENDAR-COLOR:#EA4335
+SUMMARY:📝 TEST: Lai Yi KWOK (Classroom) - Graded: "Quiz 1 corr"
+DESCRIPTION:Time to prep — here's what you've got. Prepare for Graded: "Q
+ uiz 1 corr" in Lai Yi KWOK (Classroom). Review notes and practice proble
+ ms — this counts toward your grade. | Prepare for Graded: "Ch1-2 Test co
+ rr" in Lai Yi KWOK (Classroom). Review notes and practice problems — thi
+ s counts toward your grade.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-test-2026-2027-3e-english-grammar-book-u-2026-11-04
+DTSTAMP:20261214T173807
+DTSTART;VALUE=DATE:20261104
+CATEGORIES:Test
+COLOR:#EA4335
+X-APPLE-CALENDAR-COLOR:#EA4335
+SUMMARY:📝 TEST: 2026-2027 3E English - Grammar Book (Unit 1-6) Revision E
+ xercise
+DESCRIPTION:Time to prep — here's what you've got. Prepare for Grammar Bo
+ ok (Unit 1-6) Revision Exercise in 2026-2027 3E English. Review notes an
+ d practice problems — this counts toward your grade.  (from Darren's Stu
+ dy Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-test-2026-27-3e-chemistry-as-there-will--2026-11-06
+DTSTAMP:20261214T173807
+DTSTART;VALUE=DATE:20261106
+CATEGORIES:Test
+COLOR:#EA4335
+X-APPLE-CALENDAR-COLOR:#EA4335
+SUMMARY:📝 TEST: 2026-27 3E Chemistry - As there will be sports day on 17 
+ Nov\, the Ch2 test will be held on 24 Nov.
+DESCRIPTION:Time to prep — here's what you've got. Prepare for As there w
+ ill be sports day on 17 Nov\, the Ch2 test will be held on 24 Nov. in 20
+ 26-27 3E Chemistry. Review notes and practice problems — this counts tow
+ ard your grade.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-test-2026-2027-3e-english-unit-1-learnin-2026-11-01
+DTSTAMP:20261214T173807
+DTSTART;VALUE=DATE:20261101
+CATEGORIES:Test
+COLOR:#EA4335
+X-APPLE-CALENDAR-COLOR:#EA4335
+SUMMARY:📝 TEST: 2026-2027 3E English - Unit 1: Learning and Reflection
+DESCRIPTION:Time to prep — here's what you've got. Prepare for Unit 1: Le
+ arning and Reflection in 2026-2027 3E English. Review notes and practice
+  problems — this counts toward your grade.  (from Darren's Study Pipelin
+ e)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-test-26-27-3e-math-dear-3e-this-week-mar-2026-11-02
+DTSTAMP:20261214T173807
+DTSTART;VALUE=DATE:20261102
+CATEGORIES:Test
+COLOR:#EA4335
+X-APPLE-CALENDAR-COLOR:#EA4335
+SUMMARY:📝 TEST: 26-27 3E Math - Dear 3E\,  This week marked the end of al
+ l Junior Algebra topics as we officially transitioned to Geo
+DESCRIPTION:Time to prep — here's what you've got. Prepare for Dear 3E\, 
+  This week marked the end of all Junior Algebra topics as we officially 
+ transitioned to Geo in 26-27 3E Math. Review notes and practice problems
+  — this counts toward your grade.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-test-f-3-26-27-english-dear-students-the-2026-10-26
+DTSTAMP:20261214T173807
+DTSTART;VALUE=DATE:20261026
+CATEGORIES:Test
+COLOR:#EA4335
+X-APPLE-CALENDAR-COLOR:#EA4335
+SUMMARY:📝 TEST: F.3 26-27 English - Dear Students\,  The First Term Unifo
+ rm Test Syllabus has been uploaded. Please read the syllabus car
+DESCRIPTION:Time to prep — here's what you've got. Prepare for Dear Stude
+ nts\,  The First Term Uniform Test Syllabus has been uploaded. Please re
+ ad the syllabus car in F.3 26-27 English. Review notes and practice prob
+ lems — this counts toward your grade.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-test-2026-27-3e-chemistry-quiz-1-corr-2026-10-28
+DTSTAMP:20261214T173807
+DTSTART;VALUE=DATE:20261028
+CATEGORIES:Test
+COLOR:#EA4335
+X-APPLE-CALENDAR-COLOR:#EA4335
+SUMMARY:📝 TEST: 2026-27 3E Chemistry - Quiz 1 corr
+DESCRIPTION:Time to prep — here's what you've got. Prepare for Quiz 1 cor
+ r in 2026-27 3E Chemistry. Review notes and practice problems — this cou
+ nts toward your grade.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-test-26-27-3e-math-dear-3e-this-week-we--2026-10-20
+DTSTAMP:20261214T173807
+DTSTART;VALUE=DATE:20261020
+CATEGORIES:Test
+COLOR:#EA4335
+X-APPLE-CALENDAR-COLOR:#EA4335
+SUMMARY:📝 TEST: 26-27 3E Math - Dear 3E\,  This week\, we continued Chapt
+ er 3: More about Factorization by tackling challenging\, multi
+DESCRIPTION:Time to prep — here's what you've got. Prepare for Dear 3E\, 
+  This week\, we continued Chapter 3: More about Factorization by tacklin
+ g challenging\, multi in 26-27 3E Math. Review notes and practice proble
+ ms — this counts toward your grade.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-test-26-27-3e-math-dear-3e-this-week-we--2026-10-13
+DTSTAMP:20261214T173807
+DTSTART;VALUE=DATE:20261013
+CATEGORIES:Test
+COLOR:#EA4335
+X-APPLE-CALENDAR-COLOR:#EA4335
+SUMMARY:📝 TEST: 26-27 3E Math - Dear 3E\, This week\, we began Chapter 3:
+  More about Factorization. A key takeaway to keep in mind is
+DESCRIPTION:Time to prep — here's what you've got. Prepare for Dear 3E\, 
+ This week\, we began Chapter 3: More about Factorization. A key takeaway
+  to keep in mind is in 26-27 3E Math. Review notes and practice problems
+  — this counts toward your grade.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-test-2026-2027-f-1-2-english-ambassadors-2026-10-09
+DTSTAMP:20261214T173807
+DTSTART;VALUE=DATE:20261009
+CATEGORIES:Test
+COLOR:#EA4335
+X-APPLE-CALENDAR-COLOR:#EA4335
+SUMMARY:📝 TEST: 2026-2027 F.1-2 English Ambassadors - Dear English Ambass
+ adors\,  Thank you to all who attended today’s briefing session. If you 
+ need a rec
+DESCRIPTION:Time to prep — here's what you've got. Prepare for Dear Engli
+ sh Ambassadors\,  Thank you to all who attended today’s briefing session
+ . If you need a rec in 2026-2027 F.1-2 English Ambassadors. Review notes
+  and practice problems — this counts toward your grade.  (from Darren's 
+ Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-test-2026-2027-3e-ih-ces-dear-boys-i-wou-2026-10-09
+DTSTAMP:20261214T173807
+DTSTART;VALUE=DATE:20261009
+CATEGORIES:Test
+COLOR:#EA4335
+X-APPLE-CALENDAR-COLOR:#EA4335
+SUMMARY:📝 TEST: 2026-2027 3E IH-CES - Dear boys\, I would like to schedul
+ e two F.3 IH-CES assessments with you. 26/10 (Mon): Dictation (Ple
+DESCRIPTION:Time to prep — here's what you've got. Prepare for Dear boys\
+ , I would like to schedule two F.3 IH-CES assessments with you. 26/10 (M
+ on): Dictation (Ple in 2026-2027 3E IH-CES. Review notes and practice pr
+ oblems — this counts toward your grade.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-test-26-27-3e-math-dear-3e-this-week-we--2026-10-05
+DTSTAMP:20261214T173807
+DTSTART;VALUE=DATE:20261005
+CATEGORIES:Test
+COLOR:#EA4335
+X-APPLE-CALENDAR-COLOR:#EA4335
+SUMMARY:📝 TEST: 26-27 3E Math - Dear 3E\,  This week\, we concluded Chapt
+ er 2: More about Percentage by mastering Salaries Tax and con
+DESCRIPTION:Time to prep — here's what you've got. Prepare for Dear 3E\, 
+  This week\, we concluded Chapter 2: More about Percentage by mastering 
+ Salaries Tax and con in 26-27 3E Math. Review notes and practice problem
+ s — this counts toward your grade.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-test-2026-27-stream-team-attached-is-the-2026-10-03
+DTSTAMP:20261214T173807
+DTSTART;VALUE=DATE:20261003
+CATEGORIES:Test
+COLOR:#EA4335
+X-APPLE-CALENDAR-COLOR:#EA4335
+SUMMARY:📝 TEST: 2026-27 STREAM Team - Attached is the presentation slides
+  from the annual meeting on Monday.
+DESCRIPTION:Time to prep — here's what you've got. Prepare for Attached i
+ s the presentation slides from the annual meeting on Monday. in 2026-27 
+ STREAM Team. Review notes and practice problems — this counts toward you
+ r grade.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-test-3e-ict-a-2026-27-call-for-innovator-2026-10-02
+DTSTAMP:20261214T173807
+DTSTART;VALUE=DATE:20261002
+CATEGORIES:Test
+COLOR:#EA4335
+X-APPLE-CALENDAR-COLOR:#EA4335
+SUMMARY:📝 TEST: 🖥️ 3E ICT-A (2026-27) - 📢 Call for Innovators: Join the R
+ oad Safety STEAM Competition 2026-27!  The Road Safety Council is
+DESCRIPTION:Time to prep — here's what you've got. Prepare for 📢 Call for
+  Innovators: Join the Road Safety STEAM Competition 2026-27!  The Road S
+ afety Council is in 🖥️ 3E ICT-A (2026-27). Review notes and practice pro
+ blems — this counts toward your grade.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-test-2026-2027-3e-geography-dear-3e-in-f-2026-10-01
+DTSTAMP:20261214T173807
+DTSTART;VALUE=DATE:20261001
+CATEGORIES:Test
+COLOR:#EA4335
+X-APPLE-CALENDAR-COLOR:#EA4335
+SUMMARY:📝 TEST: 2026-2027 3E Geography - Dear 3E\,   In Form 3\, we will 
+ have a Term Work in each term\, instead of a Uniform Test like what you
+DESCRIPTION:Time to prep — here's what you've got. Prepare for Dear 3E\, 
+   In Form 3\, we will have a Term Work in each term\, instead of a Unifo
+ rm Test like what you in 2026-2027 3E Geography. Review notes and practi
+ ce problems — this counts toward your grade.  (from Darren's Study Pipel
+ ine)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-test-26-27-3e-math-dear-3e-this-week-we--2026-09-29
+DTSTAMP:20261214T173807
+DTSTART;VALUE=DATE:20260929
+CATEGORIES:Test
+COLOR:#EA4335
+X-APPLE-CALENDAR-COLOR:#EA4335
+SUMMARY:📝 TEST: 26-27 3E Math - Dear 3E\,  This week\, we continued Chapt
+ er 2 by diving into Simple Interest and Compound Interest. (N
+DESCRIPTION:Time to prep — here's what you've got. Prepare for Dear 3E\, 
+  This week\, we continued Chapter 2 by diving into Simple Interest and C
+ ompound Interest. (N in 26-27 3E Math. Review notes and practice problem
+ s — this counts toward your grade.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-test-2026-27-stream-team-stem-e-competit-2026-09-28
+DTSTAMP:20261214T173807
+DTSTART;VALUE=DATE:20260928
+CATEGORIES:Test
+COLOR:#EA4335
+X-APPLE-CALENDAR-COLOR:#EA4335
+SUMMARY:📝 TEST: 2026-27 STREAM Team - STEM+E Competition 2026/27  Through
+ out the STEM+E 2026\, students participated in workshops\, training
+DESCRIPTION:Time to prep — here's what you've got. Prepare for STEM+E Com
+ petition 2026/27  Throughout the STEM+E 2026\, students participated in 
+ workshops\, training in 2026-27 STREAM Team. Review notes and practice p
+ roblems — this counts toward your grade.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-test-2627-3e-music-oncert-example-for-co-2024-09-26
+DTSTAMP:20261214T173807
+DTSTART;VALUE=DATE:20240926
+CATEGORIES:Test
+COLOR:#EA4335
+X-APPLE-CALENDAR-COLOR:#EA4335
+SUMMARY:📝 TEST: 2627 3E Music - oncert Example for Concert Report:  HK Ph
+ il: National Day Concert: Zitong Wang Plays Prokofiev\, Date
+DESCRIPTION:Time to prep — here's what you've got. Prepare for oncert Exa
+ mple for Concert Report:  HK Phil: National Day Concert: Zitong Wang Pla
+ ys Prokofiev\, Date in 2627 3E Music. Review notes and practice problems
+  — this counts toward your grade.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-test-2026-2027-3e-english-data-file-for--2026-09-24
+DTSTAMP:20261214T173807
+DTSTART;VALUE=DATE:20260924
+CATEGORIES:Test
+COLOR:#EA4335
+X-APPLE-CALENDAR-COLOR:#EA4335
+SUMMARY:📝 TEST: 2026-2027 3E English - Data File for Test Paper 1
+DESCRIPTION:Time to prep — here's what you've got. Prepare for Data File 
+ for Test Paper 1 in 2026-2027 3E English. Review notes and practice prob
+ lems — this counts toward your grade.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-test-2026-27-stream-team-samsung-solve-f-2026-09-17
+DTSTAMP:20261214T173807
+DTSTART;VALUE=DATE:20260917
+CATEGORIES:Test
+COLOR:#EA4335
+X-APPLE-CALENDAR-COLOR:#EA4335
+SUMMARY:📝 TEST: 2026-27 STREAM Team - Samsung Solve for Tomorrow 2026-27 
+  今屆 Solve for Tomorrow 2026-2027 以「看見所需，啟動未來」（See the Need. Promp
+DESCRIPTION:Time to prep — here's what you've got. Prepare for Samsung So
+ lve for Tomorrow 2026-27  今屆 Solve for Tomorrow 2026-2027 以「看見所需，啟動未來」（S
+ ee the Need. Promp in 2026-27 STREAM Team. Review notes and practice pro
+ blems — this counts toward your grade.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-test-26-27-3e-math-dear-3e-this-week-we--2026-09-14
+DTSTAMP:20261214T173807
+DTSTART;VALUE=DATE:20260914
+CATEGORIES:Test
+COLOR:#EA4335
+X-APPLE-CALENDAR-COLOR:#EA4335
+SUMMARY:📝 TEST: 26-27 3E Math - Dear 3E\,  This week\, we completed Chapt
+ er 1: Laws of Integral Indices. Weekly Highlights: Scientific
+DESCRIPTION:Time to prep — here's what you've got. Prepare for Dear 3E\, 
+  This week\, we completed Chapter 1: Laws of Integral Indices. Weekly Hi
+ ghlights: Scientific in 26-27 3E Math. Review notes and practice problem
+ s — this counts toward your grade.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-test-2026-27-stream-team-2026-imperial-g-2026-09-14
+DTSTAMP:20261214T173807
+DTSTART;VALUE=DATE:20260914
+CATEGORIES:Test
+COLOR:#EA4335
+X-APPLE-CALENDAR-COLOR:#EA4335
+SUMMARY:📝 TEST: 2026-27 STREAM Team - 2026 Imperial Global Hackathon Hong
+  Kong & Macau  Aim: To develop innovative solutions to real-world
+DESCRIPTION:Time to prep — here's what you've got. Prepare for 2026 Imper
+ ial Global Hackathon Hong Kong & Macau  Aim: To develop innovative solut
+ ions to real-world in 2026-27 STREAM Team. Review notes and practice pro
+ blems — this counts toward your grade.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-test-2026-2027-form-3-integrated-humanit-2026-09-06
+DTSTAMP:20261214T173807
+DTSTART;VALUE=DATE:20260906
+CATEGORIES:Test
+COLOR:#EA4335
+X-APPLE-CALENDAR-COLOR:#EA4335
+SUMMARY:📝 TEST: 2026-2027 Form 3 Integrated Humanities - Dear all\,   The
+  assessment details of IH for 2026-2027 is attached. Please read careful
+ ly.  Best\, TL
+DESCRIPTION:Time to prep — here's what you've got. Prepare for Dear all\,
+    The assessment details of IH for 2026-2027 is attached. Please read c
+ arefully.  Best\, TL in 2026-2027 Form 3 Integrated Humanities. Review n
+ otes and practice problems — this counts toward your grade.  (from Darre
+ n's Study Pipeline)
 END:VEVENT
 END:VCALENDAR
