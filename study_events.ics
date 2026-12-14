@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:study-event-the-slope-tonight-script-humanised-2026-10-30
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261030
 CATEGORIES:Event
 COLOR:#33B679
@@ -17,7 +17,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. Review th
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-the-slope-script-performance-2026-10-30
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261030
 CATEGORIES:Event
 COLOR:#33B679
@@ -29,7 +29,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. Perform y
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-exercise-3-correction-graded-2026-10-31
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART:20261031T180900
 CATEGORIES:Event
 COLOR:#33B679
@@ -42,7 +42,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. ⏰ 18:09 Y
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-29-2026-11-13
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART:20261113T160000
 CATEGORIES:Event
 COLOR:#33B679
@@ -58,7 +58,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. ⏰ 16:00 ·
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-29-2026-11-20
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART:20261120T160000
 CATEGORIES:Event
 COLOR:#33B679
@@ -72,7 +72,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. ⏰ 16:00 ·
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-3e-2026-10-28
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261028
 CATEGORIES:Event
 COLOR:#33B679
@@ -85,7 +85,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. Check the
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-29th-hong-kong-youth-science-and-t-2026-11-13
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART:20261113T160000
 CATEGORIES:Event
 COLOR:#33B679
@@ -99,7 +99,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. ⏰ 16:00 ·
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-29th-hong-kong-youth-science-and-t-2026-11-20
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART:20261120T160000
 CATEGORIES:Event
 COLOR:#33B679
@@ -113,7 +113,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. ⏰ 16:00 ·
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-2026-27-preliminary-round-2027-01-16
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20270116
 CATEGORIES:Event
 COLOR:#33B679
@@ -132,7 +132,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. 📍 大圍東�
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-2026-27-final-exhibition-2027-02-20
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20270220
 CATEGORIES:Event
 COLOR:#33B679
@@ -149,7 +149,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. 📍 教育局�
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-2026-27-2027-02-20
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20270220
 CATEGORIES:Event
 COLOR:#33B679
@@ -162,7 +162,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. 📍 教育局�
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-175-2026-11-21
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART:20261121T093000
 CATEGORIES:Event
 COLOR:#33B679
@@ -176,7 +176,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. ⏰ 09:30 ·
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-175-2026-11-22
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART:20261122T093000
 CATEGORIES:Event
 COLOR:#33B679
@@ -192,7 +192,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. ⏰ 09:30 ·
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-175-4d-2026-11-22
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART:20261122T133000
 CATEGORIES:Event
 COLOR:#33B679
@@ -205,7 +205,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. ⏰ 13:30 ·
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-syllabus-hard-copy-distribution-2026-10-26
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261026
 CATEGORIES:Event
 COLOR:#33B679
@@ -220,7 +220,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. Collect t
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-student-innovation-competition-202-2027-01-08
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20270108
 CATEGORIES:Event
 COLOR:#33B679
@@ -233,7 +233,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. Form your
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-psychology-and-photography-therapy-2026-10-20
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART:20261020T160000
 CATEGORIES:Event
 COLOR:#33B679
@@ -247,7 +247,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. ⏰ 16:00 ·
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-chapter-4-quadrilaterals-begin-2026-10-19
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261019
 CATEGORIES:Event
 COLOR:#33B679
@@ -260,7 +260,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. Begin rev
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-2026-27-2026-12-15
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261215
 CATEGORIES:Event
 COLOR:#33B679
@@ -276,7 +276,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. Register
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-2026-27-2027-04-10
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20270410
 CATEGORIES:Event
 COLOR:#33B679
@@ -292,7 +292,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. 📍 Video c
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-robotics-team-meeting-2026-10-20
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261020
 CATEGORIES:Event
 COLOR:#33B679
@@ -307,7 +307,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. Attend th
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-2026-27-stream-team-2026-27-2027-01-04
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20270104
 CATEGORIES:Event
 COLOR:#33B679
@@ -323,7 +323,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. Submit yo
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-club-enrollment-deadline-2026-10-18
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART:20261018T235900
 CATEGORIES:Event
 COLOR:#33B679
@@ -338,7 +338,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. ⏰ 23:59 C
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-2026-10-17
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261017
 CATEGORIES:Event
 COLOR:#33B679
@@ -352,7 +352,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. Enjoy the
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-175th-open-day-helper-sign-up-2026-10-21
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261021
 CATEGORIES:Event
 COLOR:#33B679
@@ -365,7 +365,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. Sign up v
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-english-ambassadors-activity-f-1-2026-10-14
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART:20261014T130000
 CATEGORIES:Event
 COLOR:#33B679
@@ -381,12 +381,15 @@ DESCRIPTION:Something happening on campus. Mark it and show up. ⏰ 13:00 ·
  your participation as an F1 English Ambassador counts toward your duties
   and supports the competition. | From Gmail full rescan:  Notification s
  ettings   <https://accounts.google.com/AccountChooser?continue=https://c
- lassroom.google.com/s?email%3D241013@std.stpaulscollege.edu.h  (from Dar
- ren's Study Pipeline)
+ lassroom.google.com/s?email%3D241013@std.stpaulscollege.edu.h | Attend D
+ ear F.1 & F.2 English Ambassadors\,  Following up on this morning’s prom
+ otions\, this is a quick remi for 2026-2027 F.1-2 English Ambassadors. C
+ heck details in Classroom for time and venue.  (from Darren's Study Pipe
+ line)
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-english-ambassadors-activity-f-2-2026-10-15
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART:20261015T130000
 CATEGORIES:Event
 COLOR:#33B679
@@ -402,7 +405,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. ⏰ 13:00 ·
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-8-26-27-e-2026-10-13
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261013
 CATEGORIES:Event
 COLOR:#33B679
@@ -415,7 +418,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. Check out
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-2026-10-12
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261012
 CATEGORIES:Event
 COLOR:#33B679
@@ -428,7 +431,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. 📍 Chinese
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-chinese-medicine-clinic-visit-2026-10-12
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261012
 CATEGORIES:Event
 COLOR:#33B679
@@ -445,7 +448,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. 📍 Chinese
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-3e-physics-hw1-solutions-posted-2026-10-12
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART:20261012T125400
 CATEGORIES:Event
 COLOR:#33B679
@@ -457,7 +460,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. ⏰ 12:54 R
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-2026-2027-f-1-2-english-ambassador-2026-10-15
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART:20261015T130500
 CATEGORIES:Event
 COLOR:#33B679
@@ -471,7 +474,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. ⏰ 13:05 ·
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-ole-team-executive-committee-appli-2026-10-16
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART:20261016T235900
 CATEGORIES:Event
 COLOR:#33B679
@@ -484,7 +487,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. ⏰ 23:59 C
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-f-3-english-filmit-2027-read-to-re-2026-10-08
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART:20261008T131500
 CATEGORIES:Event
 COLOR:#33B679
@@ -496,12 +499,14 @@ DESCRIPTION:Something happening on campus. Mark it and show up. ⏰ 13:15 ·
  ng lunchtime (1:15 PM) to learn about the filmmaking competition celebra
  ting Hong Kong's heritage. | Attend the Filmit 2027 briefing in the Hist
  ory Room at 1:15 PM to learn about the filmmaking competition celebratin
- g Hong Kong's heritage — no experience needed\, just passion.  (from Dar
- ren's Study Pipeline)
+ g Hong Kong's heritage — no experience needed\, just passion. | Attend D
+ ear Students\,  Just a quick reminder that the briefing session for Film
+ it 2027: Read to Reel is hap for F.3 26-27 English. Check details in Cla
+ ssroom for time and venue.  (from Darren's Study Pipeline)
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-2026-2027-2026-12-31
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261231
 CATEGORIES:Event
 COLOR:#33B679
@@ -514,7 +519,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. Register
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-2026-2027-2027-03-31
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART:20270331T180000
 CATEGORIES:Event
 COLOR:#33B679
@@ -527,7 +532,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. ⏰ 18:00 S
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-2026-application-2026-10-30
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261030
 CATEGORIES:Event
 COLOR:#33B679
@@ -541,7 +546,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. Submit yo
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-cityuhk-science-patent-challenge-o-2026-10-09
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART:20261009T174500
 CATEGORIES:Event
 COLOR:#33B679
@@ -555,7 +560,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. ⏰ 17:45 ·
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-cityuhk-science-patent-challenge-i-2026-10-17
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART:20261017T090000
 CATEGORIES:Event
 COLOR:#33B679
@@ -569,7 +574,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. ⏰ 09:00 ·
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-2026-27-stream-team-green-space-co-2026-12-31
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261231
 CATEGORIES:Event
 COLOR:#33B679
@@ -582,7 +587,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. Complete
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-2026-2026-11-04
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART:20261104T163000
 CATEGORIES:Event
 COLOR:#33B679
@@ -600,7 +605,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. ⏰ 16:30 ·
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-2026-2026-12-14
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261214
 CATEGORIES:Event
 COLOR:#33B679
@@ -613,7 +618,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. 📍 職安局�
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-2026-2026-12-15
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261215
 CATEGORIES:Event
 COLOR:#33B679
@@ -626,7 +631,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. 📍 職安局�
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-2026-2027-03-02
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20270302
 CATEGORIES:Event
 COLOR:#33B679
@@ -638,7 +643,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. 📍 待定 Prep
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-english-ambassadors-briefing-sessi-2026-10-06
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART:20261006T131500
 CATEGORIES:Event
 COLOR:#33B679
@@ -655,7 +660,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. ⏰ 13:15 ·
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-osh-safety-quiz-2026-online-briefi-2026-11-04
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART:20261104T163000
 CATEGORIES:Event
 COLOR:#33B679
@@ -668,7 +673,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. ⏰ 16:30 ·
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-osh-safety-quiz-2026-preliminary-r-2026-12-14
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261214
 CATEGORIES:Event
 COLOR:#33B679
@@ -682,7 +687,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. 📍 職安局�
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-osh-safety-quiz-2026-preliminary-r-2026-12-15
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261215
 CATEGORIES:Event
 COLOR:#33B679
@@ -696,7 +701,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. 📍 職安局�
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-osh-safety-quiz-2026-final-2027-03-02
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20270302
 CATEGORIES:Event
 COLOR:#33B679
@@ -708,7 +713,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. 📍 待定 Prep
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-biotech-workshop-2026-10-07
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART:20261007T153000
 CATEGORIES:Event
 COLOR:#33B679
@@ -722,7 +727,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. ⏰ 15:30 ·
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-ih-ces-lesson-7-swapped-to-lyk-2026-10-05
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261005
 CATEGORIES:Event
 COLOR:#33B679
@@ -734,7 +739,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. Note the
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-ih-ces-lesson-9-swapped-to-hyc-2026-10-06
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20261006
 CATEGORIES:Event
 COLOR:#33B679
@@ -746,7 +751,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. Note the
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-stream-team-annual-meeting-2026-09-28
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART;VALUE=DATE:20260928
 CATEGORIES:Event
 COLOR:#33B679
@@ -762,7 +767,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. Review th
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-filmit-2027-information-session-2026-10-08
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194352
 DTSTART:20261008T131500
 CATEGORIES:Event
 COLOR:#33B679
@@ -780,7 +785,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. ⏰ 13:15 ·
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-chemistry-lesson-period-7-8-2026-10-05
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261005
 CATEGORIES:Event
 COLOR:#33B679
@@ -795,7 +800,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. Attend Ch
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-ih-lesson-period-8-2026-10-06
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261006
 CATEGORIES:Event
 COLOR:#33B679
@@ -811,7 +816,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. Attend IH
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-road-safety-steam-competition-2026-2027-03-31
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20270331
 CATEGORIES:Event
 COLOR:#33B679
@@ -829,7 +834,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. Form a te
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-ih-hyc-period-9-2026-10-06
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261006
 CATEGORIES:Event
 COLOR:#33B679
@@ -842,7 +847,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. 📍 Period
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-english-ambassadors-briefing-sessi-2026-09-28
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260928
 CATEGORIES:Event
 COLOR:#33B679
@@ -856,7 +861,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. Watch for
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-s-a-affiliated-clubs-registration--2026-09-30
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART:20260930T175900
 CATEGORIES:Event
 COLOR:#33B679
@@ -869,7 +874,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. ⏰ 17:59 C
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-join-2026-27-robotics-team-2026-09-25
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260925
 CATEGORIES:Event
 COLOR:#33B679
@@ -882,7 +887,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. Accept th
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-stem-e-competition-kick-off-ceremo-2027-02-27
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20270227
 CATEGORIES:Event
 COLOR:#33B679
@@ -896,7 +901,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. Attend th
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-stem-e-competition-solution-pitchi-2027-03-06
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20270306
 CATEGORIES:Event
 COLOR:#33B679
@@ -910,7 +915,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. Participa
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-stem-e-competition-meeting-with-ca-2027-03-13
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20270313
 CATEGORIES:Event
 COLOR:#33B679
@@ -924,7 +929,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. Meet with
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-stem-e-competition-meeting-with-co-2027-03-20
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20270320
 CATEGORIES:Event
 COLOR:#33B679
@@ -937,7 +942,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. Consult w
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-stem-e-competition-meeting-with-ca-2027-04-10
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20270410
 CATEGORIES:Event
 COLOR:#33B679
@@ -950,7 +955,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. Second me
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-stem-e-competition-meeting-with-co-2027-04-17
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20270417
 CATEGORIES:Event
 COLOR:#33B679
@@ -963,7 +968,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. Final coa
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-stem-e-competition-i-t-solution-va-2027-04-24
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20270424
 CATEGORIES:Event
 COLOR:#33B679
@@ -976,7 +981,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. Join the
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-stem-e-competition-semi-final-2027-05-08
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20270508
 CATEGORIES:Event
 COLOR:#33B679
@@ -989,7 +994,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. Compete i
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-stem-e-competition-finale-prize-pr-2027-05-15
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20270515
 CATEGORIES:Event
 COLOR:#33B679
@@ -1002,7 +1007,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. Present y
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-cad-course-12-week-series-2026-09-24
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260924
 CATEGORIES:Event
 COLOR:#33B679
@@ -1015,7 +1020,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. 📍 School
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-2026-10-24
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART:20261024T093000
 CATEGORIES:Event
 COLOR:#33B679
@@ -1031,7 +1036,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. ⏰ 09:30 ·
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-hk-phil-national-day-concert-ziton-2026-09-24
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260924
 CATEGORIES:Event
 COLOR:#33B679
@@ -1044,7 +1049,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. Attend th
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-hong-kong-sinfonietta-great-violin-2026-09-26
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260926
 CATEGORIES:Event
 COLOR:#33B679
@@ -1059,7 +1064,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. Attend th
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-hong-kong-sinfonietta-reinhold-fri-2026-10-24
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261024
 CATEGORIES:Event
 COLOR:#33B679
@@ -1074,7 +1079,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. Attend th
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-final-fantasy-vii-remake-orchestra-2026-11-13
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261113
 CATEGORIES:Event
 COLOR:#33B679
@@ -1087,7 +1092,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. Attend th
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-st-paul-s-college-175th-anniversar-2026-10-01
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART:20261001T163000
 CATEGORIES:Event
 COLOR:#33B679
@@ -1100,7 +1105,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. ⏰ 16:30 A
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-vote-for-outstanding-affiliated-cl-2026-09-25
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART:20260925T235900
 CATEGORIES:Event
 COLOR:#33B679
@@ -1113,7 +1118,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. ⏰ 23:59 ·
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-territory-wide-inter-school-nation-2026-09-23
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART:20260923T080000
 CATEGORIES:Event
 COLOR:#33B679
@@ -1131,7 +1136,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. ⏰ 08:00 ·
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-robotics-team-regular-meeting-2026-09-21
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART:20260921T154500
 CATEGORIES:Event
 COLOR:#33B679
@@ -1144,7 +1149,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. ⏰ 15:45 ·
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-stream-team-specialist-application-2026-09-27
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260927
 CATEGORIES:Event
 COLOR:#33B679
@@ -1158,7 +1163,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. Fill out
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-call-for-stories-campus-corner-2026-11-01
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261101
 CATEGORIES:Event
 COLOR:#33B679
@@ -1172,7 +1177,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. 📍 Google
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-hku-m-programme-modules-2026-09-18
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260918
 CATEGORIES:Event
 COLOR:#33B679
@@ -1185,7 +1190,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. New modul
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-stream-team-captains-announcement-2026-09-18
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART:20260918T080400
 CATEGORIES:Event
 COLOR:#33B679
@@ -1194,11 +1199,14 @@ SUMMARY:🎉 EVENT: STREAM Team Captains Announcement @ Google Classroom
 DESCRIPTION:Something happening on campus. Mark it and show up. ⏰ 08:04 ·
   📍 Google Classroom Review the announcement for the 2026-27 STREAM team 
  captains and vice captains — note the first team meeting will be schedul
- ed soon.  (from Darren's Study Pipeline)
+ ed soon. | Attend 2026-27 STREAM Team Captains and Vice Team Captains  W
+ e are happy to announce the following students for 2026-27 STREAM Team. 
+ Check details in Classroom for time and venue.  (from Darren's Study Pip
+ eline)
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-english-listening-class-test-paper-2026-09-21
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260921
 CATEGORIES:Event
 COLOR:#33B679
@@ -1211,7 +1219,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. Bring you
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-stream-team-first-meeting-2026-09-17
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260917
 CATEGORIES:Event
 COLOR:#33B679
@@ -1223,7 +1231,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. Watch for
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-school-calendar-released-2026-09-14
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260914
 CATEGORIES:Event
 COLOR:#33B679
@@ -1236,7 +1244,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. Download
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-8-26-27-2026-09-15
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260915
 CATEGORIES:Event
 COLOR:#33B679
@@ -1249,7 +1257,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. Attend to
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-samsung-solve-for-tomorrow-2026-27-2026-10-16
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261016
 CATEGORIES:Event
 COLOR:#33B679
@@ -1262,7 +1270,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. Form a te
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-imperial-global-hackathon-registra-2026-09-02
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260902
 CATEGORIES:Event
 COLOR:#33B679
@@ -1275,7 +1283,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. Registrat
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-imperial-global-hackathon-registra-2026-09-24
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260924
 CATEGORIES:Event
 COLOR:#33B679
@@ -1288,7 +1296,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. Last day
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-imperial-global-hackathon-online-b-2026-10-15
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART:20261015T190000
 CATEGORIES:Event
 COLOR:#33B679
@@ -1305,7 +1313,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. ⏰ 19:00 ·
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-imperial-global-hackathon-team-sub-2026-10-25
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261025
 CATEGORIES:Event
 COLOR:#33B679
@@ -1319,7 +1327,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. Submit yo
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-imperial-global-hackathon-grand-fi-2026-11-14
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261114
 CATEGORIES:Event
 COLOR:#33B679
@@ -1334,7 +1342,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. 📍 Data Te
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-stream-team-captain-application-2026-09-15
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260915
 CATEGORIES:Event
 COLOR:#33B679
@@ -1346,7 +1354,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. Email the
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-2026-2027-2026-10-16
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261016
 CATEGORIES:Event
 COLOR:#33B679
@@ -1359,7 +1367,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. Form a te
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-8-gp3-2026-09-01
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260901
 CATEGORIES:Event
 COLOR:#33B679
@@ -1371,7 +1379,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. 📍 GP3 (五樓
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-iet-faraday-challenge-second-round-2026-10-17
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART:20261017T090000
 CATEGORIES:Event
 COLOR:#33B679
@@ -1388,7 +1396,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. ⏰ 09:00 ·
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-iet-faraday-challenge-grand-final-2026-11-07
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART:20261107T140000
 CATEGORIES:Event
 COLOR:#33B679
@@ -1405,7 +1413,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. ⏰ 14:00 ·
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-speech-festival-enrollment-2026-09-13
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260913
 CATEGORIES:Event
 COLOR:#33B679
@@ -1418,7 +1426,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. Sign up f
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-ar-vr-workshop-2026-09-14
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART:20260914T143000
 CATEGORIES:Event
 COLOR:#33B679
@@ -1432,7 +1440,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. ⏰ 14:30 ·
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-2026-27-robotics-team-meeting-2026-09-09
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260909
 CATEGORIES:Event
 COLOR:#33B679
@@ -1442,12 +1450,14 @@ DESCRIPTION:Something happening on campus. Mark it and show up. 📍 Compute
  r Room 1 (7/F) Attend the Robotics Team meeting today in Computer Room 1
   (7/F) — the Innovation Centre is reserved for a teachers' meeting. | At
  tend the Robotics Team meeting today in Computer Room 1 (7/F) — the venu
- e changed because the Innovation Centre is reserved.  (from Darren's Stu
- dy Pipeline)
+ e changed because the Innovation Centre is reserved. | Attend Recruitmen
+ t for Robotics Team Members  We are looking for new members to join the 
+ Robotics Team this for 2026-27 STREAM Team. Check details in Classroom f
+ or time and venue.  (from Darren's Study Pipeline)
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-sepa-application-deadline-2026-09-18
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260918
 CATEGORIES:Event
 COLOR:#33B679
@@ -1463,7 +1473,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. Complete
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-speech-festival-enrollment-deadlin-2026-09-13
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260913
 CATEGORIES:Event
 COLOR:#33B679
@@ -1476,7 +1486,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. Sign up f
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-dear-all-please-be-reminded-about-2026-10-27
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261027
 CATEGORIES:Event
 COLOR:#33B679
@@ -1494,7 +1504,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From shee
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-dear-3e-please-be-reminded-to-brin-2026-10-26
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261026
 CATEGORIES:Event
 COLOR:#33B679
@@ -1507,7 +1517,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From shee
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-ipad-2026-10-15
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261015
 CATEGORIES:Event
 COLOR:#33B679
@@ -1522,7 +1532,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From shee
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-ipad-2026-10-12
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261012
 CATEGORIES:Event
 COLOR:#33B679
@@ -1535,7 +1545,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From shee
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-ipad-2026-10-08
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261008
 CATEGORIES:Event
 COLOR:#33B679
@@ -1548,7 +1558,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From shee
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-ipad-2026-09-30
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260930
 CATEGORIES:Event
 COLOR:#33B679
@@ -1561,7 +1571,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From shee
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-1-2-3-1-2-4-2026-09-18
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260918
 CATEGORIES:Event
 COLOR:#33B679
@@ -1575,7 +1585,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From shee
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-i-have-uploaded-the-rest-of-the-an-2026-09-14
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260914
 CATEGORIES:Event
 COLOR:#33B679
@@ -1588,7 +1598,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-1-2-2026-09-14
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260914
 CATEGORIES:Event
 COLOR:#33B679
@@ -1601,7 +1611,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-samsung-solve-for-tomorrow-2026-27-2026-09-14
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260914
 CATEGORIES:Event
 COLOR:#33B679
@@ -1616,7 +1626,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-dear-all-all-of-you-should-have-2026-09-14
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260914
 CATEGORIES:Event
 COLOR:#33B679
@@ -1629,7 +1639,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-international-day-of-peace-2026-in-2026-09-21
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260921
 CATEGORIES:Event
 COLOR:#33B679
@@ -1642,7 +1652,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-hello-3e-for-monday-s-single-lesso-2026-09-18
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260918
 CATEGORIES:Event
 COLOR:#33B679
@@ -1655,7 +1665,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-today-s-hw-18-9-ces-module-3-1-2026-09-18
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260918
 CATEGORIES:Event
 COLOR:#33B679
@@ -1668,7 +1678,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-resumption-of-whole-day-timetable--2026-09-21
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260921
 CATEGORIES:Event
 COLOR:#33B679
@@ -1682,7 +1692,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-let-s-practise-p-83-2026-09-18
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260918
 CATEGORIES:Event
 COLOR:#33B679
@@ -1695,7 +1705,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-dear-3e-this-week-we-wrapped-up-2026-09-19
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260919
 CATEGORIES:Event
 COLOR:#33B679
@@ -1708,7 +1718,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-2026-09-20
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260920
 CATEGORIES:Event
 COLOR:#33B679
@@ -1721,7 +1731,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-national-education-team-celebratio-2026-09-20
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260920
 CATEGORIES:Event
 COLOR:#33B679
@@ -1735,7 +1745,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-important-action-required-submissi-2026-09-20
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260920
 CATEGORIES:Event
 COLOR:#33B679
@@ -1749,7 +1759,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-territory-wide-inter-school-nation-2026-09-22
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260922
 CATEGORIES:Event
 COLOR:#33B679
@@ -1762,7 +1772,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-date-24-oct-2026-saturday-2026-10-24
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261024
 CATEGORIES:Event
 COLOR:#33B679
@@ -1775,7 +1785,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-dear-3e-this-week-we-continued-2026-09-26
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260926
 CATEGORIES:Event
 COLOR:#33B679
@@ -1788,7 +1798,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-dear-3e-please-be-reminded-to-2026-09-28
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260928
 CATEGORIES:Event
 COLOR:#33B679
@@ -1801,7 +1811,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-please-find-the-attached-link-for--2026-09-28
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260928
 CATEGORIES:Event
 COLOR:#33B679
@@ -1814,7 +1824,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-dictation-1-seen-syllabus-2026-09-29
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260929
 CATEGORIES:Event
 COLOR:#33B679
@@ -1827,7 +1837,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-call-for-innovators-join-the-road-2026-09-29
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260929
 CATEGORIES:Event
 COLOR:#33B679
@@ -1840,7 +1850,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-dear-3e-i-said-by-tomorrow-morning-2026-09-29
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260929
 CATEGORIES:Event
 COLOR:#33B679
@@ -1853,7 +1863,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-dear-3e-for-the-submission-box-2026-09-25
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260925
 CATEGORIES:Event
 COLOR:#33B679
@@ -1866,7 +1876,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-dear-3e-hope-you-are-all-enjoying-2026-10-01
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261001
 CATEGORIES:Event
 COLOR:#33B679
@@ -1879,7 +1889,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-dear-english-ambassadors-following-2026-10-02
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261002
 CATEGORIES:Event
 COLOR:#33B679
@@ -1892,7 +1902,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-dear-3e-this-week-we-concluded-2026-10-03
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261003
 CATEGORIES:Event
 COLOR:#33B679
@@ -1905,7 +1915,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-dear-class-hope-you-are-enjoying-2026-10-04
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261004
 CATEGORIES:Event
 COLOR:#33B679
@@ -1918,7 +1928,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-dear-students-please-note-that-the-2026-10-05
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261005
 CATEGORIES:Event
 COLOR:#33B679
@@ -1931,7 +1941,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-dear-english-ambassadors-a-quick-2026-10-05
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261005
 CATEGORIES:Event
 COLOR:#33B679
@@ -1944,7 +1954,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-dear-boys-i-would-like-to-schedule-2026-10-06
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261006
 CATEGORIES:Event
 COLOR:#33B679
@@ -1957,7 +1967,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-1-p1-2-2-2026-10-06
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261006
 CATEGORIES:Event
 COLOR:#33B679
@@ -1970,7 +1980,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-announcement-about-the-optional-sc-2026-10-06
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261006
 CATEGORIES:Event
 COLOR:#33B679
@@ -1983,7 +1993,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-2026-2027-2026-10-07
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261007
 CATEGORIES:Event
 COLOR:#33B679
@@ -1996,7 +2006,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-1-ipad-2-3-2026-10-07
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261007
 CATEGORIES:Event
 COLOR:#33B679
@@ -2009,7 +2019,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-dear-3e-i-have-returned-the-marked-2026-10-09
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261009
 CATEGORIES:Event
 COLOR:#33B679
@@ -2022,7 +2032,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-dear-3e-this-week-we-began-chapter-2026-10-10
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261010
 CATEGORIES:Event
 COLOR:#33B679
@@ -2035,7 +2045,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-1-ipad-2-3-p5-6-4-2026-10-13
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261013
 CATEGORIES:Event
 COLOR:#33B679
@@ -2048,7 +2058,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-dear-f-1-f-2-english-ambassadors-2026-10-13
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261013
 CATEGORIES:Event
 COLOR:#33B679
@@ -2061,7 +2071,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-e-2026-10-13
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261013
 CATEGORIES:Event
 COLOR:#33B679
@@ -2074,7 +2084,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-important-update-since-you-have-2026-10-13
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261013
 CATEGORIES:Event
 COLOR:#33B679
@@ -2087,7 +2097,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-as-we-prepare-for-our-school-s-175-2026-10-13
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261013
 CATEGORIES:Event
 COLOR:#33B679
@@ -2100,7 +2110,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-dictation-1-seen-answer-key-2026-10-14
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261014
 CATEGORIES:Event
 COLOR:#33B679
@@ -2113,7 +2123,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-f-3-chem-exp-wb-is-49-4-please-giv-2026-10-14
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261014
 CATEGORIES:Event
 COLOR:#33B679
@@ -2126,7 +2136,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-invitation-to-participate-in-the-g-2026-10-18
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261018
 CATEGORIES:Event
 COLOR:#33B679
@@ -2140,7 +2150,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-dear-3e-today-i-gave-you-an-2026-10-14
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261014
 CATEGORIES:Event
 COLOR:#33B679
@@ -2153,7 +2163,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-dear-class-please-be-reminded-to-2026-10-15
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261015
 CATEGORIES:Event
 COLOR:#33B679
@@ -2166,7 +2176,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-2026-27-2026-10-16
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261016
 CATEGORIES:Event
 COLOR:#33B679
@@ -2179,7 +2189,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-dear-3e-this-week-we-continued-2026-10-17
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261017
 CATEGORIES:Event
 COLOR:#33B679
@@ -2192,7 +2202,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-dear-3e-i-know-that-some-groups-wa-2026-10-17
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261017
 CATEGORIES:Event
 COLOR:#33B679
@@ -2205,7 +2215,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-dear-class-please-be-reminded-to-2026-10-19
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261019
 CATEGORIES:Event
 COLOR:#33B679
@@ -2218,7 +2228,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-for-those-who-haven-t-handed-in-th-2026-10-19
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261019
 CATEGORIES:Event
 COLOR:#33B679
@@ -2231,7 +2241,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-dear-3e-today-i-gave-you-an-2026-10-20
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261020
 CATEGORIES:Event
 COLOR:#33B679
@@ -2244,7 +2254,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-175th-anniversary-gift-package-for-2026-10-27
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261027
 CATEGORIES:Event
 COLOR:#33B679
@@ -2257,7 +2267,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-175th-anniversary-gift-package-for-2026-10-26
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261026
 CATEGORIES:Event
 COLOR:#33B679
@@ -2266,11 +2276,14 @@ SUMMARY:🎉 EVENT: 175th Anniversary Gift Package for Students
 DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
  l: Dear students\,  Please be reminded to submit the form by 8:45 a.m. t
  oday using your school Google account.  Regards\, Miss Flora Wong    On 
- M  (from Darren's Study Pipeline)
+ M | Attend This is a promotion for the following activity. The detail wi
+ ll be discussed during lesson.   教育局主辦 for 2026-2027 Form 3 Integrated H
+ umanities. Check details in Classroom for time and venue.  (from Darren'
+ s Study Pipeline)
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-paul-s-mindscape-claw-machine-now--2026-11-02
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261102
 CATEGORIES:Event
 COLOR:#33B679
@@ -2283,7 +2296,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-1-2026-10-28
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261028
 CATEGORIES:Event
 COLOR:#33B679
@@ -2296,7 +2309,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-outstanding-young-persons-associat-2026-10-31
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261031
 CATEGORIES:Event
 COLOR:#33B679
@@ -2310,7 +2323,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-dear-3e-this-week-marked-the-end-o-2026-10-31
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261031
 CATEGORIES:Event
 COLOR:#33B679
@@ -2323,7 +2336,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-value-fruit-sketching-2026-11-01
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261101
 CATEGORIES:Event
 COLOR:#33B679
@@ -2336,7 +2349,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-dear-3e-i-have-attached-the-gramma-2026-11-03
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261103
 CATEGORIES:Event
 COLOR:#33B679
@@ -2349,7 +2362,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-as-there-will-be-sports-day-on-17--2026-11-03
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261103
 CATEGORIES:Event
 COLOR:#33B679
@@ -2362,7 +2375,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-1-2-2026-11-04
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261104
 CATEGORIES:Event
 COLOR:#33B679
@@ -2375,7 +2388,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-dear-all-if-you-have-pages-missing-2026-11-05
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261105
 CATEGORIES:Event
 COLOR:#33B679
@@ -2388,7 +2401,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-term-work-2026-11-06
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261106
 CATEGORIES:Event
 COLOR:#33B679
@@ -2401,7 +2414,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-term-work-2026-11-07
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261107
 CATEGORIES:Event
 COLOR:#33B679
@@ -2414,7 +2427,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-dear-3e-this-week-we-continued-2026-11-07
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261107
 CATEGORIES:Event
 COLOR:#33B679
@@ -2427,7 +2440,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-dear-3e-hope-you-are-enjoying-the-2026-11-08
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261108
 CATEGORIES:Event
 COLOR:#33B679
@@ -2440,7 +2453,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-2026-11-08
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261108
 CATEGORIES:Event
 COLOR:#33B679
@@ -2453,7 +2466,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-ipad-2026-11-09
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261109
 CATEGORIES:Event
 COLOR:#33B679
@@ -2466,7 +2479,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-2026-11-20
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261120
 CATEGORIES:Event
 COLOR:#33B679
@@ -2479,7 +2492,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-p-8-2026-11-09
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261109
 CATEGORIES:Event
 COLOR:#33B679
@@ -2492,7 +2505,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-hk-innovators-summit-we-need-one-m-2026-11-09
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261109
 CATEGORIES:Event
 COLOR:#33B679
@@ -2505,7 +2518,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-dear-class-please-note-that-the-2026-11-10
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261110
 CATEGORIES:Event
 COLOR:#33B679
@@ -2518,7 +2531,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-history-society-remembrance-day-ev-2026-11-11
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261111
 CATEGORIES:Event
 COLOR:#33B679
@@ -2527,11 +2540,12 @@ SUMMARY:🎉 EVENT: History Society Remembrance Day Events
 DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
  l: Dear all\,  To commemorate the First World War Armistice on 11 Novemb
  er (Wednesday)\, the History Society will be hosting a few events at the
-  Gallant  (from Darren's Study Pipeline)
+  Gallant | Attend History Society Remembrance Day Events for . Check det
+ ails in Classroom for time and venue.  (from Darren's Study Pipeline)
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-beyond-the-screen-2026-11-15
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261115
 CATEGORIES:Event
 COLOR:#33B679
@@ -2546,7 +2560,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-value-fruit-sketching-2026-11-12
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261112
 CATEGORIES:Event
 COLOR:#33B679
@@ -2559,7 +2573,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-as-promised-i-will-be-checking-you-2026-09-03
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260903
 CATEGORIES:Event
 COLOR:#33B679
@@ -2571,7 +2585,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. Recovered
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-dear-3e-this-week-we-reviewed-inde-2026-09-07
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260907
 CATEGORIES:Event
 COLOR:#33B679
@@ -2584,7 +2598,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-i-have-uploaded-the-rest-of-the-an-2026-09-15
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260915
 CATEGORIES:Event
 COLOR:#33B679
@@ -2596,7 +2610,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. Recovered
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-1-2-2026-09-15
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260915
 CATEGORIES:Event
 COLOR:#33B679
@@ -2608,7 +2622,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. Recovered
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-dear-3e-this-week-we-completed-2026-09-17
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260917
 CATEGORIES:Event
 COLOR:#33B679
@@ -2621,7 +2635,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-2026-27-2026-09-18
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260918
 CATEGORIES:Event
 COLOR:#33B679
@@ -2636,7 +2650,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. Recovered
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-dear-3e-please-be-reminded-to-comp-2026-09-29
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260929
 CATEGORIES:Event
 COLOR:#33B679
@@ -2648,7 +2662,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. Recovered
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-dear-students-please-note-that-the-2026-10-06
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261006
 CATEGORIES:Event
 COLOR:#33B679
@@ -2660,7 +2674,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. Recovered
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-dear-3e-i-have-returned-the-marked-2026-10-12
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261012
 CATEGORIES:Event
 COLOR:#33B679
@@ -2672,7 +2686,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. Recovered
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-announcement-about-the-optional-sc-2026-10-13
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261013
 CATEGORIES:Event
 COLOR:#33B679
@@ -2684,7 +2698,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. Recovered
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-f-3-chem-exp-wb-is-49-4-please-giv-2026-10-15
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261015
 CATEGORIES:Event
 COLOR:#33B679
@@ -2696,7 +2710,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. Recovered
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-dear-3e-this-week-we-began-chapter-2026-10-15
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261015
 CATEGORIES:Event
 COLOR:#33B679
@@ -2712,7 +2726,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-dear-3e-this-week-we-continued-cha-2026-10-15
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261015
 CATEGORIES:Event
 COLOR:#33B679
@@ -2724,7 +2738,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. Recovered
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-dear-3e-this-week-we-wrapped-up-ch-2026-10-15
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261015
 CATEGORIES:Event
 COLOR:#33B679
@@ -2736,7 +2750,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. Recovered
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-for-those-who-haven-t-handed-in-th-2026-10-20
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261020
 CATEGORIES:Event
 COLOR:#33B679
@@ -2748,7 +2762,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. Recovered
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-dear-3e-this-week-marked-the-end-o-2026-11-05
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261105
 CATEGORIES:Event
 COLOR:#33B679
@@ -2760,7 +2774,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. Recovered
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-dear-3e-this-week-we-continued-cha-2026-11-05
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261105
 CATEGORIES:Event
 COLOR:#33B679
@@ -2772,7 +2786,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. Recovered
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-2026-2027-2026-12-15
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261215
 CATEGORIES:Event
 COLOR:#33B679
@@ -2784,7 +2798,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. Recovered
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-sports-day-175th-anniversary-2026-11-17
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261117
 CATEGORIES:Event
 COLOR:#33B679
@@ -2797,7 +2811,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. Sports Da
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-alipayhk-dvice-ux-2026-09-07
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260907
 CATEGORIES:Event
 COLOR:#33B679
@@ -2810,7 +2824,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-2026-2027-target-f-4-5-2026-10-16
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261016
 CATEGORIES:Event
 COLOR:#33B679
@@ -2823,7 +2837,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-as-promised-i-will-be-checking-you-2026-10-08
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261008
 CATEGORIES:Event
 COLOR:#33B679
@@ -2836,7 +2850,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-re-payment-of-printing-fee-to-the-2026-09-11
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260911
 CATEGORIES:Event
 COLOR:#33B679
@@ -2849,7 +2863,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-dear-students-to-encourage-you-to-2026-09-18
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260918
 CATEGORIES:Event
 COLOR:#33B679
@@ -2862,7 +2876,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-9-14-2026-09-14
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260914
 CATEGORIES:Event
 COLOR:#33B679
@@ -2875,7 +2889,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-samsung-solve-for-tomorrow-2026-27-2026-09-15
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260915
 CATEGORIES:Event
 COLOR:#33B679
@@ -2888,7 +2902,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-dear-students-kindly-pass-3-to-me--2026-09-18
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260918
 CATEGORIES:Event
 COLOR:#33B679
@@ -2901,7 +2915,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-today-s-hw-18-9-ces-module-3-1-2026-09-21
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260921
 CATEGORIES:Event
 COLOR:#33B679
@@ -2914,7 +2928,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-dear-students-are-you-interested-i-2026-10-01
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261001
 CATEGORIES:Event
 COLOR:#33B679
@@ -2927,7 +2941,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-attached-is-the-presentation-slide-2026-10-05
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261005
 CATEGORIES:Event
 COLOR:#33B679
@@ -2940,7 +2954,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-dear-english-ambassadors-following-2026-10-06
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261006
 CATEGORIES:Event
 COLOR:#33B679
@@ -2956,7 +2970,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-2026-target-f-1-to-f-5-2026-10-30
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261030
 CATEGORIES:Event
 COLOR:#33B679
@@ -2969,7 +2983,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-dear-all-if-you-have-pages-missing-2026-11-06
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261106
 CATEGORIES:Event
 COLOR:#33B679
@@ -2982,7 +2996,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-dear-3e-hope-you-are-enjoying-the-2026-11-09
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261109
 CATEGORIES:Event
 COLOR:#33B679
@@ -2995,7 +3009,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-2026-11-23
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261123
 CATEGORIES:Event
 COLOR:#33B679
@@ -3008,7 +3022,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-hk-innovators-summit-we-need-one-m-2026-11-10
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261110
 CATEGORIES:Event
 COLOR:#33B679
@@ -3017,11 +3031,16 @@ SUMMARY:🎉 EVENT: HK Innovators Summit  We need one more…
 DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
  l full rescan:  Notification settings   <https://accounts.google.com/Acc
  ountChooser?continue=https://classroom.google.com/s?email%3D241013@std.s
- tpaulscollege.edu.h  (from Darren's Study Pipeline)
+ tpaulscollege.edu.h | Attend New announcement: "HK Innovators Summit  We
+  need one more…" for Lai Yi KWOK (Classroom). Check details in Classroom
+  for time and venue. | Attend HK Innovators Summit  We need one more F.1
+  to F.5 student to form team to join this summit\, please s for 2026-27 
+ STREAM Team. Check details in Classroom for time and venue.  (from Darre
+ n's Study Pipeline)
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-dear-class-please-note-that-the-2026-11-11
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261111
 CATEGORIES:Event
 COLOR:#33B679
@@ -3034,7 +3053,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-dear-3e-this-week-we-are-wrapping-2026-11-16
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261116
 CATEGORIES:Event
 COLOR:#33B679
@@ -3047,7 +3066,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-spc-cantopop-club-x-trevi-music-el-2026-09-19
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260919
 CATEGORIES:Event
 COLOR:#33B679
@@ -3064,7 +3083,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-5-steps-to-help-you-practice-medit-2026-09-20
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20260920
 CATEGORIES:Event
 COLOR:#33B679
@@ -3077,7 +3096,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-join-a-club-now-2026-10-18
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261018
 CATEGORIES:Event
 COLOR:#33B679
@@ -3090,7 +3109,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-hku-faculty-month-architecture-2026-11-25
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261125
 CATEGORIES:Event
 COLOR:#33B679
@@ -3103,7 +3122,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-claude-just-released-duet-your-alw-2026-10-21
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261021
 CATEGORIES:Event
 COLOR:#33B679
@@ -3116,7 +3135,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-careers-book-exhibition-school-lib-2026-10-26
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261026
 CATEGORIES:Event
 COLOR:#33B679
@@ -3130,7 +3149,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-reminder-territory-wide-inter-school-nat-2026-10-07
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261007
 CATEGORIES:Event
 COLOR:#33B679
@@ -3142,7 +3161,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-reminder-oct-2627-reflections-2026-10-31
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261031
 CATEGORIES:Event
 COLOR:#33B679
@@ -3154,7 +3173,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-reminder-ch1-2-test-corr-2026-10-21
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261021
 CATEGORIES:Event
 COLOR:#33B679
@@ -3166,7 +3185,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-reminder-unit-1-learning-and-reflection-2026-10-03
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261003
 CATEGORIES:Event
 COLOR:#33B679
@@ -3178,7 +3197,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-reminder-ex-4-corr-2026-10-06
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261006
 CATEGORIES:Event
 COLOR:#33B679
@@ -3190,7 +3209,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Gmai
 END:VEVENT
 BEGIN:VEVENT
 UID:study-reminder-first-term-work-3e-integrated-h-2026-12-11
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261211
 CATEGORIES:Event
 COLOR:#33B679
@@ -3202,7 +3221,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Goog
 END:VEVENT
 BEGIN:VEVENT
 UID:study-reminder-campus-photo-3e-va-2026-11-06
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261106
 CATEGORIES:Event
 COLOR:#33B679
@@ -3214,7 +3233,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Goog
 END:VEVENT
 BEGIN:VEVENT
 UID:study-reminder-nov-2627-reflections-f3-moral-a-2026-11-30
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261130
 CATEGORIES:Event
 COLOR:#33B679
@@ -3226,7 +3245,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Goog
 END:VEVENT
 BEGIN:VEVENT
 UID:study-reminder-unit-2-text-2-oxford-textbook-v-2026-11-08
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261108
 CATEGORIES:Event
 COLOR:#33B679
@@ -3239,7 +3258,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. From Goog
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-music-lesson-cancelled-2026-12-07
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261207
 CATEGORIES:Event
 COLOR:#33B679
@@ -3253,7 +3272,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. 📍 own cla
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-no-music-lesson-stay-in-own-classr-2026-12-06
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261206
 CATEGORIES:Event
 COLOR:#33B679
@@ -3266,7 +3285,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. 📍 Own cla
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-hong-kong-innohealth-cup-2027-regi-2026-12-21
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261221
 CATEGORIES:Event
 COLOR:#33B679
@@ -3286,7 +3305,7 @@ ATTACH:https://hkumed-ugadmissions.hku.hk/whats-on/
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-musica-viva-opera-la-boh-me-perfor-2026-12-11
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART:20261211T193000
 CATEGORIES:Event
 COLOR:#33B679
@@ -3307,7 +3326,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. ⏰ 19:30 ·
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-musica-viva-la-boh-me-backstage-to-2026-12-11
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART:20261211T181500
 CATEGORIES:Event
 COLOR:#33B679
@@ -3323,7 +3342,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. ⏰ 18:15 ·
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-2026-2027-3e-ih-ces-catalyst-five--2026-12-11
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261211
 CATEGORIES:Event
 COLOR:#33B679
@@ -3339,7 +3358,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. Pack your
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-chemistry-lesson-period-6-instead--2026-12-11
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261211
 CATEGORIES:Event
 COLOR:#33B679
@@ -3353,7 +3372,7 @@ DESCRIPTION:Something happening on campus. Mark it and show up. Attend Ch
 END:VEVENT
 BEGIN:VEVENT
 UID:study-event-sponsored-walk-sponsorship-collect-2026-12-15
-DTSTAMP:20261214T154000
+DTSTAMP:20261214T194353
 DTSTART;VALUE=DATE:20261215
 CATEGORIES:Event
 COLOR:#33B679
@@ -3366,5 +3385,269 @@ DESCRIPTION:Something happening on campus. Mark it and show up. 📍 Form Te
   no forms or envelopes needed. | Prepare exact cash amount for sponsorsh
  ip collection during Form Teacher Period on Tuesday — no forms or envelo
  pes needed\, just bring the money.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-event-2627-3e-music-last-chance-to-watch-2026-12-01
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20261201
+CATEGORIES:Event
+COLOR:#33B679
+X-APPLE-CALENDAR-COLOR:#33B679
+SUMMARY:🎉 EVENT: 2627 3E Music - Last chance to watch concert for the con
+ cert report tonight: Academy Contemporary and Intercultural
+DESCRIPTION:Something happening on campus. Mark it and show up. Attend La
+ st chance to watch concert for the concert report tonight: Academy Conte
+ mporary and Intercultural for 2627 3E Music. Check details in Classroom 
+ for time and venue.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-event-chin-hin-kwok-classroom-new-announ-2026-11-28
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20261128
+CATEGORIES:Event
+COLOR:#33B679
+X-APPLE-CALENDAR-COLOR:#33B679
+SUMMARY:🎉 EVENT: Chin Hin KWOK (Classroom) - New announcement: "港鐵「‘Train
+ ’ 出光輝每一程…"
+DESCRIPTION:Something happening on campus. Mark it and show up. Attend Ne
+ w announcement: "港鐵「‘Train’ 出光輝每一程…" for Chin Hin KWOK (Classroom). Chec
+ k details in Classroom for time and venue.  (from Darren's Study Pipelin
+ e)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-event-3e-ict-a-2026-27-train-2-0-2026-27-2026-11-27
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20261127
+CATEGORIES:Event
+COLOR:#33B679
+X-APPLE-CALENDAR-COLOR:#33B679
+SUMMARY:🎉 EVENT: 🖥️ 3E ICT-A (2026-27) - 港鐵「‘Train’ 出光輝每一程 2.0」（2026-27）現
+ 正接受全港中學報名！】  港鐵公司的 「‘Train’ 出光輝每一程 2.0」（2026-27） 現正接受報名！計劃費用全免，歡迎全港中
+DESCRIPTION:Something happening on campus. Mark it and show up. Attend 港鐵
+ 「‘Train’ 出光輝每一程 2.0」（2026-27）現正接受全港中學報名！】  港鐵公司的 「‘Train’ 出光輝每一程 2.0」（20
+ 26-27） 現正接受報名！計劃費用全免，歡迎全港中 for 🖥️ 3E ICT-A (2026-27). Check details in C
+ lassroom for time and venue.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-event-ikra-yaqub-mohammad-classroom-new--2026-11-24
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20261124
+CATEGORIES:Event
+COLOR:#33B679
+X-APPLE-CALENDAR-COLOR:#33B679
+SUMMARY:🎉 EVENT: Ikra Yaqub MOHAMMAD (Classroom) - New announcement: "Dea
+ r F.1 & F.2 English Ambassadors\, …"
+DESCRIPTION:Something happening on campus. Mark it and show up. Attend Ne
+ w announcement: "Dear F.1 & F.2 English Ambassadors\, …" for Ikra Yaqub 
+ MOHAMMAD (Classroom). Check details in Classroom for time and venue.  (f
+ rom Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-event-2026-2027-f-1-2-english-ambassador-2026-11-24
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20261124
+CATEGORIES:Event
+COLOR:#33B679
+X-APPLE-CALENDAR-COLOR:#33B679
+SUMMARY:🎉 EVENT: 2026-2027 F.1-2 English Ambassadors - Dear F.1 & F.2 Eng
+ lish Ambassadors\,  The English Society is excited to invite you to our 
+ annual Than
+DESCRIPTION:Something happening on campus. Mark it and show up. Attend De
+ ar F.1 & F.2 English Ambassadors\,  The English Society is excited to in
+ vite you to our annual Than for 2026-2027 F.1-2 English Ambassadors. Che
+ ck details in Classroom for time and venue.  (from Darren's Study Pipeli
+ ne)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-event-monthly-recycling-competition-2026-11-16
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20261116
+CATEGORIES:Event
+COLOR:#33B679
+X-APPLE-CALENDAR-COLOR:#33B679
+SUMMARY:🎉 EVENT: Monthly Recycling Competition
+DESCRIPTION:Something happening on campus. Mark it and show up. Attend Mo
+ nthly Recycling Competition for . Check details in Classroom for time an
+ d venue.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-event-reminder-s-a-sponsored-walk-enroll-2026-11-14
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20261114
+CATEGORIES:Event
+COLOR:#33B679
+X-APPLE-CALENDAR-COLOR:#33B679
+SUMMARY:🎉 EVENT: Reminder—S.A. Sponsored Walk Enrollment
+DESCRIPTION:Something happening on campus. Mark it and show up. Attend Re
+ minder—S.A. Sponsored Walk Enrollment for . Check details in Classroom f
+ or time and venue.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-event-s-a-sponsored-walk-registration-2026-11-09
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20261109
+CATEGORIES:Event
+COLOR:#33B679
+X-APPLE-CALENDAR-COLOR:#33B679
+SUMMARY:🎉 EVENT: S.A. Sponsored Walk Registration
+DESCRIPTION:Something happening on campus. Mark it and show up. Attend S.
+ A. Sponsored Walk Registration for . Check details in Classroom for time
+  and venue.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-event-candace-mou-classroom-new-announce-2026-11-05
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20261105
+CATEGORIES:Event
+COLOR:#33B679
+X-APPLE-CALENDAR-COLOR:#33B679
+SUMMARY:🎉 EVENT: Candace MOU (Classroom) - New announcement: "Notes on wh
+ at we mentioned today:  When…"
+DESCRIPTION:Something happening on campus. Mark it and show up. Attend Ne
+ w announcement: "Notes on what we mentioned today:  When…" for Candace M
+ OU (Classroom). Check details in Classroom for time and venue.  (from Da
+ rren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-event-2026-2027-3e-english-notes-on-what-2026-11-05
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20261105
+CATEGORIES:Event
+COLOR:#33B679
+X-APPLE-CALENDAR-COLOR:#33B679
+SUMMARY:🎉 EVENT: 2026-2027 3E English - Notes on what we mentioned today:
+   When do we need prepositions? 1. If we are writing in a formal wa
+DESCRIPTION:Something happening on campus. Mark it and show up. Attend No
+ tes on what we mentioned today:  When do we need prepositions? 1. If we 
+ are writing in a formal wa for 2026-2027 3E English. Check details in Cl
+ assroom for time and venue.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-event-candace-mou-classroom-new-announce-2026-11-04
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20261104
+CATEGORIES:Event
+COLOR:#33B679
+X-APPLE-CALENDAR-COLOR:#33B679
+SUMMARY:🎉 EVENT: Candace MOU (Classroom) - New announcement: "Dear 3E\,  
+  I have attached the Grammar…"
+DESCRIPTION:Something happening on campus. Mark it and show up. Attend Ne
+ w announcement: "Dear 3E\,   I have attached the Grammar…" for Candace M
+ OU (Classroom). Check details in Classroom for time and venue.  (from Da
+ rren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-event-2026-2027-3e-english-dear-3e-i-hav-2026-11-04
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20261104
+CATEGORIES:Event
+COLOR:#33B679
+X-APPLE-CALENDAR-COLOR:#33B679
+SUMMARY:🎉 EVENT: 2026-2027 3E English - Dear 3E\,   I have attached the G
+ rammar Misconceptions and Reminders PowerPoint below for your refere
+DESCRIPTION:Something happening on campus. Mark it and show up. Attend De
+ ar 3E\,   I have attached the Grammar Misconceptions and Reminders Power
+ Point below for your refere for 2026-2027 3E English. Check details in C
+ lassroom for time and venue.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-event-2026-27-robotics-team-next-meeting-2026-10-16
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20261016
+CATEGORIES:Event
+COLOR:#33B679
+X-APPLE-CALENDAR-COLOR:#33B679
+SUMMARY:🎉 EVENT: 2026-27 Robotics Team - Next Meeting on 20th October (Tu
+ e) Next week's meeting has been rescheduled from Wednesday to Tuesda
+DESCRIPTION:Something happening on campus. Mark it and show up. Attend Ne
+ xt Meeting on 20th October (Tue) Next week's meeting has been reschedule
+ d from Wednesday to Tuesda for 2026-27 Robotics Team. Check details in C
+ lassroom for time and venue.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-event-2026-2027-f-1-2-english-ambassador-2026-09-29
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20260929
+CATEGORIES:Event
+COLOR:#33B679
+X-APPLE-CALENDAR-COLOR:#33B679
+SUMMARY:🎉 EVENT: 2026-2027 F.1-2 English Ambassadors - Dear English Ambas
+ sadors\,  Following up on the previous announcement\, a briefing session
+  will be hel
+DESCRIPTION:Something happening on campus. Mark it and show up. Attend De
+ ar English Ambassadors\,  Following up on the previous announcement\, a 
+ briefing session will be hel for 2026-2027 F.1-2 English Ambassadors. Ch
+ eck details in Classroom for time and venue.  (from Darren's Study Pipel
+ ine)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-event-2026-27-robotics-team-regular-meet-2026-09-22
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20260922
+CATEGORIES:Event
+COLOR:#33B679
+X-APPLE-CALENDAR-COLOR:#33B679
+SUMMARY:🎉 EVENT: 2026-27 Robotics Team - Regular Meeting Schedule 2026-20
+ 27 Time: Wednesdays 15:45 - 17:00 (14:30 - 16:00 for Special Timetab
+DESCRIPTION:Something happening on campus. Mark it and show up. Attend Re
+ gular Meeting Schedule 2026-2027 Time: Wednesdays 15:45 - 17:00 (14:30 -
+  16:00 for Special Timetab for 2026-27 Robotics Team. Check details in C
+ lassroom for time and venue.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-event-2026-27-stream-team-recruitment-of-2026-09-22
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20260922
+CATEGORIES:Event
+COLOR:#33B679
+X-APPLE-CALENDAR-COLOR:#33B679
+SUMMARY:🎉 EVENT: 2026-27 STREAM Team - Recruitment of STREAM Team Special
+ ists Specialists form a core part of the STREAM team\, bringing foc
+DESCRIPTION:Something happening on campus. Mark it and show up. Attend Re
+ cruitment of STREAM Team Specialists Specialists form a core part of the
+  STREAM team\, bringing foc for 2026-27 STREAM Team. Check details in Cl
+ assroom for time and venue.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-event-2026-27-stream-team-2026-27-1st-st-2026-09-21
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20260921
+CATEGORIES:Event
+COLOR:#33B679
+X-APPLE-CALENDAR-COLOR:#33B679
+SUMMARY:🎉 EVENT: 2026-27 STREAM Team - 2026-27 1st STREAM Team Meeting  D
+ ate: 28 Sept 2026 (Monday) Time: 3:45-4:30pm Location: History Roo
+DESCRIPTION:Something happening on campus. Mark it and show up. Attend 20
+ 26-27 1st STREAM Team Meeting  Date: 28 Sept 2026 (Monday) Time: 3:45-4:
+ 30pm Location: History Roo for 2026-27 STREAM Team. Check details in Cla
+ ssroom for time and venue.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-event-2026-27-stream-team-recruitment-of-2026-09-05
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20260905
+CATEGORIES:Event
+COLOR:#33B679
+X-APPLE-CALENDAR-COLOR:#33B679
+SUMMARY:🎉 EVENT: 2026-27 STREAM Team - Recruitment of STREAM Team Captain
+ (s)  We are looking for the STREAM Team Captain(s) for this school
+DESCRIPTION:Something happening on campus. Mark it and show up. Attend Re
+ cruitment of STREAM Team Captain(s)  We are looking for the STREAM Team 
+ Captain(s) for this school for 2026-27 STREAM Team. Check details in Cla
+ ssroom for time and venue.  (from Darren's Study Pipeline)
+END:VEVENT
+BEGIN:VEVENT
+UID:study-event-2026-27-stream-team-stream-team-me-2026-09-01
+DTSTAMP:20261214T194353
+DTSTART;VALUE=DATE:20260901
+CATEGORIES:Event
+COLOR:#33B679
+X-APPLE-CALENDAR-COLOR:#33B679
+SUMMARY:🎉 EVENT: 2026-27 STREAM Team - STREAM Team Member 2026-27  Please
+  fill in the Google form if you would like to continue to join STR
+DESCRIPTION:Something happening on campus. Mark it and show up. Attend ST
+ REAM Team Member 2026-27  Please fill in the Google form if you would li
+ ke to continue to join STR for 2026-27 STREAM Team. Check details in Cla
+ ssroom for time and venue.  (from Darren's Study Pipeline)
 END:VEVENT
 END:VCALENDAR
